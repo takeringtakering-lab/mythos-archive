@@ -15,21 +15,42 @@ function row(w){
 }
 function sortData(a){let mode=$("#sort").value;return [...a].sort((x,y)=>mode==="title"?x.originalTitle.localeCompare(y.originalTitle):mode==="composition"?x.composition.localeCompare(y.composition):x.firstPublication.localeCompare(y.firstPublication));}
 function render(){let featured=works.filter(w=>["The Call of Cthulhu","The Dunwich Horror","At the Mountains of Madness","The Shadow over Innsmouth"].includes(w.originalTitle));$("#featured").innerHTML=featured.map(card).join("");filter();}
-function filter(){let q=query.toLocaleLowerCase();let list=works.filter(w=>(formFilter==="all"||w.form===formFilter)&&[w.title,w.originalTitle,w.composition,w.firstPublication,w.venue,w.summary].join(" ").toLocaleLowerCase().includes(q));$("#count").textContent=`${list.length} / ${works.length} 件`;$("#catalogue").classList.toggle("card-layout",localStorage.getItem("ma-layout")==="cards");$("#catalogue").innerHTML=sortData(list).map(row).join("")||"<p class='muted'>該当する作品はありません。</p>";}
-function detail(id){let w=works.find(x=>x.id===id);if(!w)return;lastView=view;$("#detail").innerHTML=`<span class="tag">${esc(w.form)}</span><h2>${esc(w.title)}</h2><div class="original large">${esc(w.originalTitle)}</div><section class="synopsis"><h3>あらすじ・作品概要</h3><p>${esc(w.summary)}</p><small>※現在は簡易紹介です。詳細な内容・解釈は資料照合のうえ順次拡充します。</small></section><section class="keyword-section"><h3>キーワード</h3><div class="keyword-list">${(w.keywords||[]).map(k=>`<span class="keyword">${esc(k)}</span>`).join("")}</div></section><div class="detail-meta"><div><span>執筆時期</span><b>${esc(w.composition)}</b></div><div><span>初出</span><b>${esc(w.firstPublication)}</b></div><div><span>掲載誌・刊行物</span><b>${esc(w.venue)}</b></div><div><span>形式</span><b>${esc(w.form)}</b></div></div><h3>書誌メモ</h3><p>${esc(w.verification)}</p><h3>出典</h3><p>${esc(w.source)}</p><a href="${esc(w.sourceUrl)}" target="_blank" rel="noopener">出典ページを開く ↗</a>`;show("detail");}
+function filter(){let q=query.toLocaleLowerCase();let list=works.filter(w=>(formFilter==="all"||w.form===formFilter)&&[w.title,w.originalTitle,w.composition,w.firstPublication,w.venue,w.summary,...(w.keywords||[])].join(" ").toLocaleLowerCase().includes(q));$("#count").textContent=`${list.length} / ${works.length} 件`;$("#catalogue").classList.toggle("card-layout",localStorage.getItem("ma-layout")==="cards");$("#catalogue").innerHTML=sortData(list).map(row).join("")||"<p class='muted'>該当する作品はありません。</p>";}
+function detail(id){let w=works.find(x=>x.id===id);if(!w)return;lastView=view;$("#detail").innerHTML=`<span class="tag">${esc(w.form)}</span><h2>${esc(w.title)}</h2><div class="original large">${esc(w.originalTitle)}</div><section class="synopsis"><h3>あらすじ・作品概要</h3><p>${esc(w.summary)}</p><small>※現在は簡易紹介です。詳細な内容・解釈は資料照合のうえ順次拡充します。</small></section><section class="keyword-section"><h3>人物・固有名詞／キーワード</h3><div class="keyword-list">${(w.keywords||[]).map(k=>`<span class="keyword">${esc(k)}</span>`).join("")}</div></section><div class="detail-meta"><div><span>執筆時期</span><b>${esc(w.composition)}</b></div><div><span>初出</span><b>${esc(w.firstPublication)}</b></div><div><span>掲載誌・刊行物</span><b>${esc(w.venue)}</b></div><div><span>形式</span><b>${esc(w.form)}</b></div></div><h3>書誌メモ</h3><p>${esc(w.verification)}</p><h3>出典</h3><p>${esc(w.source)}</p><a href="${esc(w.sourceUrl)}" target="_blank" rel="noopener">出典ページを開く ↗</a>`;show("detail");}
 document.addEventListener("click",e=>{let n=e.target.closest("[data-view]");if(n)show(n.dataset.view);let g=e.target.closest("[data-go]");if(g)show(g.dataset.go);let r=e.target.closest("[data-id]");if(r)detail(r.dataset.id);});
 $("#back").onclick=()=>show(lastView);$("#sort").onchange=filter;$("#form").onchange=e=>{formFilter=e.target.value;filter();};$("#search").oninput=e=>{query=e.target.value;filter();if(query&&view!=="works")show("works");};document.addEventListener("keydown",e=>{if(e.key==="/"&&document.activeElement.tagName!=="INPUT"){e.preventDefault();$("#search").focus();}});
 // 表示設定：端末内に保存
+function applySiteTextScale(){
+ const choice=localStorage.getItem("ma-text-size")||"small";
+ const scale=choice==="large"?1.14:0.90;
+ document.body.dataset.textSize=choice;
+ document.documentElement.style.setProperty("--site-text-scale",String(scale));
+ // 文字サイズを明示指定している要素も含め、ページ内の文字を一括調整
+ document.querySelectorAll("body *").forEach(el=>{
+  if(!el.dataset.baseFontSize){
+   const style=getComputedStyle(el);
+   const size=parseFloat(style.fontSize);
+   const parent=el.parentElement;
+   const parentSize=parent?parseFloat(getComputedStyle(parent).fontSize):NaN;
+   if(parent&&parent.dataset.baseFontSize&&Math.abs(size-parentSize)<0.1){
+    el.dataset.baseFontSize=parent.dataset.baseFontSize;
+   }else if(Number.isFinite(size)&&size>0){
+    el.dataset.baseFontSize=String(size);
+   }
+  }
+  if(el.dataset.baseFontSize)el.style.fontSize=(Number(el.dataset.baseFontSize)*scale)+"px";
+ });
+}
 function applySettings(){
  const size=localStorage.getItem("ma-size")||"medium";
- const text=localStorage.getItem("ma-text-step")||"2";
+ const text=localStorage.getItem("ma-text-size")||"small";
  const theme=localStorage.getItem("ma-theme")||"dark";
  document.body.dataset.size=size;
- document.body.dataset.textSize=text;
  document.documentElement.dataset.theme=theme;
  document.querySelectorAll("#iconChoices [data-size]").forEach(b=>b.classList.toggle("selected",b.dataset.size===size));
  document.querySelectorAll("#textChoices [data-text]").forEach(b=>b.classList.toggle("selected",b.dataset.text===text));
  document.querySelectorAll("#themeChoices [data-theme]").forEach(b=>b.classList.toggle("selected",b.dataset.theme===theme));
+ applySiteTextScale();
  filter();
 }
 $("#settingsToggle").onclick=()=>{$("#settingsPanel").hidden=!$("#settingsPanel").hidden;};
@@ -39,15 +60,17 @@ function bindChoiceGroup(id,selector,key){
  group.addEventListener("click",e=>{
   const button=e.target.closest(selector);
   if(!button||!group.contains(button))return;
-  e.preventDefault();
-  e.stopPropagation();
+  e.preventDefault();e.stopPropagation();
   localStorage.setItem(key,button.dataset.size??button.dataset.text??button.dataset.theme);
   applySettings();
  });
 }
 bindChoiceGroup("#iconChoices","[data-size]","ma-size");
-bindChoiceGroup("#textChoices","[data-text]","ma-text-step");
+bindChoiceGroup("#textChoices","[data-text]","ma-text-size");
 bindChoiceGroup("#themeChoices","[data-theme]","ma-theme");
-$("#settingsReset").onclick=()=>{["ma-size","ma-text-step","ma-theme"].forEach(k=>localStorage.removeItem(k));applySettings();};
+$("#settingsReset").onclick=()=>{["ma-size","ma-text-size","ma-theme"].forEach(k=>localStorage.removeItem(k));applySettings();};
 applySettings();
+// 後から描画される作品カード・詳細欄にも同じ文字倍率を適用
+const textScaleObserver=new MutationObserver(()=>applySiteTextScale());
+textScaleObserver.observe(document.body,{childList:true,subtree:true});
 if("serviceWorker"in navigator&&location.protocol.startsWith("http"))window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));init();
