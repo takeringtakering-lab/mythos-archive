@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#191a18">
+  <meta name="description" content="H・P・ラヴクラフト本人の作品と神話設定を整理する個人用アーカイブ">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <title>THE MYTHOS ARCHIVE</title>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="ホーム">
+      <span class="brand-mark">✧</span><span>THE MYTHOS ARCHIVE<small>H. P. LOVECRAFT / PERSONAL INDEX</small></span>
+    </a>
+    <button id="installBtn" class="install-btn" hidden>アプリとして追加</button>
+  </header>
+
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="side-label">ARCHIVE MENU</div>
+      <button class="nav active" data-view="home">⌂ <span>ホーム</span></button>
+      <button class="nav" data-view="works">▤ <span>作品一覧</span></button>
+      <button class="nav" data-view="timeline">◷ <span>年代記</span></button>
+      <button class="nav" data-view="entities">✧ <span>神話辞典</span></button>
+      <div class="side-note">収録方針<br>ラヴクラフト本人の著作・作中設定を中心に収録。後世の創作設定とは区別します。</div>
+      <div class="side-foot">PRIVATE RESEARCH ARCHIVE<br>VERSION 0.1</div>
+    </aside>
+
+    <main>
+      <section class="hero">
+        <div class="eyebrow">AN ENCYCLOPEDIA OF THE UNKNOWN</div>
+        <h1>神話の記録庫</h1>
+        <p>作品を辿り、年代を辿り、未知の輪郭を記録する。</p>
+        <div class="search-wrap"><span>⌕</span><input id="searchInput" type="search" placeholder="作品・神格・場所・書物を検索…" autocomplete="off"><kbd>/</kbd></div>
+      </section>
+
+      <section id="homeView" class="view">
+        <div class="section-head"><div><div class="eyebrow">INDEX</div><h2>アーカイブ案内</h2></div><span class="muted">PERSONAL LIBRARY</span></div>
+        <div class="feature-grid">
+          <button class="feature" data-go="works"><span class="feature-icon">▤</span><b>作品一覧</b><small>執筆年・初出年・掲載誌を整理</small><span class="feature-arrow">↗</span></button>
+          <button class="feature" data-go="timeline"><span class="feature-icon">◷</span><b>年代記</b><small>文学史と同時代の世界史を並列</small><span class="feature-arrow">↗</span></button>
+          <button class="feature" data-go="entities"><span class="feature-icon">✧</span><b>神話辞典</b><small>神格・生物・場所・書物を横断</small><span class="feature-arrow">↗</span></button>
+        </div>
+        <div class="section-head lower"><div><div class="eyebrow">SELECTED RECORDS</div><h2>収録サンプル</h2></div><span class="muted">初期データ</span></div>
+        <div id="homeRecords" class="record-grid"></div>
+        <div class="editorial-note"><span>!</span><div><b>資料の扱いについて</b><p>この試作版の記録は構成確認用です。執筆年・初出日・書誌情報は、公開・本格運用前に一次資料や信頼できる書誌資料で照合する設計です。</p></div></div>
+      </section>
+
+      <section id="worksView" class="view" hidden>
+        <div class="section-head"><div><div class="eyebrow">BIBLIOGRAPHY</div><h2>作品一覧</h2><p class="intro">執筆時期と初出情報を分けて記録します。</p></div></div>
+        <div class="toolbar"><select id="workSort"><option value="year">年代順</option><option value="title">作品名順</option></select><span id="workCount" class="muted"></span></div>
+        <div id="worksList" class="record-list"></div>
+      </section>
+
+      <section id="timelineView" class="view" hidden>
+        <div class="section-head"><div><div class="eyebrow">CHRONOLOGY</div><h2>年代記</h2><p class="intro">作品の成立・発表と、同時代の現実史を同じ時間軸で読むための場所。</p></div></div>
+        <div class="timeline-key"><span><i class="dot fiction"></i>文学・創作</span><span><i class="dot history"></i>現実の歴史</span></div>
+        <div id="timelineList" class="timeline"></div>
+        <p class="small-note">現実史の項目は今後、出典・日付・地域を付けて追加します。未検証の出来事は掲載しません。</p>
+      </section>
+
+      <section id="entitiesView" class="view" hidden>
+        <div class="section-head"><div><div class="eyebrow">MYTHOS INDEX</div><h2>神話辞典</h2><p class="intro">原作に登場する概念を、出典作品とともに整理します。</p></div></div>
+        <div class="chips" id="entityFilters"><button class="chip selected" data-filter="all">すべて</button><button class="chip" data-filter="神格">神格</button><button class="chip" data-filter="場所">場所</button><button class="chip" data-filter="書物">書物</button><button class="chip" data-filter="生物">生物</button></div>
+        <div id="entitiesList" class="record-grid"></div>
+      </section>
+
+      <section id="detailView" class="view" hidden>
+        <button id="backBtn" class="back">← 一覧に戻る</button>
+        <article id="detailContent" class="detail-card"></article>
+      </section>
+    </main>
+  </div>
+  <footer>THE MYTHOS ARCHIVE <span>知識は、記録されることで辿ることができる。</span></footer>
+  <script src="./app.js"></script>
+</body>
+</html>

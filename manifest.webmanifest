@@ -1,0 +1,19 @@
+{
+  "name": "THE MYTHOS ARCHIVE",
+  "short_name": "Mythos Archive",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#191a18",
+  "theme_color": "#191a18",
+  "lang": "ja",
+  "description": "H・P・ラヴクラフト本人の作品と神話設定を整理する個人用アーカイブ",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
