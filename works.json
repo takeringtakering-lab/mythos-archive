@@ -11,7 +11,16 @@
     "summary": "初期の短編。初出はThe United Amateur誌。",
     "verification": "書誌データ初期収録・要照合",
     "source": "H. P. Lovecraft Archive — Fiction: publication order / chronological order",
-    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx",
+    "synopsis": "古い屋敷に暮らす青年は、自らの家系に伝わる奇妙な秘密を探るうち、何世紀にもわたって一族を脅かしてきた錬金術師の存在に行き着く。閉ざされた塔に隠された過去と、世代を超えて続く因縁が明らかになっていく。",
+    "keywords": [
+      "錬金術",
+      "不老",
+      "先祖",
+      "復讐",
+      "ゴシック"
+    ],
+    "summaryType": "ネタバレ控えめの簡易紹介"
   },
   {
     "id": "fiction-002",
@@ -25,7 +34,15 @@
     "summary": "架空の回想録形式で書かれた初期作品。",
     "verification": "書誌データ初期収録・要照合",
     "source": "H. P. Lovecraft Archive — Fiction: publication order / chronological order",
-    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx",
+    "synopsis": "18世紀の文人サミュエル・ジョンソンの友人を名乗る人物が、彼との交流を回想するという体裁のユーモラスな初期作品。後年の怪奇小説とは異なる、擬古典的な文体と風刺が特徴。",
+    "keywords": [
+      "回想録",
+      "風刺",
+      "歴史",
+      "擬古文"
+    ],
+    "summaryType": "ネタバレ控えめの簡易紹介"
   },
   {
     "id": "fiction-003",
@@ -39,7 +56,16 @@
     "summary": "マンモス・ケーブを思わせる洞窟を舞台にした初期作品。",
     "verification": "書誌データ初期収録・要照合",
     "source": "H. P. Lovecraft Archive — Fiction: publication order / chronological order",
-    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx",
+    "synopsis": "洞窟探検中に仲間とはぐれ、暗闇の奥で道を失った語り手。やがて近くに何かが潜んでいる気配を感じ、正体を確かめようとする。暗闇への恐怖と、未知の生物をめぐる初期の怪奇譚。",
+    "keywords": [
+      "洞窟",
+      "地下",
+      "怪物",
+      "遭難",
+      "初期作品"
+    ],
+    "summaryType": "ネタバレ控えめの簡易紹介"
   },
   {
     "id": "fiction-004",
@@ -53,7 +79,16 @@
     "summary": "遠い未来を思わせる寓意的な掌編。",
     "verification": "書誌データ初期収録・要照合",
     "source": "H. P. Lovecraft Archive — Fiction: publication order / chronological order",
-    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx",
+    "synopsis": "人類の文明が失われた遠い未来。荒廃した地上に残る存在たちの視点から、かつて栄えた世界と記憶の意味を寓意的に描く短い作品。",
+    "keywords": [
+      "遠未来",
+      "廃墟",
+      "自然",
+      "寓意",
+      "掌編"
+    ],
+    "summaryType": "ネタバレ控えめの簡易紹介"
   },
   {
     "id": "fiction-005",
@@ -67,7 +102,16 @@
     "summary": "夢と意識、宇宙的な存在を扱う短編。",
     "verification": "書誌データ初期収録・要照合",
     "source": "H. P. Lovecraft Archive — Fiction: publication order / chronological order",
-    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx",
+    "synopsis": "精神病院で働く語り手は、奇妙な夢と異常な言動を示す患者ジョー・スレイターに関心を持つ。実験的な装置を通じて患者の意識に触れたとき、人間の理解を超えた宇宙的な意識の存在を知る。",
+    "keywords": [
+      "夢",
+      "意識",
+      "宇宙的存在",
+      "精神",
+      "変容"
+    ],
+    "summaryType": "ネタバレ控えめの簡易紹介"
   },
   {
     "id": "fiction-006",
@@ -81,7 +125,16 @@
     "summary": "海から現れた異様な遺物と存在をめぐる短編。",
     "verification": "書誌データ初期収録・要照合",
     "source": "H. P. Lovecraft Archive — Fiction: publication order / chronological order",
-    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx",
+    "synopsis": "海上で遭難し、奇妙な泥の平原に流れ着いた語り手。そこで海底から現れたかのような巨大な遺物と、異様な存在を目撃する。体験の記憶は彼を追い詰め、恐怖と疑念を深めていく。",
+    "keywords": [
+      "海",
+      "海底遺物",
+      "異形",
+      "狂気",
+      "航海"
+    ],
+    "summaryType": "ネタバレ控えめの簡易紹介"
   },
   {
     "id": "fiction-007",
@@ -95,7 +148,16 @@
     "summary": "夢幻的な航海を描く作品。",
     "verification": "書誌データ初期収録・要照合",
     "source": "H. P. Lovecraft Archive — Fiction: publication order / chronological order",
-    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx",
+    "synopsis": "灯台守のバジル・エルトンは、月明かりの夜に現れる白い船に導かれ、夢幻的な海の旅へ出る。美しい島々や理想郷を巡る航海は、やがて人間の欲望と喪失をめぐる寓意へと変わる。",
+    "keywords": [
+      "夢",
+      "航海",
+      "幻想",
+      "象徴",
+      "夢の国"
+    ],
+    "summaryType": "ネタバレ控えめの簡易紹介"
   },
   {
     "id": "fiction-008",
@@ -109,7 +171,16 @@
     "summary": "ランドルフ・カーターが体験を語る形式の作品。",
     "verification": "書誌データ初期収録・要照合",
     "source": "H. P. Lovecraft Archive — Fiction: publication order / chronological order",
-    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx",
+    "synopsis": "友人ハーリー・ウォーレンと墓地の地下へ向かったランドルフ・カーター。地上で待つ彼は、地下にいる友人から電話で届く異常な報告を聞く。出来事の全容は、カーターの証言を通して断片的に示される。",
+    "keywords": [
+      "ランドルフ・カーター",
+      "墓地",
+      "失踪",
+      "証言",
+      "怪異"
+    ],
+    "summaryType": "ネタバレ控えめの簡易紹介"
   },
   {
     "id": "fiction-009",
@@ -123,7 +194,16 @@
     "summary": "架空の古代都市サーナスの興亡を描く。",
     "verification": "書誌データ初期収録・要照合",
     "source": "H. P. Lovecraft Archive — Fiction: publication order / chronological order",
-    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx",
+    "synopsis": "古代の都市サーナスは、近隣に住む異形の種族を滅ぼし、その地に壮麗な文明を築く。繁栄を極めた都市では勝利の記念日が祝われ続けるが、過去の行為は忘れ去られてはいなかった。",
+    "keywords": [
+      "古代都市",
+      "神々",
+      "文明",
+      "滅亡",
+      "幻想"
+    ],
+    "summaryType": "ネタバレ控えめの簡易紹介"
   },
   {
     "id": "fiction-010",
@@ -137,7 +217,16 @@
     "summary": "猫を殺すことを禁じる村ウルタールの伝説。",
     "verification": "書誌データ初期収録・要照合",
     "source": "H. P. Lovecraft Archive — Fiction: publication order / chronological order",
-    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx",
+    "synopsis": "猫を憎む老夫婦が暮らす村ウルタールでは、猫を殺すことが長く黙認されていた。ある日、旅人の少年と一匹の猫をめぐる出来事を境に、村には不思議な変化が訪れ、猫に関する掟が生まれる。",
+    "keywords": [
+      "猫",
+      "村",
+      "伝説",
+      "報復",
+      "夢の国"
+    ],
+    "summaryType": "ネタバレ控えめの簡易紹介"
   },
   {
     "id": "fiction-011",
@@ -151,7 +240,16 @@
     "summary": "異様な預言者の出現を描く散文詩。",
     "verification": "書誌データ初期収録・要照合",
     "source": "H. P. Lovecraft Archive — Fiction: publication order / chronological order",
-    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx",
+    "synopsis": "語り手の見る世界に、異国から来た謎めいた人物ニャルラトホテプが現れる。彼の講演や見世物に人々は魅了されるが、その影響は文明の秩序を揺るがし、悪夢のような終末的光景へと広がっていく。",
+    "keywords": [
+      "ニャルラトテップ",
+      "預言者",
+      "文明",
+      "恐怖",
+      "散文詩"
+    ],
+    "summaryType": "ネタバレ控えめの簡易紹介"
   },
   {
     "id": "fiction-012",
@@ -165,7 +263,16 @@
     "summary": "夢の中の都市と戦いを描く初期作品。",
     "verification": "書誌データ初期収録・要照合",
     "source": "H. P. Lovecraft Archive — Fiction: publication order / chronological order",
-    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx",
+    "synopsis": "語り手は夜ごと夢の中で、北方の都市オラーソーを訪れる。そこで彼は都市の守備に関わるようになるが、夢と現実の境界は次第に曖昧になり、星の光が彼の運命を左右する。",
+    "keywords": [
+      "夢",
+      "極星",
+      "都市",
+      "戦争",
+      "記憶"
+    ],
+    "summaryType": "ネタバレ控えめの簡易紹介"
   },
   {
     "id": "fiction-013",
@@ -179,7 +286,16 @@
     "summary": "砂漠に埋もれた古代都市を探る物語。",
     "verification": "書誌データ初期収録・要照合",
     "source": "H. P. Lovecraft Archive — Fiction: publication order / chronological order",
-    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx",
+    "synopsis": "アラビアの砂漠に埋もれた古代都市を訪れた探検者は、地上の遺跡の下に続く通路を発見する。地下へ進むにつれて、都市を築いた存在の痕跡と、人類以前の歴史を示す異様な証拠に遭遇する。",
+    "keywords": [
+      "砂漠",
+      "古代都市",
+      "地下遺跡",
+      "爬虫類",
+      "探検"
+    ],
+    "summaryType": "ネタバレ控えめの簡易紹介"
   },
   {
     "id": "fiction-014",
@@ -193,7 +309,16 @@
     "summary": "人間の知る神々の彼方にある存在を描く。",
     "verification": "書誌データ初期収録・要照合",
     "source": "H. P. Lovecraft Archive — Fiction: publication order / chronological order",
-    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx",
+    "synopsis": "高山の頂で神々を目撃しようとする賢者バルザイは、人間が知る神々の領域を越えて進もうとする。同行する若者アタルは彼を止めようとするが、山頂には人間の理解や信仰を超えた存在が待ち受けている。",
+    "keywords": [
+      "神々",
+      "山岳",
+      "禁忌",
+      "夢の国",
+      "人間の傲慢"
+    ],
+    "summaryType": "ネタバレ控えめの簡易紹介"
   },
   {
     "id": "fiction-015",
@@ -207,7 +332,16 @@
     "summary": "墓荒らしと呪われた遺物をめぐる短編。",
     "verification": "書誌データ初期収録・要照合",
     "source": "H. P. Lovecraft Archive — Fiction: publication order / chronological order",
-    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx",
+    "synopsis": "墓荒らしを趣味とする二人の男は、古い墓から奇怪な護符を持ち帰る。その後、説明のつかない気配と獣のような存在に追われ始め、盗み出した品が呼び寄せたものの正体を知ることになる。",
+    "keywords": [
+      "墓荒らし",
+      "遺物",
+      "呪い",
+      "オカルト",
+      "怪異"
+    ],
+    "summaryType": "ネタバレ控えめの簡易紹介"
   },
   {
     "id": "fiction-016",
@@ -221,7 +355,16 @@
     "summary": "山中の集落を襲う正体不明の恐怖を描く。",
     "verification": "書誌データ初期収録・要照合",
     "source": "H. P. Lovecraft Archive — Fiction: publication order / chronological order",
-    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx",
+    "synopsis": "山間の孤立した集落で、人々が夜ごと正体不明の恐怖に襲われる。語り手は事件の原因を調べるため、荒れ果てた屋敷や地下の空間へ足を踏み入れ、土地に根付いた忌まわしい秘密を追う。",
+    "keywords": [
+      "山村",
+      "血統",
+      "地下",
+      "怪物",
+      "恐怖"
+    ],
+    "summaryType": "ネタバレ控えめの簡易紹介"
   },
   {
     "id": "fiction-017",
@@ -235,7 +378,16 @@
     "summary": "古い屋敷の地下に隠された一族の秘密を描く。",
     "verification": "書誌データ初期収録・要照合",
     "source": "H. P. Lovecraft Archive — Fiction: publication order / chronological order",
-    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx",
+    "synopsis": "先祖伝来の屋敷に戻ったデルポア家の末裔は、修復した城館で壁の中を走る鼠の音を聞く。調査は屋敷の地下に隠された巨大な空間へと及び、一族の歴史に刻まれた恐るべき過去を暴き出す。",
+    "keywords": [
+      "屋敷",
+      "地下",
+      "一族",
+      "食人",
+      "記憶"
+    ],
+    "summaryType": "ネタバレ控えめの簡易紹介"
   },
   {
     "id": "fiction-018",
@@ -249,7 +401,16 @@
     "summary": "ニューイングランドの古い町で行われる奇怪な祭儀を描く。",
     "verification": "書誌データ初期収録・要照合",
     "source": "H. P. Lovecraft Archive — Fiction: publication order / chronological order",
-    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx",
+    "synopsis": "先祖の血を引く語り手は、古い伝統に従ってニューイングランドの港町キングスポートを訪れる。町では古い祭りが執り行われ、地下へ続く道の先で、地上の住人には理解しがたい儀式が始まる。",
+    "keywords": [
+      "ニューイングランド",
+      "祭儀",
+      "祖先",
+      "地下",
+      "魔術"
+    ],
+    "summaryType": "ネタバレ控えめの簡易紹介"
   },
   {
     "id": "fiction-019",
@@ -263,7 +424,16 @@
     "summary": "怪異の本質をめぐる対話と体験を描く。",
     "verification": "書誌データ初期収録・要照合",
     "source": "H. P. Lovecraft Archive — Fiction: publication order / chronological order",
-    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx",
+    "synopsis": "墓地の近くで怪談の可能性を論じる二人の作家。議論は、言葉で名づけられない怪異が存在しうるかという問題へ進む。やがて彼らは、理屈だけでは片づけられない出来事に直面する。",
+    "keywords": [
+      "怪異",
+      "実在",
+      "想像力",
+      "墓地",
+      "対話"
+    ],
+    "summaryType": "ネタバレ控えめの簡易紹介"
   },
   {
     "id": "fiction-020",
@@ -277,7 +447,16 @@
     "summary": "潜水艦乗組員が海底で遭遇する異様な遺跡を描く。",
     "verification": "書誌データ初期収録・要照合",
     "source": "H. P. Lovecraft Archive — Fiction: publication order / chronological order",
-    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx",
+    "synopsis": "第一次世界大戦中、ドイツ潜水艦の艦長が残した記録。海底で発見された異様な彫像をきっかけに、乗組員たちは不可解な現象に見舞われる。深海へ進むにつれて、艦長の記録は現実感を失っていく。",
+    "keywords": [
+      "潜水艦",
+      "海底",
+      "遺跡",
+      "ドイツ海軍",
+      "狂気"
+    ],
+    "summaryType": "ネタバレ控えめの簡易紹介"
   },
   {
     "id": "fiction-021",
@@ -291,7 +470,16 @@
     "summary": "墓地の地下納骨所で起こる恐怖を描く。",
     "verification": "書誌データ初期収録・要照合",
     "source": "H. P. Lovecraft Archive — Fiction: publication order / chronological order",
-    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx",
+    "synopsis": "墓地の地下納骨所に閉じ込められた葬儀屋ジョージ・バーチ。脱出を試みる彼の前には、狭い空間と遺体がもたらす危機が立ちはだかる。閉所での恐怖と皮肉な結末を描く短編。",
+    "keywords": [
+      "墓地",
+      "納骨所",
+      "死体",
+      "閉所",
+      "恐怖"
+    ],
+    "summaryType": "ネタバレ控えめの簡易紹介"
   },
   {
     "id": "fiction-022",
@@ -305,7 +493,16 @@
     "summary": "孤独な語り手が自己の正体に直面する作品。",
     "verification": "書誌データ初期収録・要照合",
     "source": "H. P. Lovecraft Archive — Fiction: publication order / chronological order",
-    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx",
+    "synopsis": "暗い城の中で孤独に暮らし、外の世界を知らずに育った語り手は、光と人々を求めて城を出る。初めて人間社会に触れようとした彼を待っていたのは、自らの存在についての衝撃的な認識だった。",
+    "keywords": [
+      "孤独",
+      "城",
+      "自己認識",
+      "正体",
+      "ゴシック"
+    ],
+    "summaryType": "ネタバレ控えめの簡易紹介"
   },
   {
     "id": "fiction-023",
@@ -319,7 +516,16 @@
     "summary": "アイルランドの沼地にまつわる怪異譚。",
     "verification": "書誌データ初期収録・要照合",
     "source": "H. P. Lovecraft Archive — Fiction: publication order / chronological order",
-    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx",
+    "synopsis": "アイルランドの古い土地に屋敷を建てようとした男は、沼地を排水する工事を始める。土地に伝わる伝説を無視した計画は、夜ごと現れる奇怪な光景と古代の記憶を呼び覚ます。",
+    "keywords": [
+      "アイルランド",
+      "沼地",
+      "伝説",
+      "遺跡",
+      "怪異"
+    ],
+    "summaryType": "ネタバレ控えめの簡易紹介"
   },
   {
     "id": "fiction-024",
@@ -333,7 +539,16 @@
     "summary": "ニューヨークの一地区を舞台にした怪奇小説。",
     "verification": "書誌データ初期収録・要照合",
     "source": "H. P. Lovecraft Archive — Fiction: publication order / chronological order",
-    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx",
+    "synopsis": "ニューヨークの警察官トマス・マローンは、レッド・フック地区に広がる犯罪や奇妙な集団を調査する。移民街の地下に潜む秘密と、異国の儀式をめぐる恐怖が描かれる。",
+    "keywords": [
+      "ニューヨーク",
+      "移民街",
+      "秘密結社",
+      "魔術",
+      "都市怪談"
+    ],
+    "summaryType": "ネタバレ控えめの簡易紹介"
   },
   {
     "id": "fiction-025",
@@ -347,7 +562,16 @@
     "summary": "隕石とともに飛来した地球外の未知の現象を描く。",
     "verification": "書誌データ初期収録・要照合",
     "source": "H. P. Lovecraft Archive — Fiction: publication order / chronological order",
-    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx",
+    "synopsis": "田舎の農場に落ちた隕石の周囲で、植物や動物に異常な変化が起こり始める。そこに現れたものは既知の色彩や科学の分類に収まらず、土地と住民を静かに侵食していく。",
+    "keywords": [
+      "隕石",
+      "宇宙",
+      "未知の色",
+      "農場",
+      "汚染"
+    ],
+    "summaryType": "ネタバレ控えめの簡易紹介"
   },
   {
     "id": "fiction-026",
@@ -361,7 +585,16 @@
     "summary": "複数の記録を通じて、太古の存在とその信奉者の痕跡を追う。",
     "verification": "書誌データ初期収録・要照合",
     "source": "H. P. Lovecraft Archive — Fiction: publication order / chronological order",
-    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx",
+    "synopsis": "ある研究者の遺稿を調べる語り手は、各地に残された彫像、夢の報告、警察記録をつなぎ合わせる。断片的な証拠は、太古から眠る巨大な存在クトゥルフと、その復活を待つ人々の存在を示していく。",
+    "keywords": [
+      "クトゥルフ",
+      "ルルイエ",
+      "夢",
+      "カルト",
+      "宇宙的恐怖"
+    ],
+    "summaryType": "ネタバレ控えめの簡易紹介"
   },
   {
     "id": "fiction-027",
@@ -375,7 +608,16 @@
     "summary": "低温によって生を保とうとする医師を描く。",
     "verification": "書誌データ初期収録・要照合",
     "source": "H. P. Lovecraft Archive — Fiction: publication order / chronological order",
-    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx",
+    "synopsis": "語り手は隣室に住む医師ムニョスと知り合う。医師は極端に低い室温を保つことで生命を維持しているように見え、その奇妙な生活には、医学の常識を超えた秘密が隠されていた。",
+    "keywords": [
+      "医師",
+      "低温",
+      "延命",
+      "アパート",
+      "身体 horror"
+    ],
+    "summaryType": "ネタバレ控えめの簡易紹介"
   },
   {
     "id": "fiction-028",
@@ -389,7 +631,16 @@
     "summary": "プロヴィデンスの古い家にまつわる怪異を調査する。",
     "verification": "書誌データ初期収録・要照合",
     "source": "H. P. Lovecraft Archive — Fiction: publication order / chronological order",
-    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx",
+    "synopsis": "プロヴィデンスに実在する古い家には、住人が病や不可解な死に見舞われるという噂がある。語り手と叔父は家の歴史と地下室を調査し、建物に潜む異常の正体を突き止めようとする。",
+    "keywords": [
+      "プロヴィデンス",
+      "屋敷",
+      "地下室",
+      "吸血",
+      "調査"
+    ],
+    "summaryType": "ネタバレ控えめの簡易紹介"
   },
   {
     "id": "fiction-029",
@@ -403,7 +654,16 @@
     "summary": "マサチューセッツ州の架空の村で起こる異形の存在をめぐる物語。",
     "verification": "書誌データ初期収録・要照合",
     "source": "H. P. Lovecraft Archive — Fiction: publication order / chronological order",
-    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx",
+    "synopsis": "マサチューセッツ州の孤立した村ダンウィッチで、ウィルバー・ウェイトリーという異様な少年が成長する。彼の家族が隠す秘密と、周囲で起こる怪現象は、やがて村全体を脅かす事件へ発展する。",
+    "keywords": [
+      "ダンウィッチ",
+      "ウィルバー・ウェイトリー",
+      "禁断の書",
+      "異形",
+      "儀式"
+    ],
+    "summaryType": "ネタバレ控えめの簡易紹介"
   },
   {
     "id": "fiction-030",
@@ -417,7 +677,16 @@
     "summary": "通信や手紙を通じて、人間以外の知性との接触を描く。",
     "verification": "書誌データ初期収録・要照合",
     "source": "H. P. Lovecraft Archive — Fiction: publication order / chronological order",
-    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx",
+    "synopsis": "バーモント州の洪水後、川辺で奇妙な遺体や噂が報告される。大学教授アルバート・ウィルマースは地元の男と手紙を交わし、山中に潜む人間以外の知性と、その接触方法について知ることになる。",
+    "keywords": [
+      "ミ＝ゴ",
+      "通信",
+      "ヴァーモント",
+      "宇宙",
+      "陰謀"
+    ],
+    "summaryType": "ネタバレ控えめの簡易紹介"
   },
   {
     "id": "fiction-031",
@@ -431,7 +700,16 @@
     "summary": "南極探検隊が太古の地球史に関わる遺跡を発見する。",
     "verification": "書誌データ初期収録・要照合",
     "source": "H. P. Lovecraft Archive — Fiction: publication order / chronological order",
-    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx",
+    "synopsis": "南極探検隊は、山脈の奥で未知の巨大遺跡を発見する。調査が進むにつれ、地球の生命史よりはるか以前に存在した文明と、その滅亡の痕跡が明らかになる。語り手は人類にとって危険な発見を公表すべきか葛藤する。",
+    "keywords": [
+      "南極",
+      "探検",
+      "古のもの",
+      "ショゴス",
+      "太古の文明"
+    ],
+    "summaryType": "ネタバレ控えめの簡易紹介"
   },
   {
     "id": "fiction-032",
@@ -445,7 +723,16 @@
     "summary": "海辺の町インスマスで語り手が遭遇する秘密を描く。",
     "verification": "書誌データ初期収録・要照合",
     "source": "H. P. Lovecraft Archive — Fiction: publication order / chronological order",
-    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx",
+    "synopsis": "旅行中の語り手は、衰退した港町インスマスに立ち寄る。町の住民は外部の人間を警戒し、奇妙な容貌と不穏な噂を持つ。夜の町を探索するうち、語り手は町と海にまつわる秘密に近づいていく。",
+    "keywords": [
+      "インスマス",
+      "港町",
+      "深きもの",
+      "血統",
+      "海"
+    ],
+    "summaryType": "ネタバレ控えめの簡易紹介"
   },
   {
     "id": "fiction-033",
@@ -459,7 +746,16 @@
     "summary": "意識の交換と人類以前の文明をめぐる物語。",
     "verification": "書誌データ初期収録・要照合",
     "source": "H. P. Lovecraft Archive — Fiction: publication order / chronological order",
-    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx",
+    "synopsis": "大学教授ネイサン・ピースリーは、数年間にわたる記憶の喪失と異常な人格変化を経験する。回復後も残る夢と記憶の断片を追い、オーストラリアの砂漠で発見された遺跡へ向かう。そこには時間と意識を超えた文明の痕跡があった。",
+    "keywords": [
+      "大いなる種族",
+      "意識交換",
+      "時間",
+      "古代文明",
+      "記憶"
+    ],
+    "summaryType": "ネタバレ控えめの簡易紹介"
   },
   {
     "id": "fiction-034",
@@ -473,6 +769,15 @@
     "summary": "プロヴィデンスの教会に隠された暗黒の存在を描く。",
     "verification": "書誌データ初期収録・要照合",
     "source": "H. P. Lovecraft Archive — Fiction: publication order / chronological order",
-    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/publish.aspx",
+    "synopsis": "作家ロバート・ブレイクはプロヴィデンスの廃教会に興味を持ち、内部に残された奇妙な物品を調べ始める。教会の過去と暗闇に潜む存在を知るにつれ、彼の調査は危険なものへと変わっていく。",
+    "keywords": [
+      "プロヴィデンス",
+      "教会",
+      "輝くトラペゾヘドロン",
+      "闇",
+      "ロバート・ブレイク"
+    ],
+    "summaryType": "ネタバレ控えめの簡易紹介"
   }
 ]
