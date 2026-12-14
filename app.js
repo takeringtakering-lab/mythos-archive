@@ -1,7 +1,7 @@
 let works=[];let view="home",lastView="works",query="",formFilter="all";
 const $=s=>document.querySelector(s);
 async function init(){try{const res=await fetch("./works.json");if(!res.ok)throw new Error("data");works=await res.json();}catch(e){$("#catalogue").innerHTML="<p>作品データを読み込めませんでした。通信状態を確認してください。</p>";return;}$("#total").textContent=works.length;render();}
-function show(v){view=v;document.querySelectorAll(".view").forEach(x=>x.hidden=true);$("#"+v+"View").hidden=false;document.querySelectorAll(".nav").forEach(x=>x.classList.toggle("active",x.dataset.view===v));window.scrollTo({top:0,behavior:"smooth"});}
+function show(v){view=v;document.querySelectorAll(".view").forEach(x=>x.hidden=true);$("#"+v+"View").hidden=false;document.querySelectorAll(".nav").forEach(x=>x.classList.toggle("active",x.dataset.view===v));}
 function esc(s=""){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
 function card(w){return `<button class="record-card" data-id="${w.id}"><span class="tag">${esc(w.form)}</span><h3>${esc(w.title)}</h3><div class="original">${esc(w.originalTitle)}</div><p>${esc(w.summary)}</p><span class="meta">執筆 ${esc(w.composition)}　/　初出 ${esc(w.firstPublication)}</span></button>`;}
 function row(w){
@@ -11,7 +11,7 @@ function row(w){
   const details=size==="small"?"":size==="medium"?`<p>${esc(w.summary)}</p>`:`<p>${esc(w.summary)}</p><div class="mini-keywords">${(w.keywords||[]).slice(0,4).map(k=>`<span>${esc(k)}</span>`).join("")}</div>`;
   return `<button class="record-card catalog-card size-${size}" data-id="${w.id}"><span class="tag">${esc(w.form)}</span><h3>${esc(w.title)}</h3><div class="original">${esc(w.originalTitle)}</div>${details}<span class="meta">執筆 ${esc(w.composition)} / 初出 ${esc(w.firstPublication)}</span></button>`;
  }
- return `<button class="record-row" data-id="${w.id}"><div class="date-col"><span>初出</span><b>${esc(w.firstPublication)}</b><small>執筆 ${esc(w.composition)}</small></div><div><span class="tag">${esc(w.form)}</span><h3>${esc(w.title)}</h3><div class="original">${esc(w.originalTitle)}</div><p>${esc(w.venue)}</p></div></button>`;
+ return `<button class="record-row size-${localStorage.getItem("ma-size")||"medium"}" data-id="${w.id}"><div class="date-col"><span>初出</span><b>${esc(w.firstPublication)}</b><small>執筆 ${esc(w.composition)}</small></div><div><span class="tag">${esc(w.form)}</span><h3>${esc(w.title)}</h3><div class="original">${esc(w.originalTitle)}</div><p>${esc(w.venue)}</p></div></button>`;
 }
 function sortData(a){let mode=$("#sort").value;return [...a].sort((x,y)=>mode==="title"?x.originalTitle.localeCompare(y.originalTitle):mode==="composition"?x.composition.localeCompare(y.composition):x.firstPublication.localeCompare(y.firstPublication));}
 function render(){let featured=works.filter(w=>["The Call of Cthulhu","The Dunwich Horror","At the Mountains of Madness","The Shadow over Innsmouth"].includes(w.originalTitle));$("#featured").innerHTML=featured.map(card).join("");filter();}
@@ -20,27 +20,23 @@ function detail(id){let w=works.find(x=>x.id===id);if(!w)return;lastView=view;$(
 document.addEventListener("click",e=>{let n=e.target.closest("[data-view]");if(n)show(n.dataset.view);let g=e.target.closest("[data-go]");if(g)show(g.dataset.go);let r=e.target.closest("[data-id]");if(r)detail(r.dataset.id);});
 $("#back").onclick=()=>show(lastView);$("#sort").onchange=filter;$("#form").onchange=e=>{formFilter=e.target.value;filter();};$("#search").oninput=e=>{query=e.target.value;filter();if(query&&view!=="works")show("works");};document.addEventListener("keydown",e=>{if(e.key==="/"&&document.activeElement.tagName!=="INPUT"){e.preventDefault();$("#search").focus();}});
 // 表示設定：端末内に保存
-const settingIds=["textSize","iconSize","density","layoutMode","cardSize"];
 function applySettings(){
- const vals={textSize:localStorage.getItem("ma-text")||"100",iconSize:localStorage.getItem("ma-icon")||"100",density:localStorage.getItem("ma-density")||"1",layoutMode:localStorage.getItem("ma-layout")||"list",cardSize:localStorage.getItem("ma-card-size")||"medium"};
- settingIds.forEach(id=>{const el=$("#"+id);if(el)el.value=vals[id];});
- document.documentElement.style.setProperty("--user-scale",Number(vals.textSize)/100);
- document.documentElement.style.setProperty("--icon-scale",Number(vals.iconSize)/100);
- document.body.dataset.density=vals.density;document.body.dataset.cardSize=vals.cardSize;
- $("#textSizeValue").textContent=vals.textSize==="100"?"標準":vals.textSize+"%";
- $("#iconSizeValue").textContent=vals.iconSize==="100"?"標準":vals.iconSize+"%";
- $("#densityValue").textContent=["ゆったり","標準","コンパクト"][Number(vals.density)];
- $("#layoutValue").textContent=vals.layoutMode==="cards"?"カード":"リスト";
- $("#cardSizeValue").textContent={small:"小",medium:"中",large:"大"}[vals.cardSize];
+ const size=localStorage.getItem("ma-size")||"medium";
+ const text=localStorage.getItem("ma-text-step")||"2";
+ const theme=localStorage.getItem("ma-theme")||"dark";
+ document.body.dataset.size=size;
+ document.body.dataset.textSize=text;
+ document.documentElement.dataset.theme=theme;
+ document.querySelectorAll("#iconChoices [data-size]").forEach(b=>b.classList.toggle("selected",b.dataset.size===size));
+ document.querySelectorAll("#textChoices [data-text]").forEach(b=>b.classList.toggle("selected",b.dataset.text===text));
+ document.querySelectorAll("#themeChoices [data-theme]").forEach(b=>b.classList.toggle("selected",b.dataset.theme===theme));
  filter();
 }
 $("#settingsToggle").onclick=()=>{$("#settingsPanel").hidden=!$("#settingsPanel").hidden;};
 $("#settingsClose").onclick=()=>$("#settingsPanel").hidden=true;
-$("#textSize").oninput=e=>{localStorage.setItem("ma-text",e.target.value);applySettings();};
-$("#iconSize").oninput=e=>{localStorage.setItem("ma-icon",e.target.value);applySettings();};
-$("#density").oninput=e=>{localStorage.setItem("ma-density",e.target.value);applySettings();};
-$("#layoutMode").onchange=e=>{localStorage.setItem("ma-layout",e.target.value);applySettings();};
-$("#cardSize").onchange=e=>{localStorage.setItem("ma-card-size",e.target.value);applySettings();};
-$("#settingsReset").onclick=()=>{["ma-text","ma-icon","ma-density","ma-layout","ma-card-size"].forEach(k=>localStorage.removeItem(k));applySettings();};
+$("#iconChoices").onclick=e=>{const b=e.target.closest("[data-size]");if(!b)return;localStorage.setItem("ma-size",b.dataset.size);applySettings();};
+$("#textChoices").onclick=e=>{const b=e.target.closest("[data-text]");if(!b)return;localStorage.setItem("ma-text-step",b.dataset.text);applySettings();};
+$("#themeChoices").onclick=e=>{const b=e.target.closest("[data-theme]");if(!b)return;localStorage.setItem("ma-theme",b.dataset.theme);applySettings();};
+$("#settingsReset").onclick=()=>{["ma-size","ma-text-step","ma-theme"].forEach(k=>localStorage.removeItem(k));applySettings();};
 applySettings();
 if("serviceWorker"in navigator&&location.protocol.startsWith("http"))window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));init();

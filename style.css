@@ -43,3 +43,63 @@ body[data-density="0"] .record-list{gap:14px}
 body[data-density="2"] .record-list.card-layout{gap:6px}
 body[data-density="0"] .record-list.card-layout{gap:16px}
 @media(max-width:760px){.record-list.card-layout{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.record-list.card-layout .catalog-card{padding:10px}.catalog-card.size-medium h3{font-size:14px}.catalog-card.size-large h3{font-size:16px}.catalog-card p{font-size:10px}.catalog-card .meta{font-size:8px}}
+
+/* v0.5 user controls: compactness, five typography steps, light theme */
+:root[data-theme="light"]{
+ --bg:#f4f1e9;--panel:#fffdf7;--panel2:#eee9dc;--paper:#28251f;--ink:#302d27;
+ --muted:#716b5e;--line:#d7cfbf;--gold:#80633a;--red:#8f4842;
+}
+:root[data-theme="light"] .topbar,:root[data-theme="light"] .sidebar{background:#eee9dc}
+:root[data-theme="light"] .settings-panel{background:#fffdf7}
+:root[data-theme="light"] .feature{background:linear-gradient(145deg,#fffdf7,#eee9dc)}
+:root[data-theme="light"] .synopsis{background:#eee9dc}
+:root[data-theme="light"] .tag,:root[data-theme="light"] .keyword,:root[data-theme="light"] .mini-keywords span{border-color:#b9a681}
+:root[data-theme="light"] .nav.active,:root[data-theme="light"] .nav:hover{background:#e4dece}
+.settings-panel{grid-template-columns:1fr;gap:14px}
+.setting-group{display:flex;flex-direction:column;gap:7px;color:var(--ink);font-size:13px}
+.setting-group small{font-size:10px;color:var(--muted)}
+.choice-row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.choice-row button{min-width:54px;min-height:42px;padding:7px 13px;border:1px solid var(--line);background:var(--panel2);color:var(--ink);cursor:pointer;border-radius:4px}
+.choice-row button.selected{border-color:var(--gold);background:var(--gold);color:#fff}
+.text-choices button{width:52px;height:48px;display:flex;align-items:center;justify-content:center}
+.settings-panel .settings-title{grid-column:1}
+.settings-panel .settings-note{grid-column:1}
+.settings-panel #settingsReset{justify-self:start}
+body[data-size="small"] .record-row{padding:7px 9px;gap:8px;grid-template-columns:94px 1fr}
+body[data-size="small"] .record-row h3{font-size:14px;margin:2px 0}
+body[data-size="small"] .record-row p{display:none}
+body[data-size="small"] .record-row .tag{font-size:8px;padding:1px 5px}
+body[data-size="small"] .record-row .original{font-size:10px}
+body[data-size="small"] .record-row .date-col b{font-size:12px}
+body[data-size="medium"] .record-row{padding:13px;gap:10px}
+body[data-size="large"] .record-row{padding:21px;gap:16px;grid-template-columns:145px 1fr}
+body[data-size="large"] .record-row h3{font-size:21px}
+body[data-size="large"] .record-row p{font-size:13px}
+body[data-size="large"] .record-row .original{font-size:14px}
+body[data-size="small"] .record-list{gap:5px}
+body[data-size="large"] .record-list{gap:13px}
+body[data-size="small"] .catalog-card{padding:8px}
+body[data-size="large"] .catalog-card{padding:20px}
+body[data-text-size="0"]{--type-scale:.82}
+body[data-text-size="1"]{--type-scale:.91}
+body[data-text-size="2"]{--type-scale:1}
+body[data-text-size="3"]{--type-scale:1.10}
+body[data-text-size="4"]{--type-scale:1.20}
+.record-row h3,.record-card h3{font-size:calc(18px * var(--type-scale,1))!important}
+.record-row .original,.record-card .original{font-size:calc(12px * var(--type-scale,1))}
+.record-row p,.record-card p{font-size:calc(12px * var(--type-scale,1))}
+.record-row .date-col span,.record-row .date-col small{font-size:calc(10px * var(--type-scale,1))}
+.record-row .date-col b{font-size:calc(15px * var(--type-scale,1))}
+.record-row .tag,.record-card .tag{font-size:calc(9px * var(--type-scale,1))}
+.record-row .meta,.record-card .meta{font-size:calc(10px * var(--type-scale,1))}
+@media(max-width:760px){
+ body[data-size="small"] .record-row{grid-template-columns:84px 1fr}
+ body[data-size="large"] .record-row{grid-template-columns:112px 1fr}
+ .settings-panel{grid-template-columns:1fr}
+}
+
+/* v0.6: make the size choices themselves visually obvious */
+#iconChoices button:nth-child(1){font-size:14px;min-width:64px}
+#iconChoices button:nth-child(2){font-size:21px;min-width:72px}
+#iconChoices button:nth-child(3){font-size:29px;min-width:80px}
+#textChoices button{min-width:52px}
