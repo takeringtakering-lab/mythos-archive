@@ -103,3 +103,16 @@ body[data-text-size="4"]{--type-scale:1.20}
 #iconChoices button:nth-child(2){font-size:21px;min-width:72px}
 #iconChoices button:nth-child(3){font-size:29px;min-width:80px}
 #textChoices button{min-width:52px}
+
+/* v0.7: force consistent, tappable preference controls */
+.choice-row button{
+ appearance:none;-webkit-appearance:none;
+ background:var(--panel2)!important;color:var(--ink)!important;
+ border:1px solid var(--line)!important;border-radius:5px;
+ cursor:pointer;touch-action:manipulation;pointer-events:auto;
+}
+.choice-row button.selected{
+ background:var(--gold)!important;color:#fff!important;
+ border-color:var(--gold)!important;
+}
+.choice-row button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}

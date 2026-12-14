@@ -34,9 +34,20 @@ function applySettings(){
 }
 $("#settingsToggle").onclick=()=>{$("#settingsPanel").hidden=!$("#settingsPanel").hidden;};
 $("#settingsClose").onclick=()=>$("#settingsPanel").hidden=true;
-$("#iconChoices").onclick=e=>{const b=e.target.closest("[data-size]");if(!b)return;localStorage.setItem("ma-size",b.dataset.size);applySettings();};
-$("#textChoices").onclick=e=>{const b=e.target.closest("[data-text]");if(!b)return;localStorage.setItem("ma-text-step",b.dataset.text);applySettings();};
-$("#themeChoices").onclick=e=>{const b=e.target.closest("[data-theme]");if(!b)return;localStorage.setItem("ma-theme",b.dataset.theme);applySettings();};
+function bindChoiceGroup(id,selector,key){
+ const group=$(id);
+ group.addEventListener("click",e=>{
+  const button=e.target.closest(selector);
+  if(!button||!group.contains(button))return;
+  e.preventDefault();
+  e.stopPropagation();
+  localStorage.setItem(key,button.dataset.size??button.dataset.text??button.dataset.theme);
+  applySettings();
+ });
+}
+bindChoiceGroup("#iconChoices","[data-size]","ma-size");
+bindChoiceGroup("#textChoices","[data-text]","ma-text-step");
+bindChoiceGroup("#themeChoices","[data-theme]","ma-theme");
 $("#settingsReset").onclick=()=>{["ma-size","ma-text-step","ma-theme"].forEach(k=>localStorage.removeItem(k));applySettings();};
 applySettings();
 if("serviceWorker"in navigator&&location.protocol.startsWith("http"))window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));init();
