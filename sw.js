@@ -1,5 +1,5 @@
-const CACHE="mythos-archive-v9";
-const CORE=["./","./index.html","./style.css","./app.js","./works.json","./manifest.webmanifest","./icon.svg"];
+const CACHE="mythos-archive-v10";
+const CORE=["./","./index.html","./style.css","./app.js","./works.json","./entities.json","./manifest.webmanifest","./icon.svg"];
 self.addEventListener("install",event=>{
  event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(CORE)).then(()=>self.skipWaiting()));
 });

@@ -1,6 +1,6 @@
-let works=[];let view="home",lastView="works",query="",formFilter="all";
+let works=[];let entities=[];let view="home",lastView="works",query="",formFilter="all";
 const $=s=>document.querySelector(s);
-async function init(){try{const res=await fetch("./works.json");if(!res.ok)throw new Error("data");works=await res.json();}catch(e){$("#catalogue").innerHTML="<p>作品データを読み込めませんでした。通信状態を確認してください。</p>";return;}$("#total").textContent=works.length;render();}
+async function init(){try{const [wr,er]=await Promise.all([fetch("./works.json"),fetch("./entities.json")]);if(!wr.ok||!er.ok)throw new Error("data");works=await wr.json();entities=await er.json();}catch(e){$("#catalogue").innerHTML="<p>データを読み込めませんでした。通信状態を確認してください。</p>";return;}$("#total").textContent=works.length;render();renderEntities();}
 function show(v){view=v;document.querySelectorAll(".view").forEach(x=>x.hidden=true);$("#"+v+"View").hidden=false;document.querySelectorAll(".nav").forEach(x=>x.classList.toggle("active",x.dataset.view===v));}
 function esc(s=""){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
 function card(w){return `<button class="record-card" data-id="${w.id}"><span class="tag">${esc(w.form)}</span><h3>${esc(w.title)}</h3><div class="original">${esc(w.originalTitle)}</div><p>${esc(w.summary)}</p><span class="meta">執筆 ${esc(w.composition)}　/　初出 ${esc(w.firstPublication)}</span></button>`;}
@@ -17,6 +17,22 @@ function sortData(a){let mode=$("#sort").value;return [...a].sort((x,y)=>mode===
 function render(){let featured=works.filter(w=>["The Call of Cthulhu","The Dunwich Horror","At the Mountains of Madness","The Shadow over Innsmouth"].includes(w.originalTitle));$("#featured").innerHTML=featured.map(card).join("");filter();}
 function filter(){let q=query.toLocaleLowerCase();let list=works.filter(w=>(formFilter==="all"||w.form===formFilter)&&[w.title,w.originalTitle,w.composition,w.firstPublication,w.venue,w.summary,...(w.keywords||[])].join(" ").toLocaleLowerCase().includes(q));$("#count").textContent=`${list.length} / ${works.length} 件`;$("#catalogue").classList.toggle("card-layout",localStorage.getItem("ma-layout")==="cards");$("#catalogue").innerHTML=sortData(list).map(row).join("")||"<p class='muted'>該当する作品はありません。</p>";}
 function detail(id){let w=works.find(x=>x.id===id);if(!w)return;lastView=view;$("#detail").innerHTML=`<span class="tag">${esc(w.form)}</span><h2>${esc(w.title)}</h2><div class="original large">${esc(w.originalTitle)}</div><section class="synopsis"><h3>あらすじ・作品概要</h3><p>${esc(w.summary)}</p><small>※現在は簡易紹介です。詳細な内容・解釈は資料照合のうえ順次拡充します。</small></section><section class="keyword-section"><h3>人物・固有名詞／キーワード</h3><div class="keyword-list">${(w.keywords||[]).map(k=>`<span class="keyword">${esc(k)}</span>`).join("")}</div></section><div class="detail-meta"><div><span>執筆時期</span><b>${esc(w.composition)}</b></div><div><span>初出</span><b>${esc(w.firstPublication)}</b></div><div><span>掲載誌・刊行物</span><b>${esc(w.venue)}</b></div><div><span>形式</span><b>${esc(w.form)}</b></div></div><h3>書誌メモ</h3><p>${esc(w.verification)}</p><h3>出典</h3><p>${esc(w.source)}</p><a href="${esc(w.sourceUrl)}" target="_blank" rel="noopener">出典ページを開く ↗</a>`;show("detail");}
+function renderEntities(){
+ const q=($("#entitySearch")?.value||"").toLowerCase();
+ const cat=$("#entityCategory")?.value||"all";
+ const list=entities.filter(x=>(cat==="all"||x.category===cat)&&[x.name,x.original,x.type,x.desc,...x.works].join(" ").toLowerCase().includes(q));
+ $("#entityCount").textContent=`${list.length} / ${entities.length} 件`;
+ $("#entityList").innerHTML=list.map(x=>`<button class="entity-card" data-entity="${esc(x.id)}"><span class="tag">${esc(x.category)}</span><h3>${esc(x.name)}</h3><div class="original">${esc(x.original)}</div><p>${esc(x.desc.slice(0,92))}…</p><span class="meta">関連作品 ${x.works.length}件</span></button>`).join("")||"<p class='muted'>該当する項目はありません。</p>";
+}
+function entityDetail(id){
+ const x=entities.find(e=>e.id===id);if(!x)return;
+ $("#entityDetail").innerHTML=`<span class="tag">${esc(x.category)} / ${esc(x.type)}</span><h2>${esc(x.name)}</h2><div class="original large">${esc(x.original)}</div>${x.image?`<figure class="entity-visual"><img src="${esc(x.image)}" alt="${esc(x.name)}の参考ビジュアル" loading="lazy"><figcaption>${esc(x.imageCredit||"参考画像")} <a href="${esc(x.source)}" target="_blank" rel="noopener">画像・出典情報 ↗</a></figcaption></figure>`:""}<section class="synopsis"><h3>概要</h3><p>${esc(x.desc)}</p></section><h3>登場する作品</h3><div class="entity-work-list">${x.works.map(t=>`<span class="keyword">${esc(t)}</span>`).join("")}</div><p class="entity-note">※ここに記載した作品名はラヴクラフト本人の作品を対象にしています。図像は原作本文の公式デザインではなく、現代の解釈図を含みます。</p><p><a href="${esc(x.source)}" target="_blank" rel="noopener">参考資料・画像の出典を開く ↗</a></p>`;
+ show("entityDetail");
+}
+$("#entitySearch").addEventListener("input",renderEntities);
+$("#entityCategory").addEventListener("change",renderEntities);
+$("#entityBack").onclick=()=>show("entities");
+document.addEventListener("click",e=>{const n=e.target.closest("[data-entity]");if(n)entityDetail(n.dataset.entity);});
 document.addEventListener("click",e=>{let n=e.target.closest("[data-view]");if(n)show(n.dataset.view);let g=e.target.closest("[data-go]");if(g)show(g.dataset.go);let r=e.target.closest("[data-id]");if(r)detail(r.dataset.id);});
 $("#back").onclick=()=>show(lastView);$("#sort").onchange=filter;$("#form").onchange=e=>{formFilter=e.target.value;filter();};$("#search").oninput=e=>{query=e.target.value;filter();if(query&&view!=="works")show("works");};document.addEventListener("keydown",e=>{if(e.key==="/"&&document.activeElement.tagName!=="INPUT"){e.preventDefault();$("#search").focus();}});
 // 表示設定：端末内に保存

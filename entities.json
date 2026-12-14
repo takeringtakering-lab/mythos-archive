@@ -1,0 +1,396 @@
+[
+  {
+    "id": "dagon",
+    "name": "ダゴン",
+    "original": "Dagon",
+    "type": "神格・存在",
+    "category": "神格・存在",
+    "works": [
+      "Dagon",
+      "The Shadow over Innsmouth"
+    ],
+    "desc": "『ダゴン』では、語り手が海底の異様な像を目撃し、古代ペリシテ人の「魚神ダゴン」に関する伝承を連想する。物語中で海底から現れる巨大な生物が「ダゴン本人」と明言されるわけではない点に注意。『インスマスを覆う影』では、オベド・マーシュの信仰と深きものどもの祭儀に「ダゴン」の名が結びつく。",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dagon.jpg",
+    "imageCredit": "Dominique Signoretによる現代の解釈図。原作挿絵ではない。",
+    "source": "https://commons.wikimedia.org/wiki/File:Dagon.jpg"
+  },
+  {
+    "id": "cthulhu",
+    "name": "クトゥルフ",
+    "original": "Cthulhu",
+    "type": "神格・存在",
+    "category": "神格・存在",
+    "works": [
+      "The Call of Cthulhu"
+    ],
+    "desc": "太古に地球へ到来し、海底都市ルルイエで眠りについているとされる巨大な存在。夢を通じて人間に影響を及ぼし、世界各地のカルトがその到来を待つ。物語は複数の証言・記録をつなぐ調査譚として、その存在を間接的に描く。",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cthulhu.jpg",
+    "imageCredit": "Wikimedia Commonsの現代イラスト。ラヴクラフト本人の図ではない。",
+    "source": "https://commons.wikimedia.org/wiki/Category:Cthulhu_Mythos_illustrations"
+  },
+  {
+    "id": "rlyeh",
+    "name": "ルルイエ",
+    "original": "R’lyeh",
+    "type": "地名・都市",
+    "category": "地名・建造物",
+    "works": [
+      "The Call of Cthulhu"
+    ],
+    "desc": "南太平洋に沈む、幾何学的な異常さを持つ古代都市。クトゥルフが眠る場所とされ、星辰の配置が整うと海上へ姿を現す。ヨハンセンの航海記録では、都市の建築そのものが人間の空間感覚を狂わせるものとして描かれる。",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/R%27lyeh_map.png",
+    "imageCredit": "ファン制作の地図・二次資料。原作の公式地図ではない。",
+    "source": "https://commons.wikimedia.org/wiki/Category:Cthulhu_Mythos_illustrations"
+  },
+  {
+    "id": "necronomicon",
+    "name": "ネクロノミコン",
+    "original": "Necronomicon",
+    "type": "書物・キーアイテム",
+    "category": "書物・キーアイテム",
+    "works": [
+      "The Dunwich Horror",
+      "The Call of Cthulhu",
+      "The Whisperer in Darkness",
+      "History of the Necronomicon"
+    ],
+    "desc": "架空の禁書。アラブ人の狂える詩人アブドゥル・アルハザードが著したとされ、異界の存在や人類以前の歴史に関する危険な知識を含む。『ダンウィッチの怪』ではアーミテッジ博士らの調査に重要な役割を果たす。",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Necronomicon.jpg",
+    "imageCredit": "現代のイメージ資料。ラヴクラフトが実在書物として制作したものではない。",
+    "source": "https://www.hplovecraft.com/writings/fiction/h.aspx"
+  },
+  {
+    "id": "deep-ones",
+    "name": "深きものども",
+    "original": "Deep Ones",
+    "type": "種族・生物",
+    "category": "神格・存在",
+    "works": [
+      "The Shadow over Innsmouth"
+    ],
+    "desc": "海中に棲む両生類的な種族。人間と交わり、子孫に世代を経て水棲の特徴が現れるとされる。インスマスの一部住民は彼らと結びついた血統を持ち、海との交換条件や祭儀を通じて関係を保っている。",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Deep_One.jpg",
+    "imageCredit": "二次創作・現代の視覚化。原作に公式図版はない。",
+    "source": "https://www.hplovecraft.com/writings/fiction/s.aspx"
+  },
+  {
+    "id": "mi-go",
+    "name": "ミ＝ゴ",
+    "original": "Mi-go",
+    "type": "種族・生物",
+    "category": "神格・存在",
+    "works": [
+      "The Whisperer in Darkness"
+    ],
+    "desc": "ヴァーモントの山岳地帯に関係する、地球外の知性体。人間の身体や脳を利用した移送・通信の技術を持つ。物語では写真、録音、手紙など近代的な通信媒体を通じて正体が少しずつ明らかになる。",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mi-Go.png",
+    "imageCredit": "現代のイラスト。原作本文の描写をもとにした視覚化。",
+    "source": "https://www.hplovecraft.com/writings/fiction/w.aspx"
+  },
+  {
+    "id": "shoggoth",
+    "name": "ショゴス",
+    "original": "Shoggoth",
+    "type": "生物・人工生命",
+    "category": "神格・存在",
+    "works": [
+      "At the Mountains of Madness"
+    ],
+    "desc": "古のものによって労働用に作られた、形を自在に変える原始的な生物。巨大な単細胞状の塊として描かれ、多数の目や器官を一時的に形成する。創造主への反乱と文明の崩壊を象徴する存在。",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Shoggoth_by_Nottsuo.jpg",
+    "imageCredit": "現代のファンアート。",
+    "source": "https://www.hplovecraft.com/writings/fiction/m.aspx"
+  },
+  {
+    "id": "elder-things",
+    "name": "古のもの",
+    "original": "Elder Things",
+    "type": "種族・文明",
+    "category": "神格・存在",
+    "works": [
+      "At the Mountains of Madness"
+    ],
+    "desc": "南極に巨大な都市を築いた、人類以前の高度な知性体。星々から地球へ到来し、生物を作り出し、長い時代にわたり地球を支配した。探検隊が発見する彫刻や遺跡から、その歴史が復元されていく。",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_One_by_Tom_Ardans.jpg",
+    "imageCredit": "現代の解釈図。",
+    "source": "https://www.hplovecraft.com/writings/fiction/m.aspx"
+  },
+  {
+    "id": "nyarlathotep",
+    "name": "ナイアーラトテップ",
+    "original": "Nyarlathotep",
+    "type": "神格・存在",
+    "category": "神格・存在",
+    "works": [
+      "Nyarlathotep",
+      "The Dream-Quest of Unknown Kadath"
+    ],
+    "desc": "『ナイアーラトテップ』ではエジプトから現れた人物の姿で都市を巡り、科学的な見世物を通じて人々を不安と崩壊へ導く。後の作品では夢の国にも関係する。作品ごとの姿や役割の違いを分けて読む必要がある。",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nyarlathotep.jpg",
+    "imageCredit": "現代のイラスト。",
+    "source": "https://www.hplovecraft.com/writings/fiction/n.aspx"
+  },
+  {
+    "id": "azathoth",
+    "name": "アザトース",
+    "original": "Azathoth",
+    "type": "神格・存在",
+    "category": "神格・存在",
+    "works": [
+      "Azathoth",
+      "The Dream-Quest of Unknown Kadath"
+    ],
+    "desc": "宇宙の中心に関わる、盲目で無知なる混沌として詩や散文に言及される存在。ラヴクラフト自身の断片的・詩的言及と、後世の作家が体系化した設定は区別して扱う。",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Azathoth.jpg",
+    "imageCredit": "現代のイラスト。",
+    "source": "https://www.hplovecraft.com/writings/fiction/a.aspx"
+  },
+  {
+    "id": "yog-sothoth",
+    "name": "ヨグ＝ソトース",
+    "original": "Yog-Sothoth",
+    "type": "神格・存在",
+    "category": "神格・存在",
+    "works": [
+      "The Dunwich Horror",
+      "The Case of Charles Dexter Ward"
+    ],
+    "desc": "時間・空間の境界を超えた存在として描かれる。『ダンウィッチの怪』ではウェイトリー家の儀式と血統に関係し、物語の怪異の核心に位置する。",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Yog-Sothoth.jpg",
+    "imageCredit": "現代のイラスト。",
+    "source": "https://www.hplovecraft.com/writings/fiction/d.aspx"
+  },
+  {
+    "id": "wilbur",
+    "name": "ウィルバー・ウェイトリー",
+    "original": "Wilbur Whateley",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Dunwich Horror"
+    ],
+    "desc": "ダンウィッチのウェイトリー家に生まれた青年。異常な速度で成長し、ネクロノミコンのラテン語版を手に入れようとミスカトニック大学を訪れる。人間離れした身体的特徴を隠している。",
+    "image": "",
+    "imageCredit": "",
+    "source": "https://www.hplovecraft.com/writings/fiction/d.aspx"
+  },
+  {
+    "id": "armitage",
+    "name": "ヘンリー・アーミテッジ",
+    "original": "Henry Armitage",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Dunwich Horror"
+    ],
+    "desc": "ミスカトニック大学の図書館長。ウィルバーの訪問を受けて禁書の閲覧を拒むが、後にダンウィッチで起こる怪異の調査と対抗に中心的な役割を担う。",
+    "image": "",
+    "imageCredit": "",
+    "source": "https://www.hplovecraft.com/writings/fiction/d.aspx"
+  },
+  {
+    "id": "obediah",
+    "name": "オベド・マーシュ",
+    "original": "Obed Marsh",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Shadow over Innsmouth"
+    ],
+    "desc": "インスマスの船長・実業家。海外航海で得た金細工や海の存在との接触を町へ持ち込み、深きものどもとの取引と町の衰退に関係する過去を持つ。",
+    "image": "",
+    "imageCredit": "",
+    "source": "https://www.hplovecraft.com/writings/fiction/s.aspx"
+  },
+  {
+    "id": "zadok",
+    "name": "ザドック・アレン",
+    "original": "Zadok Allen",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Shadow over Innsmouth"
+    ],
+    "desc": "インスマスに暮らす高齢の住民。酒に酔った状態で語り手に町の歴史、オベド・マーシュ、海の存在との契約について断片的な証言をする。町の秘密を伝える重要人物。",
+    "image": "",
+    "imageCredit": "",
+    "source": "https://www.hplovecraft.com/writings/fiction/s.aspx"
+  },
+  {
+    "id": "thurston",
+    "name": "フランシス・ウェイランド・サーストン",
+    "original": "Francis Wayland Thurston",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Call of Cthulhu"
+    ],
+    "desc": "『クトゥルフの呼び声』の調査を進める語り手。大叔父エインジェル教授の遺稿を読み解き、彫刻家の夢、カルトの記録、船乗りの証言を結びつける。",
+    "image": "",
+    "imageCredit": "",
+    "source": "https://www.hplovecraft.com/writings/fiction/c.aspx"
+  },
+  {
+    "id": "wilcox",
+    "name": "ヘンリー・アンソニー・ウィルコックス",
+    "original": "Henry Anthony Wilcox",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Call of Cthulhu"
+    ],
+    "desc": "プロヴィデンスの若い彫刻家。奇怪な夢を見て粘土の浅浮彫を制作し、その夢の内容が世界各地の異変と時期的に重なる。",
+    "image": "",
+    "imageCredit": "",
+    "source": "https://www.hplovecraft.com/writings/fiction/c.aspx"
+  },
+  {
+    "id": "johansen",
+    "name": "グスタフ・ヨハンセン",
+    "original": "Gustaf Johansen",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Call of Cthulhu"
+    ],
+    "desc": "ノルウェー人船乗り。南太平洋で遭遇した出来事を航海記録に残し、ルルイエとクトゥルフに関する直接的な証言を提供する。",
+    "image": "",
+    "imageCredit": "",
+    "source": "https://www.hplovecraft.com/writings/fiction/c.aspx"
+  },
+  {
+    "id": "carter",
+    "name": "ランドルフ・カーター",
+    "original": "Randolph Carter",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Statement of Randolph Carter",
+      "The Silver Key",
+      "The Dream-Quest of Unknown Kadath",
+      "Through the Gates of the Silver Key"
+    ],
+    "desc": "夢の国を旅する人物で、ラヴクラフト作品の複数作に登場する。『ランドルフ・カーターの陳述』では墓地の地下で起きた出来事を証言し、後の夢の国作品では探求者として描かれる。",
+    "image": "",
+    "imageCredit": "",
+    "source": "https://www.hplovecraft.com/writings/fiction/s.aspx"
+  },
+  {
+    "id": "arkham",
+    "name": "アーカム",
+    "original": "Arkham",
+    "type": "地名・都市",
+    "category": "地名・建造物",
+    "works": [
+      "The Colour out of Space",
+      "The Dunwich Horror",
+      "The Shadow over Innsmouth",
+      "The Dreams in the Witch House"
+    ],
+    "desc": "マサチューセッツ州にある架空の古い町。ミスカトニック大学を擁し、ニューイングランドの歴史や怪異を結びつける中心的な舞台の一つ。",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Map_of_the_Principal_Parts_of_Arkham,_Massachusetts.png",
+    "imageCredit": "ファン制作のアーカム市街図。原作公式地図ではない。",
+    "source": "https://www.hplovecraft.com/writings/fiction/"
+  },
+  {
+    "id": "innsmouth",
+    "name": "インスマス",
+    "original": "Innsmouth",
+    "type": "地名・都市",
+    "category": "地名・建造物",
+    "works": [
+      "The Shadow over Innsmouth"
+    ],
+    "desc": "マサチューセッツ沿岸の衰退した港町。異様な外見の住民、荒れた建物、港の臭気、海との秘密の取引が町全体を不穏な場所にしている。",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lovecraft_country.jpg",
+    "imageCredit": "ラヴクラフト作品の地理を示すファン制作地図。",
+    "source": "https://www.hplovecraft.com/writings/fiction/s.aspx"
+  },
+  {
+    "id": "dunwich",
+    "name": "ダンウィッチ",
+    "original": "Dunwich",
+    "type": "地名・村",
+    "category": "地名・建造物",
+    "works": [
+      "The Dunwich Horror"
+    ],
+    "desc": "マサチューセッツ州の人里離れた村。荒廃した農家、丘陵、古い伝承が残り、ウェイトリー家の異常な歴史と怪物の出現の舞台となる。",
+    "image": "",
+    "imageCredit": "",
+    "source": "https://www.hplovecraft.com/writings/fiction/d.aspx"
+  },
+  {
+    "id": "miskatonic",
+    "name": "ミスカトニック大学",
+    "original": "Miskatonic University",
+    "type": "建物・機関",
+    "category": "地名・建造物",
+    "works": [
+      "The Dunwich Horror",
+      "At the Mountains of Madness",
+      "The Shadow over Innsmouth"
+    ],
+    "desc": "架空の町アーカムにある大学。図書館や学術探検隊を通じて、禁書や人類以前の遺跡の調査に関わる。ラヴクラフト作品群をつなぐ架空の学術機関。",
+    "image": "",
+    "imageCredit": "",
+    "source": "https://www.hplovecraft.com/writings/fiction/"
+  },
+  {
+    "id": "exham",
+    "name": "エクハム・プライア",
+    "original": "Exham Priory",
+    "type": "建物・遺跡",
+    "category": "地名・建造物",
+    "works": [
+      "The Rats in the Walls"
+    ],
+    "desc": "イングランドのデラポーア家が修復する古い祖先の城館。地下に広大な空洞と一族の忌まわしい歴史を隠している。屋敷の壁の中から聞こえる鼠の音が調査の発端となる。",
+    "image": "",
+    "imageCredit": "",
+    "source": "https://www.hplovecraft.com/writings/fiction/r.aspx"
+  },
+  {
+    "id": "shunned-house",
+    "name": "忌み嫌われる家",
+    "original": "The Shunned House",
+    "type": "建物",
+    "category": "地名・建造物",
+    "works": [
+      "The Shunned House"
+    ],
+    "desc": "プロヴィデンスのベネフィット・ストリートにある古い家。住人が病や衰弱に襲われてきた歴史があり、地下に潜む異常な存在が調査の対象となる。",
+    "image": "",
+    "imageCredit": "",
+    "source": "https://www.hplovecraft.com/writings/fiction/s.aspx"
+  },
+  {
+    "id": "trap",
+    "name": "輝くトラペゾヘドロン",
+    "original": "Shining Trapezohedron",
+    "type": "キーアイテム",
+    "category": "書物・キーアイテム",
+    "works": [
+      "The Haunter of the Dark"
+    ],
+    "desc": "暗い教会に保管されていた多面体の遺物。内部に異様な光景を見せ、闇に関わる存在との接触を可能にする。ロバート・ブレイクが教会の秘密を調べるきっかけとなる。",
+    "image": "",
+    "imageCredit": "",
+    "source": "https://www.hplovecraft.com/writings/fiction/h.aspx"
+  },
+  {
+    "id": "silver-key",
+    "name": "銀の鍵",
+    "original": "Silver Key",
+    "type": "キーアイテム",
+    "category": "書物・キーアイテム",
+    "works": [
+      "The Silver Key",
+      "Through the Gates of the Silver Key"
+    ],
+    "desc": "ランドルフ・カーターの夢と記憶、失われた幼年期への回帰に関係する不思議な鍵。現実世界と夢の領域の境界を越える象徴的な役割を担う。",
+    "image": "",
+    "imageCredit": "",
+    "source": "https://www.hplovecraft.com/writings/fiction/s.aspx"
+  }
+]
