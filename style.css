@@ -386,3 +386,7 @@ input,select,button{letter-spacing:inherit}
 .global-back{position:fixed;z-index:29;top:12px;left:14px;display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:9px 15px;border:1px solid var(--gold);border-radius:4px;background:var(--panel2);color:var(--gold);font-size:12px;font-weight:700;box-shadow:0 5px 20px rgba(0,0,0,.35);cursor:pointer;touch-action:manipulation}.global-back[hidden]{display:none!important}.global-back:hover,.global-back:focus-visible{background:var(--gold);color:#17130d;outline:2px solid var(--paper);outline-offset:2px}
 .lovecraft-gallery figure>a{display:block;background:var(--panel2);overflow:hidden}.lovecraft-gallery figure>a img{transition:transform .25s ease}.lovecraft-gallery figure>a:hover img{transform:scale(1.035)}.lovecraft-gallery figcaption span{line-height:1.55;min-height:3em}
 @media(max-width:760px){.global-back{top:8px;left:8px;min-height:40px;padding:8px 12px;font-size:11px;max-width:48vw}.lovecraft-gallery{gap:10px}.lovecraft-gallery figure{flex-basis:78vw}}
+
+/* v2.17: double-tap active archive tab to return to its top-level list */
+.nav{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.nav-reset-pulse{outline:1px solid var(--gold);outline-offset:2px;transition:outline-color .35s}
