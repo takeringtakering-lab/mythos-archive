@@ -210,7 +210,8 @@
     "imageCredit": "現代の解釈図。",
     "source": "https://www.hplovecraft.com/writings/fiction/m.aspx",
     "aliases": [
-      "Elder Things"
+      "Elder Things",
+      "古のものの文明"
     ],
     "aliasDetails": [],
     "canonicalName": "古のもの",
@@ -1171,28 +1172,10 @@
     ],
     "desc": "精神を時空を越えて交換する能力を持つ種族。『時間からの影』の中心的存在。",
     "aliases": [
-      "Great Race of Yith"
+      "Great Race of Yith",
+      "イースの大いなる種族"
     ],
     "canonicalName": "イースの大いなる種族",
-    "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
-  },
-  {
-    "id": "elder-things-civilization",
-    "name": "古のものの文明",
-    "original": "Elder Things",
-    "type": "文明",
-    "category": "種族・生物",
-    "origin": "ラヴクラフト創案",
-    "originNote": "ラヴクラフト創案",
-    "works": [
-      "At the Mountains of Madness"
-    ],
-    "desc": "南極に巨大な都市を築いた古代種族。生物工学によってショゴスを作り出したとされる。",
-    "aliases": [
-      "Elder Things"
-    ],
-    "canonicalName": "古のものの文明",
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
   },
@@ -1379,9 +1362,7 @@
       "At the Mountains of Madness"
     ],
     "desc": "ミスカトニック大学南極探検隊の生物学者。山脈で未知の生物の遺骸を発見する。",
-    "aliases": [
-      "Lake"
-    ],
+    "aliases": [],
     "canonicalName": "レイク",
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
@@ -1398,10 +1379,7 @@
       "At the Mountains of Madness"
     ],
     "desc": "南極探検隊の技術者。探検隊の装備・輸送に関わる。",
-    "aliases": [
-      "Peabody",
-      "ピー body"
-    ],
+    "aliases": [],
     "canonicalName": "ピー body",
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
@@ -2265,5 +2243,2227 @@
     "canonicalName": "レファーツ・コーナーズ",
     "origin": "ラヴクラフト創作",
     "originNote": "作品内の架空地名"
+  },
+  {
+    "id": "nathaniel-wingate-peaslee",
+    "name": "ネイサニエル・ウィンゲート・ピースリー",
+    "original": "Nathaniel Wingate Peaslee",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Shadow out of Time"
+    ],
+    "desc": "『時空からの影』の語り手。ミスカトニック大学の政治経済学教授。1908年から1913年にかけて記憶と人格に異変が生じ、後に大いなる種族との精神交換を疑う。物語は彼が息子ウィンゲートに残す記録として語られる。",
+    "source": "https://www.hplovecraft.com/writings/fiction/s.aspx",
+    "aliases": [
+      "Nathaniel Peaslee",
+      "Peaslee",
+      "ネイサニエル・ピースリー"
+    ],
+    "aliasDetails": [],
+    "canonicalName": "ネイサニエル・ウィンゲート・ピースリー",
+    "origin": "ラヴクラフト創案・作中言及",
+    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく"
+  },
+  {
+    "id": "wingate-peaslee",
+    "name": "ウィンゲート・ピースリー",
+    "original": "Wingate Peaslee",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Shadow out of Time"
+    ],
+    "desc": "ネイサニエル・ピースリーの息子。父の異変の後も彼を見捨てず、回復後も支え続ける。父がオーストラリア遠征から帰る際に記録を託そうとする、物語の重要人物。",
+    "source": "https://www.hplovecraft.com/writings/fiction/s.aspx",
+    "aliases": [
+      "Wingate",
+      "Professor Wingate Peaslee"
+    ],
+    "aliasDetails": [],
+    "canonicalName": "ウィンゲート・ピースリー",
+    "origin": "ラヴクラフト創案・作中言及",
+    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく"
+  },
+  {
+    "id": "alice-keezar-peaslee",
+    "name": "アリス・キーズァー・ピースリー",
+    "original": "Alice Keezar Peaslee",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Shadow out of Time"
+    ],
+    "desc": "ネイサニエル・ピースリーの妻。1896年に結婚したが、夫の人格の変化を受け入れられず、後に離婚する。",
+    "source": "https://www.hplovecraft.com/writings/fiction/s.aspx",
+    "aliases": [
+      "Alice Keezar",
+      "Alice Peaslee"
+    ],
+    "aliasDetails": [],
+    "canonicalName": "アリス・キーズァー・ピースリー",
+    "origin": "ラヴクラフト創案・作中言及",
+    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく"
+  },
+  {
+    "id": "robert-peaslee",
+    "name": "ロバート・ピースリー",
+    "original": "Robert Peaslee",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Shadow out of Time"
+    ],
+    "desc": "ネイサニエルとアリスの長男。父の異変後、父との関係を断つ家族の一人として言及される。",
+    "source": "https://www.hplovecraft.com/writings/fiction/s.aspx",
+    "aliases": [],
+    "aliasDetails": [],
+    "canonicalName": "ロバート・ピースリー",
+    "origin": "ラヴクラフト創案・作中言及",
+    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく"
+  },
+  {
+    "id": "hannah-peaslee",
+    "name": "ハンナ・ピースリー",
+    "original": "Hannah Peaslee",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Shadow out of Time"
+    ],
+    "desc": "ネイサニエルとアリスの娘。父の異変後、父との関係を断つ家族の一人として言及される。",
+    "source": "https://www.hplovecraft.com/writings/fiction/s.aspx",
+    "aliases": [],
+    "aliasDetails": [],
+    "canonicalName": "ハンナ・ピースリー",
+    "origin": "ラヴクラフト創案・作中言及",
+    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく"
+  },
+  {
+    "id": "jonathan-peaslee",
+    "name": "ジョナサン・ピースリー",
+    "original": "Jonathan Peaslee",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Shadow out of Time"
+    ],
+    "desc": "ネイサニエル・ピースリーの父。マサチューセッツ州ヘイヴァヒルの出身で、ネイサニエルの家系と生い立ちを説明する箇所に登場する。",
+    "source": "https://www.hplovecraft.com/writings/fiction/s.aspx",
+    "aliases": [],
+    "aliasDetails": [],
+    "canonicalName": "ジョナサン・ピースリー",
+    "origin": "ラヴクラフト創案・作中言及",
+    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく"
+  },
+  {
+    "id": "hannah-wingate-peaslee",
+    "name": "ハンナ・ウィンゲート・ピースリー",
+    "original": "Hannah (Wingate) Peaslee",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Shadow out of Time"
+    ],
+    "desc": "ネイサニエル・ピースリーの母。ジョナサンとともに、彼の出自を説明する場面で言及される。",
+    "source": "https://www.hplovecraft.com/writings/fiction/s.aspx",
+    "aliases": [
+      "Hannah Wingate"
+    ],
+    "aliasDetails": [],
+    "canonicalName": "ハンナ・ウィンゲート・ピースリー",
+    "origin": "ラヴクラフト創案・作中言及",
+    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく"
+  },
+  {
+    "id": "william-dyer",
+    "name": "ウィリアム・ダイアー",
+    "original": "William Dyer",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Shadow out of Time",
+      "At the Mountains of Madness"
+    ],
+    "desc": "ミスカトニック大学の地質学教授。オーストラリアの探検隊に参加する。『狂気の山脈にて』の語り手でもあり、ラヴクラフト作品を横断する重要人物。",
+    "source": "https://www.hplovecraft.com/writings/fiction/s.aspx",
+    "aliases": [
+      "Professor Dyer"
+    ],
+    "aliasDetails": [],
+    "canonicalName": "ウィリアム・ダイアー",
+    "origin": "ラヴクラフト創案・作中言及",
+    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく"
+  },
+  {
+    "id": "titus-sempronius-blaesus",
+    "name": "ティトゥス・センプロニウス・ブラエスス",
+    "original": "Titus Sempronius Blaesus",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Shadow out of Time"
+    ],
+    "desc": "大いなる種族が精神を交換した相手としてネイサニエルが回想する人物。スッラの時代のローマ人で、財務官を務めたとされる。",
+    "source": "https://www.hplovecraft.com/writings/fiction/s.aspx",
+    "aliases": [
+      "Blaesus"
+    ],
+    "aliasDetails": [],
+    "canonicalName": "ティトゥス・センプロニウス・ブラエスス",
+    "origin": "ラヴクラフト創案・作中言及",
+    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく"
+  },
+  {
+    "id": "bartolomeo-corsi",
+    "name": "バルトロメオ・コルシ",
+    "original": "Bartolomeo Corsi",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Shadow out of Time"
+    ],
+    "desc": "大いなる種族による精神交換の相手として挙げられる、12世紀フィレンツェの修道士。",
+    "source": "https://www.hplovecraft.com/writings/fiction/s.aspx",
+    "aliases": [
+      "Corsi"
+    ],
+    "aliasDetails": [],
+    "canonicalName": "バルトロメオ・コルシ",
+    "origin": "ラヴクラフト創案・作中言及",
+    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく"
+  },
+  {
+    "id": "crom-ya",
+    "name": "クロム＝ヤ",
+    "original": "Crom-Ya",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Shadow out of Time"
+    ],
+    "desc": "精神交換の相手として語られる、約一万五千年前のキンメリア人の族長。ロバート・E・ハワードの創作世界を連想させる名でもある。",
+    "source": "https://www.hplovecraft.com/writings/fiction/s.aspx",
+    "aliases": [
+      "Crom-Ya"
+    ],
+    "aliasDetails": [],
+    "canonicalName": "クロム＝ヤ",
+    "origin": "ラヴクラフト創案・作中言及",
+    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく"
+  },
+  {
+    "id": "khephnes",
+    "name": "ケフネス",
+    "original": "Khephnes",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Shadow out of Time"
+    ],
+    "desc": "大いなる種族が接触した古代エジプト人。ネイサニエルの回想では、ニャルラトホテプに関する恐るべき秘密を語った人物として紹介される。",
+    "source": "https://www.hplovecraft.com/writings/fiction/s.aspx",
+    "aliases": [
+      "Khephnes"
+    ],
+    "aliasDetails": [],
+    "canonicalName": "ケフネス",
+    "origin": "ラヴクラフト創案・作中言及",
+    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく"
+  },
+  {
+    "id": "nevil-kingston-brown",
+    "name": "ネヴィル・キングストン＝ブラウン",
+    "original": "Nevil Kingston-Brown",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Shadow out of Time"
+    ],
+    "desc": "未来のオーストラリアに生きる物理学者。大いなる種族の精神交換の相手として名が挙がり、2518年に死ぬ人物とされる。",
+    "source": "https://www.hplovecraft.com/writings/fiction/s.aspx",
+    "aliases": [
+      "Neville Kingston-Brown",
+      "Kingston-Brown"
+    ],
+    "aliasDetails": [],
+    "canonicalName": "ネヴィル・キングストン＝ブラウン",
+    "origin": "ラヴクラフト創案・作中言及",
+    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく"
+  },
+  {
+    "id": "pierre-louis-montagny",
+    "name": "ピエール＝ルイ・モンマニー",
+    "original": "Pierre-Louis Montmagny",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Shadow out of Time"
+    ],
+    "desc": "ルイ13世時代のフランス人。『時間からの影』で、イースの大いなる種族に精神を移された人物の一人として言及される。原文の綴りは Pierre-Louis Montmagny。",
+    "source": "H. P. Lovecraft Archive — The Shadow out of Time",
+    "aliases": [
+      "Pierre-Louis Montmagny",
+      "Montmagny"
+    ],
+    "aliasDetails": [],
+    "canonicalName": "ピエール＝ルイ・モンマニー",
+    "origin": "ラヴクラフト創案・作中言及",
+    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/sot.aspx"
+  },
+  {
+    "id": "nug-soth",
+    "name": "ヌグ＝ソス",
+    "original": "Nug-Soth",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Shadow out of Time"
+    ],
+    "desc": "16,000年の未来における「暗黒の征服者たち」に属する魔術師。大いなる種族の精神交換の相手として登場する。",
+    "source": "https://www.hplovecraft.com/writings/fiction/s.aspx",
+    "aliases": [
+      "Nug-Soth"
+    ],
+    "aliasDetails": [],
+    "canonicalName": "ヌグ＝ソス",
+    "origin": "ラヴクラフト創案・作中言及",
+    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく"
+  },
+  {
+    "id": "sggha",
+    "name": "スグ＝ハ",
+    "original": "S’gg’ha",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Shadow out of Time"
+    ],
+    "desc": "南極の「星頭の植物食肉種族」に属する存在として、精神交換の相手の一人に挙げられる。人間ではない知性体の例。",
+    "source": "https://www.hplovecraft.com/writings/fiction/s.aspx",
+    "aliases": [
+      "S'gg'ha",
+      "Sgg-ha"
+    ],
+    "aliasDetails": [],
+    "canonicalName": "スグ＝ハ",
+    "origin": "ラヴクラフト創案・作中言及",
+    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく"
+  },
+  {
+    "id": "theodotides",
+    "name": "テオドティデス",
+    "original": "Theodotides",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Shadow out of Time"
+    ],
+    "desc": "紀元前200年頃のグレコ・バクトリア王国の官吏。大いなる種族による精神交換の相手として名前が挙げられる。",
+    "source": "https://www.hplovecraft.com/writings/fiction/s.aspx",
+    "aliases": [
+      "Theodotides"
+    ],
+    "aliasDetails": [],
+    "canonicalName": "テオドティデス",
+    "origin": "ラヴクラフト創案・作中言及",
+    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく"
+  },
+  {
+    "id": "james-woodville",
+    "name": "ジェームズ・ウッドヴィル",
+    "original": "James Woodville",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Shadow out of Time"
+    ],
+    "desc": "クロムウェル時代のサフォーク出身の紳士。大いなる種族の精神交換の相手であり、太古の地下都市でネイサニエルと出会う。",
+    "source": "https://www.hplovecraft.com/writings/fiction/s.aspx",
+    "aliases": [
+      "Woodville"
+    ],
+    "aliasDetails": [],
+    "canonicalName": "ジェームズ・ウッドヴィル",
+    "origin": "ラヴクラフト創案・作中言及",
+    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく"
+  },
+  {
+    "id": "yiang-li",
+    "name": "イアン＝リー",
+    "original": "Yiang-Li",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Shadow out of Time"
+    ],
+    "desc": "西暦5000年に存在するとされるツァン＝チャン帝国の哲学者。大いなる種族の精神交換の相手として登場する。",
+    "source": "https://www.hplovecraft.com/writings/fiction/s.aspx",
+    "aliases": [
+      "Yiang Li",
+      "Yiang-Li"
+    ],
+    "aliasDetails": [],
+    "canonicalName": "イアン＝リー",
+    "origin": "ラヴクラフト創案・作中言及",
+    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく"
+  },
+  {
+    "id": "joe-slater",
+    "name": "ジョー・スレーター",
+    "original": "Joe Slater",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "Beyond the Wall of Sleep"
+    ],
+    "desc": "精神病院に収容されていた山間部出身の男。夢の中で宇宙的な知性と結びつく。",
+    "aliases": [
+      "Joe Slater"
+    ],
+    "canonicalName": "ジョー・スレーター",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/bws.aspx"
+  },
+  {
+    "id": "george-gammell-angell",
+    "name": "ジョージ・ギャメル・エンジェル",
+    "original": "George Gammell Angell",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Call of Cthulhu"
+    ],
+    "desc": "フランシス・ウェイランド・サーストンの大叔父で、ブラウン大学のセム語教授。クトゥルフ教団に関する資料を調査した。",
+    "aliases": [
+      "Professor Angell",
+      "George Angell"
+    ],
+    "canonicalName": "ジョージ・ギャメル・エンジェル",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cc.aspx"
+  },
+  {
+    "id": "john-raymond-legrasse",
+    "name": "ジョン・レイモンド・レグラス",
+    "original": "John Raymond Legrasse",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Call of Cthulhu"
+    ],
+    "desc": "ニューオーリンズ警察の警部。沼地の教団摘発で得た像と証言を学会に持ち込む。",
+    "aliases": [
+      "Inspector Legrasse"
+    ],
+    "canonicalName": "ジョン・レイモンド・レグラス",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cc.aspx"
+  },
+  {
+    "id": "william-channing-webb",
+    "name": "ウィリアム・チャニング・ウェブ",
+    "original": "William Channing Webb",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Call of Cthulhu"
+    ],
+    "desc": "プリンストン大学の人類学者。グリーンランドでクトゥルフ像に似た彫刻と奇妙な祭儀に接したと語る。",
+    "aliases": [
+      "Professor Webb"
+    ],
+    "canonicalName": "ウィリアム・チャニング・ウェブ",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cc.aspx"
+  },
+  {
+    "id": "castro-cult-witness",
+    "name": "カストロ",
+    "original": "Castro",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Call of Cthulhu"
+    ],
+    "desc": "レグラスが摘発した教団の囚人の一人。クトゥルフ教団の伝承を語る。原文では姓のみで記される。",
+    "aliases": [],
+    "canonicalName": "カストロ",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cc.aspx"
+  },
+  {
+    "id": "robert-blake",
+    "name": "ロバート・ハリソン・ブレイク",
+    "original": "Robert Harrison Blake",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Haunter of the Dark"
+    ],
+    "desc": "プロヴィデンスに住む若い作家。星の智慧派の教会と輝くトラペゾヘドロンを調査する。",
+    "aliases": [
+      "Robert Blake"
+    ],
+    "canonicalName": "ロバート・ハリソン・ブレイク",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/hd.aspx"
+  },
+  {
+    "id": "edwin-m-lillibridge",
+    "name": "エドウィン・M・リリーブリッジ",
+    "original": "Edwin M. Lillibridge",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Haunter of the Dark"
+    ],
+    "desc": "星の智慧派の教会に関係する過去の人物。1893年に教会内で消息を絶った記録が残る。",
+    "aliases": [
+      "Lillibridge"
+    ],
+    "canonicalName": "エドウィン・M・リリーブリッジ",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/hd.aspx"
+  },
+  {
+    "id": "arthur-munroe",
+    "name": "アーサー・マンロー",
+    "original": "Arthur Munroe",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Lurking Fear"
+    ],
+    "desc": "ルフェーツ・コーナーズで主人公が協力者に選んだ新聞記者。マーテンス家の調査に同行する。原文では Munroe と綴られる。",
+    "aliases": [
+      "Arthur Munroe"
+    ],
+    "canonicalName": "アーサー・マンロー",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/lf.aspx"
+  },
+  {
+    "id": "gerrit-martense",
+    "name": "ヘリット・マーテンス",
+    "original": "Gerrit Martense",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Lurking Fear"
+    ],
+    "desc": "1670年にマーテンス邸を建てたニューアムステルダムの裕福な商人。ジャン・マーテンスの先祖。",
+    "aliases": [
+      "Gerrit Martense",
+      "Mynheer Martense"
+    ],
+    "canonicalName": "ヘリット・マーテンス",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/lf.aspx"
+  },
+  {
+    "id": "george-bennett",
+    "name": "ジョージ・ベネット",
+    "original": "George Bennett",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Lurking Fear"
+    ],
+    "desc": "『潜み棲む恐怖』第1部で主人公とともにマーテンス邸を調査する同行者。ウィリアム・トービーとともに消息を絶つ。",
+    "aliases": [
+      "George Bennett"
+    ],
+    "canonicalName": "ジョージ・ベネット",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/lf.aspx"
+  },
+  {
+    "id": "william-tobey",
+    "name": "ウィリアム・トービー",
+    "original": "William Tobey",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Lurking Fear"
+    ],
+    "desc": "『潜み棲む恐怖』第1部で主人公とともに行動する同行者。ジョージ・ベネットとともに消息を絶つ。",
+    "aliases": [
+      "William Tobey"
+    ],
+    "canonicalName": "ウィリアム・トービー",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/lf.aspx"
+  },
+  {
+    "id": "ammi-pierce",
+    "name": "アミ・ピアース",
+    "original": "Ammi Pierce",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Colour out of Space"
+    ],
+    "desc": "ガードナー農場の異変を知る近隣住民。事件の記憶を保ち、後年の語り手に体験を伝える。",
+    "aliases": [
+      "Ammi Pierce",
+      "Ammi"
+    ],
+    "canonicalName": "アミ・ピアース",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cs.aspx"
+  },
+  {
+    "id": "nahum-gardner",
+    "name": "ナハム・ガードナー",
+    "original": "Nahum Gardner",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Colour out of Space"
+    ],
+    "desc": "隕石が落下した農場の所有者。家族とともに「色」の影響を受ける。",
+    "aliases": [
+      "Nahum Gardner",
+      "Nahum"
+    ],
+    "canonicalName": "ナハム・ガードナー",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cs.aspx"
+  },
+  {
+    "id": "albert-n-wilmarth",
+    "name": "アルバート・N・ウィルマース",
+    "original": "Albert N. Wilmarth",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Whisperer in Darkness"
+    ],
+    "desc": "ミスカトニック大学の文学講師で民俗学研究者。ヘンリー・エイカリーとの書簡を通じ、ヴァーモントの怪異に巻き込まれる。",
+    "aliases": [
+      "Albert N. Wilmarth",
+      "Wilmarth"
+    ],
+    "canonicalName": "アルバート・N・ウィルマース",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/wid.aspx"
+  },
+  {
+    "id": "henry-w-akeley",
+    "name": "ヘンリー・ウェントワース・エイカリー",
+    "original": "Henry Wentworth Akeley",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Whisperer in Darkness"
+    ],
+    "desc": "ヴァーモント州に住む民俗学者。ミ＝ゴに関する証拠をウィルマースへ送る。",
+    "aliases": [
+      "Henry Akeley"
+    ],
+    "canonicalName": "ヘンリー・ウェントワース・エイカリー",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/wid.aspx"
+  },
+  {
+    "id": "eli-davenport",
+    "name": "イーライ・ダヴェンポート",
+    "original": "Eli Davenport",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Whisperer in Darkness"
+    ],
+    "desc": "1839年以前にヴァーモントの古老から採集した伝承をまとめた希少な民俗学書の著者。",
+    "aliases": [
+      "Eli Davenport"
+    ],
+    "canonicalName": "イーライ・ダヴェンポート",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/wid.aspx"
+  },
+  {
+    "id": "walter-brown",
+    "name": "ウォルター・ブラウン",
+    "original": "Walter Brown",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Whisperer in Darkness"
+    ],
+    "desc": "エイカリーの書簡で言及される半放浪者。ヴァーモント地方で消息を絶った人物の一人。",
+    "aliases": [
+      "Walter Brown"
+    ],
+    "canonicalName": "ウォルター・ブラウン",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/wid.aspx"
+  },
+  {
+    "id": "walter-gilman",
+    "name": "ウォルター・ギルマン",
+    "original": "Walter Gilman",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Dreams in the Witch House"
+    ],
+    "desc": "ミスカトニック大学で数学を学ぶ学生。非ユークリッド幾何学と魔術の関係を研究し、魔女の家で異様な夢を見る。",
+    "aliases": [
+      "Walter Gilman",
+      "Gilman"
+    ],
+    "canonicalName": "ウォルター・ギルマン",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dwh.aspx"
+  },
+  {
+    "id": "keziah-mason",
+    "name": "ケザイア・メイソン",
+    "original": "Keziah Mason",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Dreams in the Witch House"
+    ],
+    "desc": "1692年にセイラムの牢獄から脱走したと伝えられる魔女。空間の幾何学と異界への通路を知る。",
+    "aliases": [
+      "Keziah Mason",
+      "Keziah"
+    ],
+    "canonicalName": "ケザイア・メイソン",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dwh.aspx"
+  },
+  {
+    "id": "brown-jenkin",
+    "name": "ブラウン・ジェンキン",
+    "original": "Brown Jenkin",
+    "type": "神格・存在",
+    "category": "神格・存在",
+    "works": [
+      "The Dreams in the Witch House"
+    ],
+    "desc": "ケザイア・メイソンに付き従う、毛に覆われた小さな怪異。人間のような顔と鋭い歯を持つ。",
+    "aliases": [
+      "Brown Jenkin"
+    ],
+    "canonicalName": "ブラウン・ジェンキン",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dwh.aspx"
+  },
+  {
+    "id": "frank-elwood",
+    "name": "フランク・エルウッド",
+    "original": "Frank Elwood",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Dreams in the Witch House"
+    ],
+    "desc": "ギルマンと同じ下宿に住む学生。ギルマンの異常な睡眠行動を目撃する。",
+    "aliases": [
+      "Frank Elwood"
+    ],
+    "canonicalName": "フランク・エルウッド",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dwh.aspx"
+  },
+  {
+    "id": "joe-mazurewicz",
+    "name": "ジョー・マズレヴィッチ",
+    "original": "Joe Mazurewicz",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Dreams in the Witch House"
+    ],
+    "desc": "下宿の一階に住む織機修理工。ケザイア・メイソンやブラウン・ジェンキンの伝承を語り、祈りと十字架に頼る。",
+    "aliases": [
+      "Joe Mazurewicz",
+      "Mazurewicz"
+    ],
+    "canonicalName": "ジョー・マズレヴィッチ",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dwh.aspx"
+  },
+  {
+    "id": "father-iwanicki",
+    "name": "イワニツキ神父",
+    "original": "Father Iwanicki",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Dreams in the Witch House"
+    ],
+    "desc": "聖スタニスワフ教会の司祭。ジョー・マズレヴィッチに銀の十字架を授けた。",
+    "aliases": [
+      "Father Iwanicki",
+      "Iwanicki"
+    ],
+    "canonicalName": "イワニツキ神父",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dwh.aspx"
+  },
+  {
+    "id": "professor-upham",
+    "name": "アップハム教授",
+    "original": "Professor Upham",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Dreams in the Witch House"
+    ],
+    "desc": "ミスカトニック大学でギルマンの数学的才能を評価する教授。",
+    "aliases": [
+      "Professor Upham",
+      "Upham"
+    ],
+    "canonicalName": "アップハム教授",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dwh.aspx"
+  },
+  {
+    "id": "dombrowski",
+    "name": "ドンブロフスキー",
+    "original": "Dombrowski",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Dreams in the Witch House"
+    ],
+    "desc": "ギルマンが住む下宿の家主。下宿人たちとともに屋敷の異変を目撃する。",
+    "aliases": [
+      "Dombrowski"
+    ],
+    "canonicalName": "ドンブロフスキー",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dwh.aspx"
+  },
+  {
+    "id": "paul-choynski",
+    "name": "ポール・チョインスキー",
+    "original": "Paul Choynski",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Dreams in the Witch House"
+    ],
+    "desc": "ギルマンと同じ下宿に住む人物。屋根裏から漏れる光などの異変を目撃する。",
+    "aliases": [
+      "Paul Choynski",
+      "Choynski"
+    ],
+    "canonicalName": "ポール・チョインスキー",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dwh.aspx"
+  },
+  {
+    "id": "desrochers",
+    "name": "デロシェ",
+    "original": "Desrochers",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Dreams in the Witch House"
+    ],
+    "desc": "ギルマンの下宿に出入りする人物。夜中の物音について証言する。",
+    "aliases": [
+      "Desrochers"
+    ],
+    "canonicalName": "デロシェ",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dwh.aspx"
+  },
+  {
+    "id": "anastasia-wolejko",
+    "name": "アナスタシア・ヴォレイコ",
+    "original": "Anastasia Wolejko",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Dreams in the Witch House"
+    ],
+    "desc": "洗濯婦として働く女性。二歳の子どもが失踪した事件で言及される。",
+    "aliases": [
+      "Anastasia Wolejko",
+      "Wolejko"
+    ],
+    "canonicalName": "アナスタシア・ヴォレイコ",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dwh.aspx"
+  },
+  {
+    "id": "edward-derby",
+    "name": "エドワード・ダービー",
+    "original": "Edward Derby",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Thing on the Doorstep"
+    ],
+    "desc": "ダニエル・アップトンの親友で詩人。アセナス・ウェイトとの結婚を機に異常な変化を見せる。",
+    "aliases": [
+      "Edward Derby",
+      "Derby"
+    ],
+    "canonicalName": "エドワード・ダービー",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/td.aspx"
+  },
+  {
+    "id": "asenath-waite",
+    "name": "アセナス・ウェイト",
+    "original": "Asenath Waite",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Thing on the Doorstep"
+    ],
+    "desc": "エドワード・ダービーの妻。ウェイト家に伝わる精神交換の知識と関係する。",
+    "aliases": [
+      "Asenath Waite",
+      "Asenath"
+    ],
+    "canonicalName": "アセナス・ウェイト",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/td.aspx"
+  },
+  {
+    "id": "ephraim-waite",
+    "name": "エフレイム・ウェイト",
+    "original": "Ephraim Waite",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Thing on the Doorstep"
+    ],
+    "desc": "アセナスの父。精神交換の秘密に深く関わる人物。",
+    "aliases": [
+      "Ephraim Waite",
+      "Ephraim"
+    ],
+    "canonicalName": "エフレイム・ウェイト",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/td.aspx"
+  },
+  {
+    "id": "daniel-upton",
+    "name": "ダニエル・アップトン",
+    "original": "Daniel Upton",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Thing on the Doorstep"
+    ],
+    "desc": "物語の語り手。エドワード・ダービーの親友であり、事件の証言を残す。",
+    "aliases": [
+      "Daniel Upton"
+    ],
+    "canonicalName": "ダニエル・アップトン",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/td.aspx"
+  },
+  {
+    "id": "warren-rice",
+    "name": "ウォーレン・ライス",
+    "original": "Warren Rice",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Dunwich Horror"
+    ],
+    "desc": "ミスカトニック大学の教授。アーミテッジ、モーガンとともにダンウィッチへ赴く。",
+    "aliases": [
+      "Professor Rice"
+    ],
+    "canonicalName": "ウォーレン・ライス",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dh.aspx"
+  },
+  {
+    "id": "francis-morgan",
+    "name": "フランシス・モーガン",
+    "original": "Francis Morgan",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Dunwich Horror"
+    ],
+    "desc": "ミスカトニック大学の医師。アーミテッジ、ライスとともに怪物を追跡する。",
+    "aliases": [
+      "Dr. Morgan"
+    ],
+    "canonicalName": "フランシス・モーガン",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dh.aspx"
+  },
+  {
+    "id": "earl-sawyer",
+    "name": "アール・ソーヤー",
+    "original": "Earl Sawyer",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Dunwich Horror"
+    ],
+    "desc": "ダンウィッチの住民。怪異の痕跡を追うアーミテッジらに道順を教える。",
+    "aliases": [
+      "Earl Sawyer",
+      "Sawyer"
+    ],
+    "canonicalName": "アール・ソーヤー",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dh.aspx"
+  },
+  {
+    "id": "joe-osborn",
+    "name": "ジョー・オズボーン",
+    "original": "Joe Osborn",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Dunwich Horror"
+    ],
+    "desc": "ダンウィッチの住民。アーミテッジらが道を誤った際に正しい道を案内する。",
+    "aliases": [
+      "Joe Osborn",
+      "Osborn"
+    ],
+    "canonicalName": "ジョー・オズボーン",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dh.aspx"
+  },
+  {
+    "id": "curtis-whateley",
+    "name": "カーティス・ウェイトリー",
+    "original": "Curtis Whateley",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Dunwich Horror"
+    ],
+    "desc": "ウェイトリー家の「腐敗しない枝」に属する人物。望遠鏡で山上の追跡を見守る群衆の一人。",
+    "aliases": [
+      "Curtis Whateley"
+    ],
+    "canonicalName": "カーティス・ウェイトリー",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dh.aspx"
+  },
+  {
+    "id": "nasht",
+    "name": "ナシュト",
+    "original": "Nasht",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Dream-Quest of Unknown Kadath"
+    ],
+    "desc": "目覚めの世界の門に近い炎の洞窟にいる髭の祭司。カマン＝ターとともにカーターに警告する。",
+    "aliases": [
+      "Nasht"
+    ],
+    "canonicalName": "ナシュト",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dq.aspx"
+  },
+  {
+    "id": "kaman-thah",
+    "name": "カマン＝ター",
+    "original": "Kaman-Thah",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Dream-Quest of Unknown Kadath"
+    ],
+    "desc": "ナシュトとともに炎の洞窟に仕える祭司。ランドルフ・カーターの旅立ちを諫める。",
+    "aliases": [
+      "Kaman-Thah",
+      "Kaman Thah"
+    ],
+    "canonicalName": "カマン＝ター",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dq.aspx"
+  },
+  {
+    "id": "king-kuranes",
+    "name": "クラネス王",
+    "original": "King Kuranes",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "Celephaïs",
+      "The Dream-Quest of Unknown Kadath"
+    ],
+    "desc": "ドリームランドのオオス＝ナルガイとセレファイスを治める王。覚醒世界ではランドルフ・カーターの知人だった。",
+    "aliases": [
+      "King Kuranes"
+    ],
+    "canonicalName": "クラネス王",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dq.aspx"
+  },
+  {
+    "id": "atal",
+    "name": "アタル",
+    "original": "Atal",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Other Gods",
+      "The Dream-Quest of Unknown Kadath"
+    ],
+    "desc": "ウルタールの長老祭司。ハテグ＝クラに登った経験を持ち、カーターに神々について語る。",
+    "aliases": [],
+    "canonicalName": "アタル",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dq.aspx"
+  },
+  {
+    "id": "barzai-the-wise",
+    "name": "賢者バルザイ",
+    "original": "Barzai the Wise",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Other Gods",
+      "The Dream-Quest of Unknown Kadath"
+    ],
+    "desc": "神々が月明かりの下で踊る姿を見ようとしてハテグ＝クラに登り、空へ連れ去られた賢者。",
+    "aliases": [
+      "Barzai the Wise"
+    ],
+    "canonicalName": "賢者バルザイ",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dq.aspx"
+  },
+  {
+    "id": "michel-mauvais",
+    "name": "ミシェル・モーヴェ",
+    "original": "Michel Mauvais",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Alchemist"
+    ],
+    "desc": "アントワーヌの家系に呪いをもたらした錬金術師。息子シャルルとともに黒魔術と錬金術を研究したと伝えられる。",
+    "aliases": [
+      "Michel Mauvais"
+    ],
+    "canonicalName": "ミシェル・モーヴェ",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/al.aspx"
+  },
+  {
+    "id": "antoine",
+    "name": "アントワーヌ",
+    "original": "Antoine",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Alchemist"
+    ],
+    "desc": "『錬金術師』の語り手。コンテ・ド・C家の最後の末裔で、物語の出来事を回想する。",
+    "aliases": [
+      "Antoine"
+    ],
+    "canonicalName": "アントワーヌ",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/al.aspx"
+  },
+  {
+    "id": "samuel-johnson",
+    "name": "サミュエル・ジョンソン",
+    "original": "Samuel Johnson",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "A Reminiscence of Dr. Samuel Johnson"
+    ],
+    "desc": "18世紀イングランドの文人・辞書編纂者。ラヴクラフトの擬古的な回想作品の中心人物。",
+    "aliases": [
+      "Dr. Samuel Johnson",
+      "Johnson"
+    ],
+    "canonicalName": "サミュエル・ジョンソン",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/rdsj.aspx"
+  },
+  {
+    "id": "james-boswell",
+    "name": "ジェームズ・ボズウェル",
+    "original": "James Boswell",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "A Reminiscence of Dr. Samuel Johnson"
+    ],
+    "desc": "サミュエル・ジョンソンの伝記作者。回想作品で言及される。",
+    "aliases": [
+      "Boswell"
+    ],
+    "canonicalName": "ジェームズ・ボズウェル",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/rdsj.aspx"
+  },
+  {
+    "id": "joe-birch",
+    "name": "ジョージ・バーチ",
+    "original": "George Birch",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "In the Vault"
+    ],
+    "desc": "葬儀屋・墓掘り人。棺と納骨所をめぐる怪異に遭遇する。",
+    "aliases": [
+      "George Birch",
+      "Birch"
+    ],
+    "canonicalName": "ジョージ・バーチ",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/iv.aspx"
+  },
+  {
+    "id": "joel-manton",
+    "name": "ジョエル・マントン",
+    "original": "Joel Manton",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Unnamable"
+    ],
+    "desc": "語り手の友人で、超自然現象に懐疑的な学校長。",
+    "aliases": [
+      "Joel Manton",
+      "Manton"
+    ],
+    "canonicalName": "ジョエル・マントン",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/u.aspx"
+  },
+  {
+    "id": "karl-heinrich",
+    "name": "カール・ハインリヒ伯爵",
+    "original": "Count Karl Heinrich",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Temple"
+    ],
+    "desc": "ドイツ潜水艦U-29の艦長。海底で異様な神殿と遭遇する。",
+    "aliases": [
+      "Karl Heinrich",
+      "Count Heinrich"
+    ],
+    "canonicalName": "カール・ハインリヒ伯爵",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/t.aspx"
+  },
+  {
+    "id": "thomas-malone",
+    "name": "トーマス・F・マローン",
+    "original": "Thomas F. Malone",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Horror at Red Hook"
+    ],
+    "desc": "ニューヨーク市警の刑事。レッド・フックの秘密結社を捜査する。",
+    "aliases": [
+      "Thomas F. Malone",
+      "Malone"
+    ],
+    "canonicalName": "トーマス・F・マローン",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/rh.aspx"
+  },
+  {
+    "id": "robert-suydam",
+    "name": "ロバート・サイダム",
+    "original": "Robert Suydam",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Horror at Red Hook"
+    ],
+    "desc": "ブルックリンの裕福な老人。レッド・フックの地下儀式と関係する。",
+    "aliases": [
+      "Robert Suydam",
+      "Suydam"
+    ],
+    "canonicalName": "ロバート・サイダム",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/rh.aspx"
+  },
+  {
+    "id": "basil-elton",
+    "name": "バシル・エルトン",
+    "original": "Basil Elton",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The White Ship"
+    ],
+    "desc": "灯台守であり、白い帆船に導かれて夢の国を旅する語り手。",
+    "aliases": [
+      "Basil Elton",
+      "Elton"
+    ],
+    "canonicalName": "バシル・エルトン",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/ws.aspx"
+  },
+  {
+    "id": "harley-warren",
+    "name": "ハーリー・ウォーレン",
+    "original": "Harley Warren",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Statement of Randolph Carter"
+    ],
+    "desc": "ランドルフ・カーターの友人で、禁断の墓所を調査する人物。",
+    "aliases": [
+      "Harley Warren"
+    ],
+    "canonicalName": "ハーリー・ウォーレン",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/src.aspx"
+  },
+  {
+    "id": "charles-le-sorcier",
+    "name": "シャルル・ル・ソルシエ",
+    "original": "Charles Le Sorcier",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Alchemist"
+    ],
+    "desc": "ミシェル・モーヴェの息子。魔術に通じ、「魔術師」を意味するル・ソルシエの名で呼ばれた。コンテ家に呪いをかける。",
+    "aliases": [
+      "Charles Le Sorcier",
+      "Charles"
+    ],
+    "canonicalName": "シャルル・ル・ソルシエ",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/a.aspx"
+  },
+  {
+    "id": "pierre-guardian",
+    "name": "ピエール",
+    "original": "Pierre",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Alchemist"
+    ],
+    "desc": "アントワーヌの養育と教育を担った老召使い。",
+    "aliases": [
+      "Pierre"
+    ],
+    "canonicalName": "ピエール",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/a.aspx"
+  },
+  {
+    "id": "godfrey-comte",
+    "name": "ゴドフリー",
+    "original": "Godfrey",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Alchemist"
+    ],
+    "desc": "コンテ家の幼い子。失踪事件がミシェル・モーヴェの死とシャルルの呪いにつながる。",
+    "aliases": [
+      "Godfrey"
+    ],
+    "canonicalName": "ゴドフリー",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/a.aspx"
+  },
+  {
+    "id": "henri-comte",
+    "name": "アンリ伯爵",
+    "original": "Henri the Comte",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Alchemist"
+    ],
+    "desc": "ゴドフリーの父で、コンテ家の当主。息子の失踪をめぐりミシェル・モーヴェを殺害する。",
+    "aliases": [
+      "Henri"
+    ],
+    "canonicalName": "アンリ伯爵",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/a.aspx"
+  },
+  {
+    "id": "elihu-whipple",
+    "name": "イーライヒュー・ウィップル",
+    "original": "Elihu Whipple",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Shunned House"
+    ],
+    "desc": "語り手の叔父で医師・古物研究家。忌み嫌われる家の記録を調べ、甥とともに怪異の調査に乗り出す。",
+    "aliases": [
+      "Dr. Elihu Whipple",
+      "Elihu Whipple",
+      "Dr. Whipple"
+    ],
+    "canonicalName": "イーライヒュー・ウィップル",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/sh.aspx"
+  },
+  {
+    "id": "ann-white",
+    "name": "アン・ホワイト",
+    "original": "Ann White",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Shunned House"
+    ],
+    "desc": "忌み嫌われる家で働いた召使い。地下室に吸血鬼が潜むという伝承を語る。",
+    "aliases": [
+      "Ann White"
+    ],
+    "canonicalName": "アン・ホワイト",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/sh.aspx"
+  },
+  {
+    "id": "preserved-smith",
+    "name": "プリザーヴド・スミス",
+    "original": "Preserved Smith",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Shunned House"
+    ],
+    "desc": "忌み嫌われる家を去った召使い。夜ごと何かに息を吸われたと証言した。",
+    "aliases": [
+      "Preserved Smith"
+    ],
+    "canonicalName": "プリザーヴド・スミス",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/sh.aspx"
+  },
+  {
+    "id": "chad-hopkins",
+    "name": "チャド・ホプキンス医師",
+    "original": "Dr. Chad Hopkins",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Shunned House"
+    ],
+    "desc": "1804年の発熱患者の死亡診断書に名を残す医師。患者の異常な失血を記録した。",
+    "aliases": [
+      "Dr. Chad Hopkins",
+      "Chad Hopkins"
+    ],
+    "canonicalName": "チャド・ホプキンス医師",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/sh.aspx"
+  },
+  {
+    "id": "eleazar-durfee",
+    "name": "エレアザー・ダーフィー",
+    "original": "Eleazar Durfee",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Shunned House"
+    ],
+    "desc": "1845年に忌み嫌われる家で異様な症状を示して死亡した中年の教師。",
+    "aliases": [
+      "Eleazar Durfee"
+    ],
+    "canonicalName": "エレアザー・ダーフィー",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/sh.aspx"
+  },
+  {
+    "id": "paul-roulet",
+    "name": "ポール・ルーレ",
+    "original": "Paul Roulet",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Shunned House"
+    ],
+    "desc": "忌み嫌われる家の土地に住んだルーレ家の人物。家系にまつわる異様な伝承に関係する。",
+    "aliases": [
+      "Paul Roulet"
+    ],
+    "canonicalName": "ポール・ルーレ",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/sh.aspx"
+  },
+  {
+    "id": "etienne-roulet",
+    "name": "エティエンヌ・ルーレ",
+    "original": "Etienne Roulet",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Shunned House"
+    ],
+    "desc": "ルーレ家の人物。忌み嫌われる家の土地に伝わるフランス系一族の歴史に登場する。",
+    "aliases": [
+      "Etienne Roulet"
+    ],
+    "canonicalName": "エティエンヌ・ルーレ",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/sh.aspx"
+  },
+  {
+    "id": "rhoby-harris",
+    "name": "ロービー・ハリス",
+    "original": "Rhoby Harris",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Shunned House"
+    ],
+    "desc": "忌み嫌われる家に関係するハリス家の女性。異常な体験と錯乱の記録が残る。",
+    "aliases": [
+      "Rhoby Harris"
+    ],
+    "canonicalName": "ロービー・ハリス",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/sh.aspx"
+  },
+  {
+    "id": "carrington-harris",
+    "name": "キャリントン・ハリス",
+    "original": "Carrington Harris",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Shunned House"
+    ],
+    "desc": "忌み嫌われる家の所有者。語り手に調査の許可を与える。",
+    "aliases": [
+      "Carrington Harris"
+    ],
+    "canonicalName": "キャリントン・ハリス",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/sh.aspx"
+  },
+  {
+    "id": "mercy-dexter",
+    "name": "マーシー・デクスター",
+    "original": "Mercy Dexter",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Shunned House"
+    ],
+    "desc": "ハリス家の資料に残る人物。忌み嫌われる家の怪異をめぐる描写に登場する。",
+    "aliases": [
+      "Mercy Dexter"
+    ],
+    "canonicalName": "マーシー・デクスター",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/sh.aspx"
+  },
+  {
+    "id": "robert-olmstead",
+    "name": "ロバート・オルムステッド",
+    "original": "Robert Olmstead",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Shadow over Innsmouth"
+    ],
+    "desc": "『インスマスの影』の語り手。ニューイングランド旅行中にインスマスを訪れ、自らの血統の秘密に近づく。",
+    "aliases": [
+      "Robert Olmstead",
+      "Olmstead"
+    ],
+    "canonicalName": "ロバート・オルムステッド",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/soi.aspx"
+  },
+  {
+    "id": "atwood",
+    "name": "アトウッド",
+    "original": "Atwood",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "At the Mountains of Madness"
+    ],
+    "desc": "ミスカトニック南極探検隊の物理学者兼気象学者。隊の主要メンバーの一人。",
+    "aliases": [],
+    "canonicalName": "アトウッド",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/mm.aspx"
+  },
+  {
+    "id": "pabodie",
+    "name": "パボディ",
+    "original": "Pabodie",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "At the Mountains of Madness"
+    ],
+    "desc": "ミスカトニック大学の探検隊に参加した工学者。掘削装置の設計を担当した。",
+    "aliases": [],
+    "canonicalName": "パボディ",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/mm.aspx"
+  },
+  {
+    "id": "gedney",
+    "name": "ゲドニー",
+    "original": "Gedney",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "At the Mountains of Madness"
+    ],
+    "desc": "南極探検隊の大学院生。レイク隊の作業に参加し、探検隊の悲劇の中心となる。",
+    "aliases": [],
+    "canonicalName": "ゲドニー",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/mm.aspx"
+  },
+  {
+    "id": "carroll",
+    "name": "キャロル",
+    "original": "Carroll",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "At the Mountains of Madness"
+    ],
+    "desc": "南極探検隊の隊員。パボディとゲドニーによるナンセン山登頂に参加する。",
+    "aliases": [],
+    "canonicalName": "キャロル",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/mm.aspx"
+  },
+  {
+    "id": "mctighe",
+    "name": "マクタイ",
+    "original": "McTighe",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "At the Mountains of Madness"
+    ],
+    "desc": "南極探検隊の無線通信・操縦に関わる隊員。通信文の受信や航空機の運用を担う。",
+    "aliases": [],
+    "canonicalName": "マクタイ",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/mm.aspx"
+  },
+  {
+    "id": "moulton",
+    "name": "モールトン",
+    "original": "Moulton",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "At the Mountains of Madness"
+    ],
+    "desc": "南極探検隊の隊員。航空機の操縦・整備に関わる。",
+    "aliases": [],
+    "canonicalName": "モールトン",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/mm.aspx"
+  },
+  {
+    "id": "sherman",
+    "name": "シャーマン",
+    "original": "Sherman",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "At the Mountains of Madness"
+    ],
+    "desc": "南極探検隊の隊員。マクマード湾の補給基地や航空機運用に関わる。",
+    "aliases": [],
+    "canonicalName": "シャーマン",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/mm.aspx"
+  },
+  {
+    "id": "captain-douglas",
+    "name": "ダグラス船長",
+    "original": "Captain Douglas",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "At the Mountains of Madness"
+    ],
+    "desc": "探検隊の船アーカム号の船長。南極基地との無線連絡に登場する。",
+    "aliases": [
+      "Capt. Douglas"
+    ],
+    "canonicalName": "ダグラス船長",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/mm.aspx"
+  },
+  {
+    "id": "ropes",
+    "name": "ロープス",
+    "original": "Ropes",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "At the Mountains of Madness"
+    ],
+    "desc": "南極探検隊の操縦士。マクタイから操縦を交代する。",
+    "aliases": [],
+    "canonicalName": "ロープス",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/mm.aspx"
+  },
+  {
+    "id": "williamson",
+    "name": "ウィリアムソン",
+    "original": "Williamson",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "At the Mountains of Madness"
+    ],
+    "desc": "南極探検隊の隊員。基地で航空機の修理に携わる。",
+    "aliases": [],
+    "canonicalName": "ウィリアムソン",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/mm.aspx"
+  },
+  {
+    "id": "noyes",
+    "name": "ノイズ",
+    "original": "Noyes",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Whisperer in Darkness"
+    ],
+    "desc": "エイカリーのもとへウィルマースを迎えに来る男。正体と立場に疑念が残る。",
+    "aliases": [
+      "Noyes"
+    ],
+    "canonicalName": "ノイズ",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/wid.aspx"
+  },
+  {
+    "id": "dr-dexter",
+    "name": "デクスター教授",
+    "original": "Professor Dexter",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Whisperer in Darkness"
+    ],
+    "desc": "ウィルマースが同僚として言及するミスカトニック大学の教授。エイカリーの研究について相談する候補だった。",
+    "aliases": [
+      "Professor Dexter",
+      "Dexter"
+    ],
+    "canonicalName": "デクスター教授",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/wid.aspx"
+  },
+  {
+    "id": "dr-lyman",
+    "name": "ライマン博士",
+    "original": "Dr. Lyman",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Case of Charles Dexter Ward"
+    ],
+    "desc": "チャールズ・ウォードの精神状態について見解を述べるボストンの専門医。",
+    "aliases": [
+      "Dr. Lyman",
+      "Lyman"
+    ],
+    "canonicalName": "ライマン博士",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx"
+  },
+  {
+    "id": "dr-waite",
+    "name": "ウェイト医師",
+    "original": "Dr. Waite",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Case of Charles Dexter Ward"
+    ],
+    "desc": "チャールズ・ウォードが収容されていた病院の医師。",
+    "aliases": [
+      "Dr. Waite"
+    ],
+    "canonicalName": "ウェイト医師",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx"
+  },
+  {
+    "id": "ezra-weeden",
+    "name": "エズラ・ウィードン",
+    "original": "Ezra Weeden",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Case of Charles Dexter Ward"
+    ],
+    "desc": "ジョセフ・カーウィンの農場を監視し、住民たちの襲撃計画に協力した船乗り。",
+    "aliases": [
+      "Ezra Weeden",
+      "Weeden"
+    ],
+    "canonicalName": "エズラ・ウィードン",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx"
+  },
+  {
+    "id": "eleazar-smith",
+    "name": "エレアザー・スミス",
+    "original": "Eleazar Smith",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Case of Charles Dexter Ward"
+    ],
+    "desc": "ウィードンの不在時にカーウィン農場の監視を引き継いだ酒場仲間。遠征の記録を日記に残した。",
+    "aliases": [
+      "Eleazar Smith"
+    ],
+    "canonicalName": "エレアザー・スミス",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx"
+  },
+  {
+    "id": "simon-orne",
+    "name": "サイモン・オーン",
+    "original": "Simon Orne",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Case of Charles Dexter Ward"
+    ],
+    "desc": "ジョセフ・カーウィンの親しい友人で、セイラムに住んだ魔術研究者。後にジェデダイア・オーンとして現れる。",
+    "aliases": [
+      "Simon Orne"
+    ],
+    "canonicalName": "サイモン・オーン",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx"
+  },
+  {
+    "id": "jedediah-orne",
+    "name": "ジェデダイア・オーン",
+    "original": "Jedediah Orne",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Case of Charles Dexter Ward"
+    ],
+    "desc": "サイモン・オーンの「息子」としてセイラムに現れた人物。サイモンと同一人物であることが示唆される。",
+    "aliases": [
+      "Jedediah Orne"
+    ],
+    "canonicalName": "ジェデダイア・オーン",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx"
+  },
+  {
+    "id": "edward-hutchinson",
+    "name": "エドワード・ハッチンソン",
+    "original": "Edward Hutchinson",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Case of Charles Dexter Ward"
+    ],
+    "desc": "ジョセフ・カーウィンの親しい友人。セイラム村に住み、奇怪な蔵書と暗号文書を残した。",
+    "aliases": [
+      "Edward Hutchinson"
+    ],
+    "canonicalName": "エドワード・ハッチンソン",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx"
+  },
+  {
+    "id": "daniel-green",
+    "name": "ダニエル・グリーン",
+    "original": "Daniel Green",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Case of Charles Dexter Ward"
+    ],
+    "desc": "カーウィン時代の長身の鍛冶屋。墓が空であったことから、死体蘇生の謎に関係する。",
+    "aliases": [
+      "Daniel Green"
+    ],
+    "canonicalName": "ダニエル・グリーン",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx"
+  },
+  {
+    "id": "aaron-hoppin",
+    "name": "アーロン・ホッピン",
+    "original": "Aaron Hoppin",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Case of Charles Dexter Ward"
+    ],
+    "desc": "ダニエル・グリーンの曾孫。カーウィンに雇われた船荷監督として言及される。",
+    "aliases": [
+      "Aaron Hoppin"
+    ],
+    "canonicalName": "アーロン・ホッピン",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx"
+  },
+  {
+    "id": "captain-whipple",
+    "name": "ウィップル船長",
+    "original": "Captain Whipple",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Case of Charles Dexter Ward"
+    ],
+    "desc": "カーウィン農場襲撃に参加した船乗りたちの指揮官。",
+    "aliases": [
+      "Capt. Whipple"
+    ],
+    "canonicalName": "ウィップル船長",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx"
+  },
+  {
+    "id": "esek-hopkins",
+    "name": "イーセク・ホプキンス",
+    "original": "Esek Hopkins",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Case of Charles Dexter Ward"
+    ],
+    "desc": "カーウィン農場襲撃に参加した船長。",
+    "aliases": [
+      "Esek Hopkins"
+    ],
+    "canonicalName": "イーセク・ホプキンス",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx"
+  },
+  {
+    "id": "john-carter-ward",
+    "name": "ジョン・カーター",
+    "original": "John Carter",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Case of Charles Dexter Ward"
+    ],
+    "desc": "カーウィン農場襲撃に参加した市民。ランドルフ・カーターとは別人。",
+    "aliases": [
+      "John Carter"
+    ],
+    "canonicalName": "ジョン・カーター",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx"
+  },
+  {
+    "id": "president-manning",
+    "name": "マニング学長",
+    "original": "President Manning",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Case of Charles Dexter Ward"
+    ],
+    "desc": "カーウィン農場襲撃に参加した当時の大学学長。",
+    "aliases": [
+      "President Manning"
+    ],
+    "canonicalName": "マニング学長",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx"
+  },
+  {
+    "id": "captain-mathewson",
+    "name": "マシューソン船長",
+    "original": "Captain Mathewson",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Case of Charles Dexter Ward"
+    ],
+    "desc": "カーウィン農場襲撃に参加し、石造建物への部隊を率いた船長。",
+    "aliases": [
+      "Capt. Mathewson"
+    ],
+    "canonicalName": "マシューソン船長",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx"
+  },
+  {
+    "id": "dr-bowen",
+    "name": "ボーウェン医師",
+    "original": "Dr. Bowen",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Case of Charles Dexter Ward"
+    ],
+    "desc": "奇怪な死体の検死を行い、異常な身体的特徴を発見した医師。",
+    "aliases": [
+      "Dr. Bowen"
+    ],
+    "canonicalName": "ボーウェン医師",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx"
+  },
+  {
+    "id": "luke-fenner",
+    "name": "ルーク・フェナー",
+    "original": "Luke Fenner",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Case of Charles Dexter Ward"
+    ],
+    "desc": "カーウィン農場近くのフェナー家の書簡に名を残す人物。襲撃時の異様な音を記録した。",
+    "aliases": [
+      "Luke Fenner"
+    ],
+    "canonicalName": "ルーク・フェナー",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx"
+  },
+  {
+    "id": "dorieb",
+    "name": "ドリエブ",
+    "original": "Dorieb",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The White Ship"
+    ],
+    "desc": "カトゥリアを治めると語られる偉大な君主。バシル・エルトンの想像の中で語られる。",
+    "aliases": [
+      "Dorieb"
+    ],
+    "canonicalName": "ドリエブ",
+    "origin": "ラヴクラフト作品",
+    "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
+    "source": "H. P. Lovecraft Archive — 原文",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/ws.aspx"
   }
 ]
