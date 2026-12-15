@@ -1,4 +1,4 @@
-let works=[];let entities=[];let timelineEvents=[];let books=[];let readings={};let activeReadingId=null;let view="home",lastView="works",query="",formFilter="all",openWorkId=null;let viewHistory=[];let restoringView=false;let returnFromEntityWork=false;
+let works=[];let entities=[];let timelineEvents=[];let books=[];let readings={};let activeReadingId=null;let view="home",lastView="works",query="",formFilter="all",openWorkId=null;let viewHistory=[];let restoringView=false;
 const $=s=>document.querySelector(s);
 async function init(){
  const status=document.createElement("p");status.className="load-state";status.textContent="アーカイブの資料を読み込んでいます…";document.querySelector("main").prepend(status);
@@ -22,7 +22,7 @@ function updateGlobalBack(){
  const hasSearch=Boolean(String(query||"").trim());
  b.hidden=!(hasSearch||(sub&&viewHistory.length));
  document.body.classList.toggle("has-global-back",!b.hidden);
- b.textContent=returnFromEntityWork?"← 固有名詞の詳細に戻る":hasSearch?"← 検索を解除して一覧に戻る":"← 一覧に戻る";
+ b.textContent="← 一覧へ戻る";
  b.setAttribute("aria-label",b.textContent);
 }
 function show(v,opts={}){
@@ -35,7 +35,6 @@ function show(v,opts={}){
  updateDisplayButtons();updateGlobalBack();
 }
 function backToPrevious(){
- returnFromEntityWork=false;
  const state=viewHistory.pop();
  if(!state){show("works",{skipHistory:true});return;}
  restoringView=true;
@@ -144,9 +143,9 @@ function renderEntities(){
 
 function openWorkFromEntity(id){
  const w=works.find(item=>item.id===id);if(!w)return;
- // 辞典詳細の状態を履歴に残し、該当作品だけを表示する。
- viewHistory.push(captureView());
- returnFromEntityWork=true;
+ // 作品詳細から戻る先は、辞典詳細ではなく作品書誌一覧にする。
+ // 戻る操作で作品名の検索を解除し、作品一覧全体を表示する。
+ viewHistory=[];
  query=w.title;formFilter="all";openWorkId=w.id;
  if($("#search"))$("#search").value=w.title;
  if($("#form"))$("#form").value="all";
@@ -198,13 +197,16 @@ function applySiteTextScale(){
 function applySettings(){
  const text=localStorage.getItem("ma-text-size")||"small";
  const theme=localStorage.getItem("ma-theme")||"dark";
+ const mood=localStorage.getItem("ma-mood")||"neutral";
  document.documentElement.dataset.theme=theme;
+ document.documentElement.dataset.mood=mood;
  document.querySelectorAll("#textChoices [data-text]").forEach(b=>b.classList.toggle("selected",b.dataset.text===text));
  document.querySelectorAll("#themeChoices [data-theme]").forEach(b=>b.classList.toggle("selected",b.dataset.theme===theme));
+ document.querySelectorAll("#moodChoices [data-mood]").forEach(b=>b.classList.toggle("selected",b.dataset.mood===mood));
  applySiteTextScale();
  filter();
 }
-$("#globalBack").onclick=()=>{if(returnFromEntityWork)backToPrevious();else if(String(query||"").trim())returnToSearchBase();else backToPrevious();};
+$("#globalBack").onclick=()=>{if(["entityDetail","reader","detail"].includes(view)&&viewHistory.length)backToPrevious();else if(String(query||"").trim())returnToSearchBase();else backToPrevious();};
 $("#settingsToggle").onclick=()=>{const panel=$("#settingsPanel");panel.hidden=!panel.hidden;$("#settingsToggle").setAttribute("aria-expanded",String(!panel.hidden));};
 $("#settingsClose").onclick=()=>{$("#settingsPanel").hidden=true;$("#settingsToggle").setAttribute("aria-expanded","false");};
 function bindChoiceGroup(id,selector,key){
@@ -213,13 +215,14 @@ function bindChoiceGroup(id,selector,key){
   const button=e.target.closest(selector);
   if(!button||!group.contains(button))return;
   e.preventDefault();e.stopPropagation();
-  localStorage.setItem(key,button.dataset.size??button.dataset.text??button.dataset.theme);
+  localStorage.setItem(key,button.dataset.size??button.dataset.text??button.dataset.theme??button.dataset.mood);
   applySettings();
  });
 }
 bindChoiceGroup("#textChoices","[data-text]","ma-text-size");
 bindChoiceGroup("#themeChoices","[data-theme]","ma-theme");
-$("#settingsReset").onclick=()=>{["ma-text-size","ma-theme","ma-display-works","ma-display-timeline","ma-display-books","ma-display-entities"].forEach(k=>localStorage.removeItem(k));applySettings();updateDisplayButtons();};
+bindChoiceGroup("#moodChoices","[data-mood]","ma-mood");
+$("#settingsReset").onclick=()=>{["ma-text-size","ma-theme","ma-mood","ma-display-works","ma-display-timeline","ma-display-books","ma-display-entities"].forEach(k=>localStorage.removeItem(k));applySettings();updateDisplayButtons();};
 applySettings();
 function isCompact(key){return localStorage.getItem("ma-display-"+key)==="compact";}
 function updateDisplayButtons(){document.querySelectorAll("[data-display]").forEach(b=>{const compact=isCompact(b.dataset.display);const selected=b.dataset.displayMode?b.dataset.displayMode===(compact?"compact":"detail"):compact;b.classList.toggle("selected",selected);b.setAttribute("aria-pressed",String(selected));});}

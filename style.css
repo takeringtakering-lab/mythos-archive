@@ -413,3 +413,41 @@ body.has-global-back:before{content:"";position:fixed;z-index:59;top:0;left:0;ri
  .entity-work-list{grid-template-columns:1fr;gap:7px}
  .entity-work-link{padding:11px 12px}
 }
+
+
+/* v2.24: visual atmosphere presets, independent from light/dark theme */
+.mood-choices{display:flex;flex-wrap:wrap;gap:7px}
+.mood-choices button{min-width:0;flex:1 1 88px;padding:8px 10px;font-size:12px}
+:root[data-mood="neutral"]{--mood-radius:3px;--mood-border:1px;--mood-shadow:none;--mood-glow:none}
+:root[data-mood="gothic"]{--mood-radius:0px;--mood-border:2px;--mood-shadow:inset 0 0 0 1px color-mix(in srgb,var(--gold) 24%,transparent);--mood-glow:none}
+:root[data-mood="eldritch"]{--mood-radius:7px;--mood-border:1px;--mood-shadow:0 0 0 1px color-mix(in srgb,var(--red) 28%,transparent),inset 0 0 24px color-mix(in srgb,var(--red) 8%,transparent);--mood-glow:0 0 18px color-mix(in srgb,var(--red) 13%,transparent)}
+:root[data-mood="gothic"] .hero,.
+:root[data-mood="gothic"] .section-head,
+:root[data-mood="gothic"] .detail-meta{border-color:var(--gold)}
+:root[data-mood="gothic"] .record-card,
+:root[data-mood="gothic"] .record-row,
+:root[data-mood="gothic"] .detail-card,
+:root[data-mood="gothic"] .prose,
+:root[data-mood="gothic"] .feature,
+:root[data-mood="gothic"] .settings-panel{border-radius:0!important;border-width:var(--mood-border)!important;box-shadow:var(--mood-shadow)}
+:root[data-mood="gothic"] .hero h1,
+:root[data-mood="gothic"] .section-head h2,
+:root[data-mood="gothic"] .detail-card h2{letter-spacing:.13em;text-shadow:1px 1px 0 color-mix(in srgb,var(--gold) 22%,transparent)}
+:root[data-mood="gothic"] .tag,
+:root[data-mood="gothic"] .keyword,
+:root[data-mood="gothic"] .mini-keywords span{border-radius:0;border-width:1px 0 1px 0;padding-left:9px;padding-right:9px}
+:root[data-mood="eldritch"] .record-card,
+:root[data-mood="eldritch"] .record-row,
+:root[data-mood="eldritch"] .detail-card,
+:root[data-mood="eldritch"] .prose,
+:root[data-mood="eldritch"] .feature,
+:root[data-mood="eldritch"] .stats,
+:root[data-mood="eldritch"] .gallery-item,
+:root[data-mood="eldritch"] .entity-visual{border-color:color-mix(in srgb,var(--red) 58%,var(--line));box-shadow:var(--mood-shadow);border-radius:var(--mood-radius)}
+:root[data-mood="eldritch"] .hero{border-bottom-color:color-mix(in srgb,var(--red) 65%,var(--line))}
+:root[data-mood="eldritch"] .eyebrow,
+:root[data-mood="eldritch"] .tag,
+:root[data-mood="eldritch"] .original{color:color-mix(in srgb,var(--red) 72%,var(--gold))}
+:root[data-mood="eldritch"] .settings-fab,
+:root[data-mood="eldritch"] .settings-panel{border-color:color-mix(in srgb,var(--red) 70%,var(--line))!important;box-shadow:var(--mood-glow),0 10px 30px rgba(0,0,0,.32)}
+:root[data-mood="eldritch"] .nav.active{outline:1px solid color-mix(in srgb,var(--red) 55%,transparent);outline-offset:-2px}
