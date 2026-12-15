@@ -190,9 +190,18 @@ function populateTimelinePeriods(){
  sel.innerHTML='<option value="all">すべての年代</option>'+decades.map(d=>`<option value="${d}">${d}年代</option>`).join("");
  sel.value=decades.includes(Number(current))?current:"all";
 }
+function uniqueTimelineEvents(events){
+ const seen=new Set();
+ return events.filter(e=>{
+  const norm=s=>String(s||"").normalize("NFKC").toLocaleLowerCase("ja").replace(/[\s　]+/g,"").trim();
+  const key=[norm(e.track),norm(e.work),norm(e.date),norm(e.title)].join("|");
+  if(seen.has(key))return false;
+  seen.add(key);return true;
+ });
+}
 function renderTimeline(){
  const track=$("#timelineTrack")?.value||"all";const period=$("#timelinePeriod")?.value||"all";
- const list=timelineEvents.filter(e=>(track==="all"||e.track===track)&&(period==="all"||String(Math.floor(Number(e.year)/10)*10)===period)).sort((a,b)=>(Number(a.sort)||99999999)-(Number(b.sort)||99999999)||String(a.date||"").localeCompare(String(b.date||""),"ja")||String(a.title||"").localeCompare(String(b.title||""),"ja"));
+ const list=uniqueTimelineEvents(timelineEvents).filter(e=>(track==="all"||e.track===track)&&(period==="all"||String(Math.floor(Number(e.year)/10)*10)===period)).sort((a,b)=>(Number(a.sort)||99999999)-(Number(b.sort)||99999999)||String(a.date||"").localeCompare(String(b.date||""),"ja")||String(a.title||"").localeCompare(String(b.title||""),"ja"));
  $("#timelineCount").textContent=`${list.length}件`;
  const legend=document.getElementById("timelineLegend");if(legend)legend.innerHTML=[ ["fiction","作品内時間・人物の生涯"],["science","科学史・技術史"],["history","現実の歴史・社会"],["literary","作品書誌"] ].map(([k,n])=>`<span class="timeline-legend-item ${k}"><i></i>${n}</span>`).join("");
  const groups=[...new Set(list.map(e=>e.year))].sort((a,b)=>Number(a)-Number(b));

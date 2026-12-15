@@ -1503,18 +1503,6 @@
     "work": "In the Vault"
   },
   {
-    "id": "m-pickman",
-    "date": "1926年",
-    "sort": 19260000,
-    "year": "1926",
-    "track": "fiction",
-    "title": "リチャード・アプトン・ピックマン失踪",
-    "description": "",
-    "precision": "年単位・研究年表による",
-    "source": "https://www.hplovecraft.com/study/ahcfaq/mythos.aspx",
-    "work": "Pickman’s Model"
-  },
-  {
     "id": "lit-added-039-composition",
     "date": "1926年",
     "sort": 19260000,
@@ -1604,9 +1592,9 @@
     "sort": 19260000,
     "year": "1926",
     "track": "fiction",
-    "title": "リチャード・アプトン・ピックマンが姿を消す",
-    "description": "ボストンの画家ピックマンは地下の怪異を描き、やがて失踪する。語り手サーマンは彼の絵と地下世界について語る。",
-    "precision": "作中年表・年単位",
+    "title": "リチャード・アプトン・ピックマン失踪",
+    "description": "ボストンの画家ピックマンは地下の怪異を描き、やがて姿を消す。語り手サーマンは彼の絵と地下世界について語る。",
+    "precision": "作中年表・年単位（研究年表による）",
     "source": "https://www.hplovecraft.com/writings/fiction/chrono.aspx",
     "work": "Pickman’s Model"
   },
@@ -1870,25 +1858,13 @@
     "work": "The Green Meadow"
   },
   {
-    "id": "m-ward",
+    "id": "m-ward-revival",
     "date": "1927年・聖金曜日（4月15日）",
     "sort": 19270415,
     "year": "1927",
     "track": "fiction",
-    "title": "ジョゼフ・カーウィンの蘇生",
-    "description": "『チャールズ・デクスター・ウォード事件』に関わる作中事件。神話年表では聖金曜日の出来事として整理されている。",
-    "precision": "日付・研究年表による",
-    "work": "The Case of Charles Dexter Ward",
-    "source": "https://www.hplovecraft.com/study/ahcfaq/mythos.aspx"
-  },
-  {
-    "id": "m-ward-revival",
-    "date": "1927年・聖金曜日",
-    "sort": 19270415,
-    "year": "1927",
-    "track": "fiction",
     "title": "チャールズ・デクスター・ウォードがジョゼフ・カーウィンを蘇生",
-    "description": "",
+    "description": "『チャールズ・デクスター・ウォード事件』に関わる作中事件。神話年表では聖金曜日（4月15日）の出来事として整理されている。",
     "precision": "日付・研究年表による",
     "source": "https://www.hplovecraft.com/study/ahcfaq/mythos.aspx",
     "work": "The Case of Charles Dexter Ward"
@@ -1905,25 +1881,13 @@
     "source": "https://www.britannica.com/biography/Charles-Lindbergh"
   },
   {
-    "id": "m-innsmouth",
-    "date": "1927年7月6日",
-    "sort": 19270706,
-    "year": "1927",
-    "track": "fiction",
-    "title": "インスマスに関する事件",
-    "description": "『インスマスを覆う影』の物語内で示される日付。後のインスマス襲撃と区別して記録する。",
-    "precision": "日付・研究年表による",
-    "work": "The Shadow over Innsmouth",
-    "source": "https://www.hplovecraft.com/study/ahcfaq/mythos.aspx"
-  },
-  {
     "id": "m-innsmouth-date",
     "date": "1927年7月6日",
     "sort": 19270706,
     "year": "1927",
     "track": "fiction",
     "title": "インスマス事件の発端",
-    "description": "",
+    "description": "『インスマスを覆う影』の物語内で示される日付。後の1928年2月の連邦当局による襲撃とは別の出来事として記録する。",
     "precision": "日付・研究年表による",
     "source": "https://www.hplovecraft.com/study/ahcfaq/mythos.aspx",
     "work": "The Shadow over Innsmouth"
@@ -2059,25 +2023,13 @@
     "work": "The Call of Cthulhu"
   },
   {
-    "id": "m-innsmouth-raid",
-    "date": "1928年2月",
-    "sort": 19280201,
-    "year": "1928",
-    "track": "fiction",
-    "title": "インスマス襲撃",
-    "description": "『インスマスを覆う影』の後日談にあたる作中事件。神話年表では1928年2月として記録されている。",
-    "precision": "月単位・研究年表による",
-    "work": "The Shadow over Innsmouth",
-    "source": "https://www.hplovecraft.com/study/ahcfaq/mythos.aspx"
-  },
-  {
     "id": "m-innsmouth-raid2",
     "date": "1928年2月",
     "sort": 19280201,
     "year": "1928",
     "track": "fiction",
     "title": "連邦当局によるインスマス襲撃",
-    "description": "",
+    "description": "『インスマスを覆う影』の後日談にあたる作中事件。神話年表では1928年2月として記録されている。",
     "precision": "月単位・研究年表による",
     "source": "https://www.hplovecraft.com/study/ahcfaq/mythos.aspx",
     "work": "The Shadow over Innsmouth"
@@ -2107,25 +2059,13 @@
     "source": "https://www.hplovecraft.com/study/ahcfaq/mythos.aspx"
   },
   {
-    "id": "p-wilbur-death",
-    "date": "1928年8月3日",
-    "sort": 19280803,
-    "year": "1928",
-    "track": "fiction",
-    "title": "ウィルバー・ウェイトリー死亡",
-    "description": "ネクロノミコンを閲覧しようとミスカトニック大学を訪れた際、番犬に襲われ死亡する。",
-    "precision": "作中経過から特定・要照合",
-    "source": "https://www.hplovecraft.com/WRITINGS/texts/fiction/dh.aspx",
-    "work": "The Dunwich Horror"
-  },
-  {
     "id": "p-wilbur-death-detail",
     "date": "1928年8月3日",
     "sort": 19280803,
     "year": "1928",
     "track": "fiction",
-    "title": "ウィルバー・ウェイトリーがミスカトニック大学で死亡",
-    "description": "ネクロノミコン閲覧を求めたウィルバーは番犬に襲われ、大学構内で致命傷を負う。遺体の異様さがアーミテッジらの調査を決定づける。",
+    "title": "ウィルバー・ウェイトリー死亡",
+    "description": "ネクロノミコンの閲覧を求めてミスカトニック大学を訪れたウィルバーは、番犬に襲われて大学構内で致命傷を負う。遺体の異様さがアーミテッジらの調査を決定づける。",
     "precision": "原作本文に基づく日付",
     "source": "https://www.hplovecraft.com/writings/texts/fiction/dh.aspx",
     "work": "The Dunwich Horror"
