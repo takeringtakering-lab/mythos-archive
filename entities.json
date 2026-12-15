@@ -2157,5 +2157,113 @@
     "canonicalName": "魔女の集会",
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "tempest-mountain",
+    "name": "テンペスト山",
+    "original": "Tempest Mountain",
+    "type": "地名",
+    "category": "地名",
+    "works": [
+      "The Lurking Fear"
+    ],
+    "desc": "キャッツキル山地の奥にある高地。夏に激しい雷雨が頻発することから、この名で呼ばれる。『潜み棲む恐怖』では、マーテンス邸と一連の怪異の舞台となる。",
+    "aliases": [
+      "Tempest Mountain",
+      "テンペスト・マウンテン"
+    ],
+    "canonicalName": "テンペスト山",
+    "origin": "ラヴクラフト創作",
+    "originNote": "作品内の架空地名"
+  },
+  {
+    "id": "catskill-mountains",
+    "name": "キャッツキル山地",
+    "original": "Catskills",
+    "type": "地名",
+    "category": "地名",
+    "works": [
+      "The Lurking Fear"
+    ],
+    "desc": "ニューヨーク州南東部に位置する山地。『潜み棲む恐怖』の舞台となる山間地域として言及される。",
+    "aliases": [
+      "Catskills",
+      "キャッツキル"
+    ],
+    "canonicalName": "キャッツキル山地",
+    "origin": "実在の地名",
+    "originNote": "ニューヨーク州の山地"
+  },
+  {
+    "id": "martense-family",
+    "name": "マーテンス家",
+    "original": "The Martense family",
+    "type": "一族",
+    "category": "人物・一族",
+    "works": [
+      "The Lurking Fear"
+    ],
+    "desc": "テンペスト山の屋敷に暮らしていたオランダ系の一族。代々の閉鎖的な生活と血縁関係、奇妙な遺伝的特徴が、物語の怪異の背景として語られる。",
+    "aliases": [
+      "Martense family",
+      "Martenses",
+      "Martense家",
+      "マーテンス一族"
+    ],
+    "canonicalName": "マーテンス家",
+    "origin": "ラヴクラフト創作",
+    "originNote": "作品内の架空の一族"
+  },
+  {
+    "id": "martense-mansion",
+    "name": "マーテンス邸",
+    "original": "Martense mansion",
+    "type": "建造物",
+    "category": "建造物",
+    "works": [
+      "The Lurking Fear"
+    ],
+    "desc": "テンペスト山の高台に建つ、マーテンス家の古い石造りの屋敷。長く無人となり、周辺の住民から忌避されている。",
+    "aliases": [
+      "Martense mansion",
+      "マーテンス屋敷"
+    ],
+    "canonicalName": "マーテンス邸",
+    "origin": "ラヴクラフト創作",
+    "originNote": "作品内の架空の建造物"
+  },
+  {
+    "id": "jan-martense",
+    "name": "ジャン・マーテンス",
+    "original": "Jan Martense",
+    "type": "人物",
+    "category": "人物",
+    "works": [
+      "The Lurking Fear"
+    ],
+    "desc": "マーテンス家の一員。植民地軍に加わって外の世界を知り、帰郷後は一族と対立する。1762年に死亡したと伝えられ、その死をめぐる伝承が物語の調査の鍵となる。",
+    "aliases": [
+      "Jan Martense"
+    ],
+    "canonicalName": "ジャン・マーテンス",
+    "origin": "ラヴクラフト創作",
+    "originNote": "作品内の架空人物"
+  },
+  {
+    "id": "lefferts-corners",
+    "name": "レファーツ・コーナーズ",
+    "original": "Lefferts Corners",
+    "type": "地名",
+    "category": "地名",
+    "works": [
+      "The Lurking Fear"
+    ],
+    "desc": "テンペスト山に最も近い村として登場する架空の地名。語り手が滞在し、調査の拠点とする。",
+    "aliases": [
+      "Lefferts Corners"
+    ],
+    "canonicalName": "レファーツ・コーナーズ",
+    "origin": "ラヴクラフト創作",
+    "originNote": "作品内の架空地名"
   }
 ]
