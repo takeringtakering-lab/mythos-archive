@@ -30,7 +30,15 @@
       "錬金術",
       "塔",
       "不老の秘術"
-    ]
+    ],
+    "freeReading": {
+      "title": "全文を読む",
+      "url": "https://www.aozora.gr.jp/cards/001699/files/61894_76437.html",
+      "catalog": "https://www.aozora.gr.jp/cards/001699/card61894.html",
+      "translator": "Morishous T.H.E creative",
+      "provider": "青空文庫",
+      "rights": "翻訳者の著作権・公開条件は作品カードに従う。本文は転載せず、公開元へのリンク。"
+    }
   },
   {
     "id": "fiction-002",
@@ -187,7 +195,15 @@
       "フィリピン沖",
       "海底の石柱",
       "海底遺跡"
-    ]
+    ],
+    "freeReading": {
+      "title": "全文を読む",
+      "url": "https://www.aozora.gr.jp/cards/001699/files/57443_58144.html",
+      "catalog": "https://www.aozora.gr.jp/cards/001699/card57443.html",
+      "translator": "大堀 竜太郎",
+      "provider": "青空文庫",
+      "rights": "翻訳者の著作権・公開条件は作品カードに従う。本文は転載せず、公開元へのリンク。"
+    }
   },
   {
     "id": "fiction-007",
@@ -354,11 +370,12 @@
       "文明崩壊"
     ],
     "freeReading": {
-      "title": "青空文庫で全文を読む",
+      "title": "全文を読む",
       "url": "https://www.aozora.gr.jp/cards/001699/files/56839_53228.html",
       "catalog": "https://www.aozora.gr.jp/cards/001699/card56839.html",
-      "translator": "大久保ゆう",
-      "rights": "翻訳はクリエイティブ・コモンズ 表示 2.1 日本。表示条件に従って利用可能。"
+      "translator": "大久保 ゆう",
+      "provider": "青空文庫",
+      "rights": "翻訳者の著作権・公開条件は作品カードに従う。本文は転載せず、公開元へのリンク。"
     }
   },
   {
@@ -821,7 +838,15 @@
       "未知の色",
       "農場",
       "宇宙由来の汚染"
-    ]
+    ],
+    "freeReading": {
+      "title": "全文を読む",
+      "url": "https://www1.bbiq.jp/kareha/trans/html/colour_out_of_space%2C_the.html",
+      "catalog": "https://www.aozora.gr.jp/cards/001699/card58044.html",
+      "translator": "枯葉",
+      "provider": "青空文庫",
+      "rights": "翻訳者の著作権・公開条件は作品カードに従う。本文は転載せず、公開元へのリンク。"
+    }
   },
   {
     "id": "fiction-026",
@@ -1029,7 +1054,15 @@
       "古代都市"
     ],
     "inUniverseSort": 19310122,
-    "inUniverseDate": "1931年1月22日（探検隊の発見）"
+    "inUniverseDate": "1931年1月22日（探検隊の発見）",
+    "freeReading": {
+      "title": "全文を読む",
+      "url": "https://www.aozora.gr.jp/cards/001699/files/57858_59672.html",
+      "catalog": "https://www.aozora.gr.jp/cards/001699/card57858.html",
+      "translator": "The Creative CAT",
+      "provider": "青空文庫",
+      "rights": "翻訳者の著作権・公開条件は作品カードに従う。本文は転載せず、公開元へのリンク。"
+    }
   },
   {
     "id": "fiction-032",
@@ -1101,11 +1134,12 @@
       "時間移動"
     ],
     "freeReading": {
-      "title": "青空文庫で全文を読む",
+      "title": "全文を読む",
       "url": "https://www.aozora.gr.jp/cards/001699/files/57342_57668.html",
       "catalog": "https://www.aozora.gr.jp/cards/001699/card57342.html",
       "translator": "The Creative CAT",
-      "rights": "青空文庫では著作権存続表示。閲覧は公開元で可能。本文の転載・再配布はしない。"
+      "provider": "青空文庫",
+      "rights": "翻訳者の著作権・公開条件は作品カードに従う。本文は転載せず、公開元へのリンク。"
     },
     "inUniverseSort": 19350603,
     "inUniverseDate": "1935年6月3日（発掘開始）"
@@ -1143,11 +1177,12 @@
       "闇の存在"
     ],
     "freeReading": {
-      "title": "青空文庫で全文を読む",
+      "title": "全文を読む",
       "url": "https://www.aozora.gr.jp/cards/001699/files/57255_57670.html",
       "catalog": "https://www.aozora.gr.jp/cards/001699/card57255.html",
       "translator": "The Creative CAT",
-      "rights": "翻訳の公開条件は作品ファイル記載のライセンスを参照。"
+      "provider": "青空文庫",
+      "rights": "翻訳者の著作権・公開条件は作品カードに従う。本文は転載せず、公開元へのリンク。"
     }
   },
   {
@@ -1184,7 +1219,15 @@
     "synopsis": "第2巻。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
     "keywords": [
       "第2巻"
-    ]
+    ],
+    "freeReading": {
+      "title": "全文を読む",
+      "url": "https://www.aozora.gr.jp/cards/001699/files/57254_57741.html",
+      "catalog": "https://www.aozora.gr.jp/cards/001699/card57254.html",
+      "translator": "The Creative CAT",
+      "provider": "青空文庫",
+      "rights": "翻訳者の著作権・公開条件は作品カードに従う。本文は転載せず、公開元へのリンク。"
+    }
   },
   {
     "id": "added-037",
@@ -1238,7 +1281,15 @@
     "synopsis": "第4巻。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
     "keywords": [
       "第4巻"
-    ]
+    ],
+    "freeReading": {
+      "title": "全文を読む",
+      "url": "https://www.aozora.gr.jp/cards/001699/files/57341_57651.html",
+      "catalog": "https://www.aozora.gr.jp/cards/001699/card57341.html",
+      "translator": "The Creative CAT",
+      "provider": "青空文庫",
+      "rights": "翻訳者の著作権・公開条件は作品カードに従う。本文は転載せず、公開元へのリンク。"
+    }
   },
   {
     "id": "added-040",
@@ -1310,7 +1361,15 @@
     "synopsis": "第5巻。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
     "keywords": [
       "第5巻"
-    ]
+    ],
+    "freeReading": {
+      "title": "全文を読む",
+      "url": "https://www.aozora.gr.jp/cards/001699/files/57474_59660.html",
+      "catalog": "https://www.aozora.gr.jp/cards/001699/card57474.html",
+      "translator": "The Creative CAT",
+      "provider": "青空文庫",
+      "rights": "翻訳者の著作権・公開条件は作品カードに従う。本文は転載せず、公開元へのリンク。"
+    }
   },
   {
     "id": "added-044",
@@ -2030,6 +2089,38 @@
     "synopsis": "補完。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
     "keywords": [
       "補完"
-    ]
+    ],
+    "freeReading": {
+      "title": "全文を読む",
+      "url": "https://www.aozora.gr.jp/cards/001699/files/62061_76808.html",
+      "catalog": "https://www.aozora.gr.jp/cards/001699/card62061.html",
+      "translator": "Morishous T.H.E creative",
+      "provider": "青空文庫",
+      "rights": "翻訳者の著作権・公開条件は作品カードに従う。本文は転載せず、公開元へのリンク。"
+    }
+  },
+  {
+    "id": "essay-001",
+    "category": "評論・エッセイ",
+    "title": "怪奇小説の執筆についての覚書",
+    "originalTitle": "Notes on Writing Weird Fiction",
+    "composition": "1920年代",
+    "firstPublication": "1930年代",
+    "venue": "The Amateur Correspondent",
+    "form": "エッセイ",
+    "summary": "ラヴクラフトが怪奇小説を書く際の考え方、題材の選び方、構成や雰囲気づくりについて述べた創作論。",
+    "keywords": [
+      "怪奇小説",
+      "創作論",
+      "文学理論"
+    ],
+    "freeReading": {
+      "title": "全文を読む",
+      "url": "https://www.aozora.gr.jp/cards/001699/files/57859_59662.html",
+      "catalog": "https://www.aozora.gr.jp/cards/001699/card57859.html",
+      "translator": "The Creative CAT",
+      "provider": "青空文庫",
+      "rights": "翻訳者の著作権・公開条件は作品カードに従う。本文は転載せず、公開元へのリンク。"
+    }
   }
 ]
