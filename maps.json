@@ -40,36 +40,39 @@
     "entityId": "innsmouth",
     "title": "インスマス自筆スケッチ（原稿資料）",
     "kind": "原資料・閲覧サイト",
-    "mode": "frame",
-    "frame": "https://repository.library.brown.edu/studio/item/bdr:425269/",
+    "mode": "link",
     "source": "https://repository.library.brown.edu/studio/item/bdr:425269/",
     "credit": "Brown University Library, Howard P. Lovecraft Collection。",
-    "note": "『インスマスを覆う影』の原稿デジタル資料。地図スケッチを含む原稿ページを所蔵機関のビューアで確認できる。",
-    "year": "1931"
+    "note": "『インスマスを覆う影』の原稿デジタル資料。地図スケッチを含む原稿ページを所蔵機関のビューアで確認できる。 外部サイトの埋め込み制限を避けるため、別画面で開く方式に変更しました。",
+    "year": "1931",
+    "url": "https://repository.library.brown.edu/studio/item/bdr:425269/",
+    "externalNote": "外部資料館のページは埋め込み表示に対応していないため、別画面で開きます。地図・資料の閲覧後はブラウザの戻る操作でアーカイブに戻れます。"
   },
   {
     "id": "innsmouth-reconstruction",
     "entityId": "innsmouth",
     "title": "インスマス地図・研究者による再構成",
     "kind": "研究者による再構成",
-    "mode": "frame",
-    "frame": "https://cthulhufiles.com/innsmap.htm",
+    "mode": "link",
     "source": "https://cthulhufiles.com/innsmth.htm",
     "credit": "Cthulhu Files。原作本文とラヴクラフトのスケッチを参照した研究・再構成。",
-    "note": "町の街路・港・主要地点を整理した地図。原作の手描きスケッチそのものではない。",
-    "year": "1996年初版／2023年改訂"
+    "note": "町の街路・港・主要地点を整理した地図。原作の手描きスケッチそのものではない。 外部サイトの埋め込み制限を避けるため、別画面で開く方式に変更しました。",
+    "year": "1996年初版／2023年改訂",
+    "url": "https://cthulhufiles.com/innsmap.htm",
+    "externalNote": "外部資料館のページは埋め込み表示に対応していないため、別画面で開きます。地図・資料の閲覧後はブラウザの戻る操作でアーカイブに戻れます。"
   },
   {
     "id": "dreamlands-map",
     "entityId": "dreamlands",
     "title": "ドリームランドの地図（創作地図）",
     "kind": "後世の創作地図",
-    "mode": "frame",
-    "frame": "https://collections.lib.uwm.edu/digital/collection/agdm/id/34079/rec/1",
+    "mode": "link",
     "source": "https://collections.lib.uwm.edu/digital/collection/agdm/id/34079/rec/1",
     "credit": "Jason Bradley Thompson, The lands of dream (2018)／University of Wisconsin–Milwaukee Libraries Digital Collections。",
-    "note": "ラヴクラフト作品の夢の国をもとにした後世のイラスト地図。ラヴクラフト自身が描いた地図ではない。",
-    "year": "2018"
+    "note": "ラヴクラフト作品の夢の国をもとにした後世のイラスト地図。ラヴクラフト自身が描いた地図ではない。 外部サイトの埋め込み制限を避けるため、別画面で開く方式に変更しました。",
+    "year": "2018",
+    "url": "https://collections.lib.uwm.edu/digital/collection/agdm/id/34079/rec/1",
+    "externalNote": "外部資料館のページは埋め込み表示に対応していないため、別画面で開きます。地図・資料の閲覧後はブラウザの戻る操作でアーカイブに戻れます。"
   },
   {
     "id": "rlyeh-nautical-chart",
@@ -88,12 +91,13 @@
     "entityId": "dunwich",
     "title": "ダンウィッチ周辺図・本文からの再構成",
     "kind": "研究者による再構成",
-    "mode": "frame",
-    "frame": "https://www.cthulhufiles.com/dunwich_map.htm",
+    "mode": "link",
     "source": "https://www.cthulhufiles.com/dunwich_map.htm",
     "credit": "Joseph Morales／Cthulhu Files。『ダンウィッチの怪』本文の記述から作成した一つの地理的解釈。",
-    "note": "ラヴクラフト自筆の地図は現存確認されていないと解説されている。物語中の道順・地形描写から再構成された地図であり、唯一の正解ではない。",
-    "year": "現代の再構成"
+    "note": "ラヴクラフト自筆の地図は現存確認されていないと解説されている。物語中の道順・地形描写から再構成された地図であり、唯一の正解ではない。 外部サイトの埋め込み制限を避けるため、別画面で開く方式に変更しました。",
+    "year": "現代の再構成",
+    "url": "https://www.cthulhufiles.com/dunwich_map.htm",
+    "externalNote": "外部資料館のページは埋め込み表示に対応していないため、別画面で開きます。地図・資料の閲覧後はブラウザの戻る操作でアーカイブに戻れます。"
   },
   {
     "id": "kingsport-country",

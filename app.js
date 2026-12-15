@@ -240,12 +240,12 @@ function openMapGallery(entityId){
  const modal=$("#mapModal");modal.hidden=false;document.body.classList.add("map-modal-open");
  $("#mapModalTitle").textContent=`${entity.name} — 地図資料`;
  $("#mapGallery").hidden=false;$("#mapViewer").hidden=true;
- $("#mapGallery").innerHTML=list.map(m=>`<button class="map-card" type="button" data-map-id="${esc(m.id)}"><span class="map-card-kind">${esc(m.kind)}</span><b>${esc(m.title)}</b><small>${esc(m.year||"")}</small><span>${esc(m.note||"")}</span><em>${m.mode==="link"?"公式配布資料を確認 ↗":"地図を開く ↗"}</em></button>`).join("");
+ $("#mapGallery").innerHTML=list.map(m=>`<button class="map-card" type="button" data-map-id="${esc(m.id)}"><span class="map-card-kind">${esc(m.kind)}</span><b>${esc(m.title)}</b><small>${esc(m.year||"")}</small><span>${esc(m.note||"")}</span><em>${m.mode==="link"?"資料を別画面で開く ↗":"地図を開く ↗"}</em></button>`).join("");
 }
 function closeMapGallery(){const modal=$("#mapModal");modal.hidden=true;document.body.classList.remove("map-modal-open");activeMapId=null;}
 function openMap(mapId){const m=maps.find(x=>x.id===mapId);if(!m)return;activeMapId=mapId;mapScale=1;mapX=0;mapY=0;
  $("#mapGallery").hidden=true;$("#mapViewer").hidden=false;$("#mapViewerTitle").textContent=m.title;$("#mapViewerKind").textContent=m.kind;
- const stage=$("#mapStage");stage.innerHTML=m.mode==="frame"?`<iframe class="map-frame" src="${esc(m.frame)}" title="${esc(m.title)}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`:m.mode==="link"?`<div class="map-external-notice"><p>${esc(m.externalNote||"公式配布ページで資料を確認できます。")}</p><a class="read-button" href="${esc(m.url)}" target="_blank" rel="noopener">公式配布ページを開く ↗</a></div>`:`<img class="map-zoom-image" src="${esc(m.image)}" alt="${esc(m.title)}" draggable="false">`;
+ const stage=$("#mapStage");stage.innerHTML=m.mode==="frame"?`<iframe class="map-frame" src="${esc(m.frame)}" title="${esc(m.title)}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`:m.mode==="link"?`<div class="map-external-notice"><p>${esc(m.externalNote||"公式配布ページで資料を確認できます。")}</p><a class="read-button" href="${esc(m.url)}" target="_blank" rel="noopener">資料を別画面で開く ↗</a></div>`:`<img class="map-zoom-image" src="${esc(m.image)}" alt="${esc(m.title)}" draggable="false">`;
  $(".map-zoom-tools").hidden=m.mode==="link";
  $("#mapViewerNote").textContent=m.note||"";$("#mapViewerCredit").textContent=m.credit||"";$("#mapSourceLink").href=m.source;$("#mapSourceLink").hidden=!m.source;
  updateMapTransform();
