@@ -638,7 +638,7 @@ body.map-modal-open{overflow:hidden}
  --cat-organization:#9b6f9d;
 }
 .timeline-event{border-left:5px solid var(--cat-history);position:relative}
-.timeline-event:before{content:"";position:absolute;left:12px;right:12px;top:auto;bottom:0;height:2px;background:var(--track-color,var(--cat-history));opacity:.8}
+.timeline-event:before{content:none}
 .timeline-event.fiction{--track-color:var(--cat-fiction);border-left-color:var(--cat-fiction)}
 .timeline-event.people{--track-color:var(--cat-people);border-left-color:var(--cat-people)}
 .timeline-event.science{--track-color:var(--cat-science);border-left-color:var(--cat-science)}
@@ -649,11 +649,11 @@ body.map-modal-open{overflow:hidden}
 .timeline-event.science .timeline-kind{color:var(--cat-science)}
 .timeline-event.history .timeline-kind{color:var(--cat-history)}
 .timeline-event.literary .timeline-kind{color:var(--cat-literary)}
-.timeline-event.fiction h4{ text-decoration:underline; text-decoration-color:var(--cat-fiction); text-decoration-thickness:2px; text-underline-offset:5px}
-.timeline-event.people h4{ text-decoration:underline; text-decoration-color:var(--cat-people); text-decoration-thickness:2px; text-underline-offset:5px}
-.timeline-event.science h4{ text-decoration:underline; text-decoration-color:var(--cat-science); text-decoration-thickness:2px; text-underline-offset:5px}
-.timeline-event.history h4{ text-decoration:underline; text-decoration-color:var(--cat-history); text-decoration-thickness:2px; text-underline-offset:5px}
-.timeline-event.literary h4{ text-decoration:underline; text-decoration-color:var(--cat-literary); text-decoration-thickness:2px; text-underline-offset:5px}
+
+
+
+
+
 .timeline-legend{display:flex;flex-wrap:wrap;gap:8px 14px;margin:0 0 14px;padding:10px 12px;border:1px solid var(--line);background:var(--panel);border-radius:10px}
 .timeline-legend-item{display:inline-flex;align-items:center;gap:6px;font-size:11px;color:var(--ink)}
 .timeline-legend-item i{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--legend-color)}
@@ -679,3 +679,39 @@ body.map-modal-open{overflow:hidden}
 :root[data-theme="light"] .timeline-event.history .timeline-kind{color:#276b91!important}
 :root[data-theme="light"] .timeline-event.literary .timeline-kind{color:#24745d!important}
 @media(max-width:600px){.timeline-legend{gap:7px 10px}.timeline-legend-item{font-size:10px}.timeline-event:before{left:9px;right:9px}}
+
+/* v2.33: categorized Japanese-only work keywords; color belongs to frames, not text underlines */
+.keyword-category-group{margin:0 0 13px}
+.keyword-category-heading{display:inline-flex;align-items:center;margin:0 0 7px;padding:3px 8px;border:1px solid currentColor;border-radius:2px;font-size:11px;font-weight:700;letter-spacing:.04em}
+.keyword-category-group .keyword-list{display:flex;flex-wrap:wrap;gap:7px}
+.keyword-category-group .keyword{border:1px solid currentColor!important;text-decoration:none!important}
+.timeline-event h4{text-decoration:none!important}
+.timeline-event:before{content:none!important}
+
+/* v2.34: category color is restricted to borders; all label text stays theme-readable */
+.archive-category,
+.keyword-category-heading,
+.keyword-category-group .keyword,
+.mini-keywords span,
+.tag.archive-category {
+  color:var(--ink)!important;
+  background:transparent!important;
+  font-weight:500;
+}
+.category-person{border-color:var(--cat-people)!important}
+.category-being{border-color:var(--cat-being)!important}
+.category-species{border-color:var(--cat-species)!important}
+.category-place{border-color:var(--cat-place)!important}
+.category-building{border-color:var(--cat-building)!important}
+.category-book{border-color:var(--cat-book)!important}
+.category-artifact{border-color:var(--cat-artifact)!important}
+.category-organization{border-color:var(--cat-organization)!important}
+.category-literary{border-color:var(--cat-literary)!important}
+.category-neutral{border-color:var(--line)!important}
+.timeline-event .timeline-kind{color:var(--ink)!important}
+:root[data-theme="light"] .archive-category,
+:root[data-theme="light"] .keyword-category-heading,
+:root[data-theme="light"] .keyword-category-group .keyword,
+:root[data-theme="light"] .mini-keywords span,
+:root[data-theme="light"] .tag.archive-category,
+:root[data-theme="light"] .timeline-event .timeline-kind{color:var(--ink)!important}
