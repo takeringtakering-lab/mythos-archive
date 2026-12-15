@@ -12,7 +12,21 @@
     "desc": "『ダゴン』では、語り手が海底の異様な像を目撃し、古代ペリシテ人の「魚神ダゴン」に関する伝承を連想する。物語中で海底から現れる巨大な生物が「ダゴン本人」と明言されるわけではない点に注意。『インスマスを覆う影』では、オベド・マーシュの信仰と深きものどもの祭儀に「ダゴン」の名が結びつく。",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dagon.jpg",
     "imageCredit": "Dominique Signoretによる現代の解釈図。原作挿絵ではない。",
-    "source": "https://commons.wikimedia.org/wiki/File:Dagon.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Dagon.jpg",
+    "aliases": [
+      "Dagon",
+      "ダゴン",
+      "魚神ダゴン"
+    ],
+    "aliasDetails": [
+      {
+        "value": "ダゴン",
+        "kind": "異表記・別訳候補",
+        "source": "出典未照合",
+        "note": "翻訳書・出版社・版を確認後に出典を追記"
+      }
+    ],
+    "canonicalName": "ダゴン"
   },
   {
     "id": "cthulhu",
@@ -26,7 +40,28 @@
     "desc": "太古に地球へ到来し、海底都市ルルイエで眠りについているとされる巨大な存在。夢を通じて人間に影響を及ぼし、世界各地のカルトがその到来を待つ。物語は複数の証言・記録をつなぐ調査譚として、その存在を間接的に描く。",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cthulhu.jpg",
     "imageCredit": "Wikimedia Commonsの現代イラスト。ラヴクラフト本人の図ではない。",
-    "source": "https://commons.wikimedia.org/wiki/Category:Cthulhu_Mythos_illustrations"
+    "source": "https://commons.wikimedia.org/wiki/Category:Cthulhu_Mythos_illustrations",
+    "aliases": [
+      "Cthulhu",
+      "クトゥルフ",
+      "クトゥルー",
+      "ク・トゥルフ"
+    ],
+    "aliasDetails": [
+      {
+        "value": "クトゥルー",
+        "kind": "異表記・別訳候補",
+        "source": "出典未照合",
+        "note": "翻訳書・出版社・版を確認後に出典を追記"
+      },
+      {
+        "value": "ク・トゥルフ",
+        "kind": "異表記・別訳候補",
+        "source": "出典未照合",
+        "note": "翻訳書・出版社・版を確認後に出典を追記"
+      }
+    ],
+    "canonicalName": "クトゥルフ"
   },
   {
     "id": "rlyeh",
@@ -40,7 +75,35 @@
     "desc": "南太平洋に沈む、幾何学的な異常さを持つ古代都市。クトゥルフが眠る場所とされ、星辰の配置が整うと海上へ姿を現す。ヨハンセンの航海記録では、都市の建築そのものが人間の空間感覚を狂わせるものとして描かれる。",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/R%27lyeh_map.png",
     "imageCredit": "ファン制作の地図・二次資料。原作の公式地図ではない。",
-    "source": "https://commons.wikimedia.org/wiki/Category:Cthulhu_Mythos_illustrations"
+    "source": "https://commons.wikimedia.org/wiki/Category:Cthulhu_Mythos_illustrations",
+    "aliases": [
+      "R’lyeh",
+      "R'lyeh",
+      "ルルイエ",
+      "ルルイェ",
+      "ルルイェー"
+    ],
+    "aliasDetails": [
+      {
+        "value": "ルルイエ",
+        "kind": "異表記・別訳候補",
+        "source": "出典未照合",
+        "note": "翻訳書・出版社・版を確認後に出典を追記"
+      },
+      {
+        "value": "ルルイェ",
+        "kind": "異表記・別訳候補",
+        "source": "出典未照合",
+        "note": "翻訳書・出版社・版を確認後に出典を追記"
+      },
+      {
+        "value": "ルルイェー",
+        "kind": "異表記・別訳候補",
+        "source": "出典未照合",
+        "note": "翻訳書・出版社・版を確認後に出典を追記"
+      }
+    ],
+    "canonicalName": "ルルイエ"
   },
   {
     "id": "necronomicon",
@@ -57,7 +120,13 @@
     "desc": "架空の禁書。アラブ人の狂える詩人アブドゥル・アルハザードが著したとされ、異界の存在や人類以前の歴史に関する危険な知識を含む。『ダンウィッチの怪』ではアーミテッジ博士らの調査に重要な役割を果たす。",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Necronomicon.jpg",
     "imageCredit": "現代のイメージ資料。ラヴクラフトが実在書物として制作したものではない。",
-    "source": "https://www.hplovecraft.com/writings/fiction/h.aspx"
+    "source": "https://www.hplovecraft.com/writings/fiction/h.aspx",
+    "aliases": [
+      "Necronomicon",
+      "ネクロノミコン"
+    ],
+    "aliasDetails": [],
+    "canonicalName": "ネクロノミコン"
   },
   {
     "id": "deep-ones",
@@ -71,7 +140,14 @@
     "desc": "海中に棲む両生類的な種族。人間と交わり、子孫に世代を経て水棲の特徴が現れるとされる。インスマスの一部住民は彼らと結びついた血統を持ち、海との交換条件や祭儀を通じて関係を保っている。",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Deep_One.jpg",
     "imageCredit": "二次創作・現代の視覚化。原作に公式図版はない。",
-    "source": "https://www.hplovecraft.com/writings/fiction/s.aspx"
+    "source": "https://www.hplovecraft.com/writings/fiction/s.aspx",
+    "aliases": [
+      "Deep Ones",
+      "深きものども",
+      "ディープ・ワンズ"
+    ],
+    "aliasDetails": [],
+    "canonicalName": "深きものども"
   },
   {
     "id": "mi-go",
@@ -85,7 +161,13 @@
     "desc": "ヴァーモントの山岳地帯に関係する、地球外の知性体。人間の身体や脳を利用した移送・通信の技術を持つ。物語では写真、録音、手紙など近代的な通信媒体を通じて正体が少しずつ明らかになる。",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mi-Go.png",
     "imageCredit": "現代のイラスト。原作本文の描写をもとにした視覚化。",
-    "source": "https://www.hplovecraft.com/writings/fiction/w.aspx"
+    "source": "https://www.hplovecraft.com/writings/fiction/w.aspx",
+    "aliases": [
+      "Mi-go",
+      "ミ＝ゴ"
+    ],
+    "aliasDetails": [],
+    "canonicalName": "ミ＝ゴ"
   },
   {
     "id": "shoggoth",
@@ -99,7 +181,13 @@
     "desc": "古のものによって労働用に作られた、形を自在に変える原始的な生物。巨大な単細胞状の塊として描かれ、多数の目や器官を一時的に形成する。創造主への反乱と文明の崩壊を象徴する存在。",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Shoggoth_by_Nottsuo.jpg",
     "imageCredit": "現代のファンアート。",
-    "source": "https://www.hplovecraft.com/writings/fiction/m.aspx"
+    "source": "https://www.hplovecraft.com/writings/fiction/m.aspx",
+    "aliases": [
+      "Shoggoth",
+      "ショゴス"
+    ],
+    "aliasDetails": [],
+    "canonicalName": "ショゴス"
   },
   {
     "id": "elder-things",
@@ -113,7 +201,13 @@
     "desc": "南極に巨大な都市を築いた、人類以前の高度な知性体。星々から地球へ到来し、生物を作り出し、長い時代にわたり地球を支配した。探検隊が発見する彫刻や遺跡から、その歴史が復元されていく。",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_One_by_Tom_Ardans.jpg",
     "imageCredit": "現代の解釈図。",
-    "source": "https://www.hplovecraft.com/writings/fiction/m.aspx"
+    "source": "https://www.hplovecraft.com/writings/fiction/m.aspx",
+    "aliases": [
+      "Elder Things",
+      "古のもの"
+    ],
+    "aliasDetails": [],
+    "canonicalName": "古のもの"
   },
   {
     "id": "nyarlathotep",
@@ -128,7 +222,41 @@
     "desc": "『ナイアーラトテップ』ではエジプトから現れた人物の姿で都市を巡り、科学的な見世物を通じて人々を不安と崩壊へ導く。後の作品では夢の国にも関係する。作品ごとの姿や役割の違いを分けて読む必要がある。",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nyarlathotep.jpg",
     "imageCredit": "現代のイラスト。",
-    "source": "https://www.hplovecraft.com/writings/fiction/n.aspx"
+    "source": "https://www.hplovecraft.com/writings/fiction/n.aspx",
+    "aliases": [
+      "Nyarlathotep",
+      "ナイアーラトテップ",
+      "ニャルラトホテプ",
+      "ナイアルラトホテプ",
+      "ニャルラトテップ"
+    ],
+    "aliasDetails": [
+      {
+        "value": "ニャルラトホテプ",
+        "kind": "異表記・別訳候補",
+        "source": "出典未照合",
+        "note": "翻訳書・出版社・版を確認後に出典を追記"
+      },
+      {
+        "value": "ナイアーラトテップ",
+        "kind": "異表記・別訳候補",
+        "source": "出典未照合",
+        "note": "翻訳書・出版社・版を確認後に出典を追記"
+      },
+      {
+        "value": "ナイアルラトホテプ",
+        "kind": "異表記・別訳候補",
+        "source": "出典未照合",
+        "note": "翻訳書・出版社・版を確認後に出典を追記"
+      },
+      {
+        "value": "ニャルラトテップ",
+        "kind": "異表記・別訳候補",
+        "source": "出典未照合",
+        "note": "翻訳書・出版社・版を確認後に出典を追記"
+      }
+    ],
+    "canonicalName": "ナイアーラトテップ"
   },
   {
     "id": "azathoth",
@@ -143,7 +271,27 @@
     "desc": "宇宙の中心に関わる、盲目で無知なる混沌として詩や散文に言及される存在。ラヴクラフト自身の断片的・詩的言及と、後世の作家が体系化した設定は区別して扱う。",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Azathoth.jpg",
     "imageCredit": "現代のイラスト。",
-    "source": "https://www.hplovecraft.com/writings/fiction/a.aspx"
+    "source": "https://www.hplovecraft.com/writings/fiction/a.aspx",
+    "aliases": [
+      "Azathoth",
+      "アザトース",
+      "アザトス"
+    ],
+    "aliasDetails": [
+      {
+        "value": "アザトース",
+        "kind": "異表記・別訳候補",
+        "source": "出典未照合",
+        "note": "翻訳書・出版社・版を確認後に出典を追記"
+      },
+      {
+        "value": "アザトス",
+        "kind": "異表記・別訳候補",
+        "source": "出典未照合",
+        "note": "翻訳書・出版社・版を確認後に出典を追記"
+      }
+    ],
+    "canonicalName": "アザトース"
   },
   {
     "id": "yog-sothoth",
@@ -158,7 +306,34 @@
     "desc": "時間・空間の境界を超えた存在として描かれる。『ダンウィッチの怪』ではウェイトリー家の儀式と血統に関係し、物語の怪異の核心に位置する。",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Yog-Sothoth.jpg",
     "imageCredit": "現代のイラスト。",
-    "source": "https://www.hplovecraft.com/writings/fiction/d.aspx"
+    "source": "https://www.hplovecraft.com/writings/fiction/d.aspx",
+    "aliases": [
+      "Yog-Sothoth",
+      "ヨグ＝ソトース",
+      "ヨグ・ソトース",
+      "ヨグソトース"
+    ],
+    "aliasDetails": [
+      {
+        "value": "ヨグ・ソトース",
+        "kind": "異表記・別訳候補",
+        "source": "出典未照合",
+        "note": "翻訳書・出版社・版を確認後に出典を追記"
+      },
+      {
+        "value": "ヨグ＝ソトース",
+        "kind": "異表記・別訳候補",
+        "source": "出典未照合",
+        "note": "翻訳書・出版社・版を確認後に出典を追記"
+      },
+      {
+        "value": "ヨグソトース",
+        "kind": "異表記・別訳候補",
+        "source": "出典未照合",
+        "note": "翻訳書・出版社・版を確認後に出典を追記"
+      }
+    ],
+    "canonicalName": "ヨグ＝ソトース"
   },
   {
     "id": "wilbur",
@@ -172,7 +347,13 @@
     "desc": "ダンウィッチのウェイトリー家に生まれた青年。異常な速度で成長し、ネクロノミコンのラテン語版を手に入れようとミスカトニック大学を訪れる。人間離れした身体的特徴を隠している。",
     "image": "",
     "imageCredit": "",
-    "source": "https://www.hplovecraft.com/writings/fiction/d.aspx"
+    "source": "https://www.hplovecraft.com/writings/fiction/d.aspx",
+    "aliases": [
+      "Wilbur Whateley",
+      "ウィルバー・ウェイトリー"
+    ],
+    "aliasDetails": [],
+    "canonicalName": "ウィルバー・ウェイトリー"
   },
   {
     "id": "armitage",
@@ -186,7 +367,13 @@
     "desc": "ミスカトニック大学の図書館長。ウィルバーの訪問を受けて禁書の閲覧を拒むが、後にダンウィッチで起こる怪異の調査と対抗に中心的な役割を担う。",
     "image": "",
     "imageCredit": "",
-    "source": "https://www.hplovecraft.com/writings/fiction/d.aspx"
+    "source": "https://www.hplovecraft.com/writings/fiction/d.aspx",
+    "aliases": [
+      "Henry Armitage",
+      "ヘンリー・アーミテッジ"
+    ],
+    "aliasDetails": [],
+    "canonicalName": "ヘンリー・アーミテッジ"
   },
   {
     "id": "obediah",
@@ -200,7 +387,27 @@
     "desc": "インスマスの船長・実業家。海外航海で得た金細工や海の存在との接触を町へ持ち込み、深きものどもとの取引と町の衰退に関係する過去を持つ。",
     "image": "",
     "imageCredit": "",
-    "source": "https://www.hplovecraft.com/writings/fiction/s.aspx"
+    "source": "https://www.hplovecraft.com/writings/fiction/s.aspx",
+    "aliases": [
+      "Obed Marsh",
+      "オベッド・マーシュ",
+      "オベド・マーシュ"
+    ],
+    "aliasDetails": [
+      {
+        "value": "オベッド・マーシュ",
+        "kind": "異表記・別訳候補",
+        "source": "出典未照合",
+        "note": "翻訳書・出版社・版を確認後に出典を追記"
+      },
+      {
+        "value": "オベド・マーシュ",
+        "kind": "異表記・別訳候補",
+        "source": "出典未照合",
+        "note": "翻訳書・出版社・版を確認後に出典を追記"
+      }
+    ],
+    "canonicalName": "オベド・マーシュ"
   },
   {
     "id": "zadok",
@@ -214,7 +421,13 @@
     "desc": "インスマスに暮らす高齢の住民。酒に酔った状態で語り手に町の歴史、オベド・マーシュ、海の存在との契約について断片的な証言をする。町の秘密を伝える重要人物。",
     "image": "",
     "imageCredit": "",
-    "source": "https://www.hplovecraft.com/writings/fiction/s.aspx"
+    "source": "https://www.hplovecraft.com/writings/fiction/s.aspx",
+    "aliases": [
+      "Zadok Allen",
+      "ザドック・アレン"
+    ],
+    "aliasDetails": [],
+    "canonicalName": "ザドック・アレン"
   },
   {
     "id": "thurston",
@@ -228,7 +441,13 @@
     "desc": "『クトゥルフの呼び声』の調査を進める語り手。大叔父エインジェル教授の遺稿を読み解き、彫刻家の夢、カルトの記録、船乗りの証言を結びつける。",
     "image": "",
     "imageCredit": "",
-    "source": "https://www.hplovecraft.com/writings/fiction/c.aspx"
+    "source": "https://www.hplovecraft.com/writings/fiction/c.aspx",
+    "aliases": [
+      "Francis Wayland Thurston",
+      "フランシス・ウェイランド・サーストン"
+    ],
+    "aliasDetails": [],
+    "canonicalName": "フランシス・ウェイランド・サーストン"
   },
   {
     "id": "wilcox",
@@ -242,7 +461,13 @@
     "desc": "プロヴィデンスの若い彫刻家。奇怪な夢を見て粘土の浅浮彫を制作し、その夢の内容が世界各地の異変と時期的に重なる。",
     "image": "",
     "imageCredit": "",
-    "source": "https://www.hplovecraft.com/writings/fiction/c.aspx"
+    "source": "https://www.hplovecraft.com/writings/fiction/c.aspx",
+    "aliases": [
+      "Henry Anthony Wilcox",
+      "ヘンリー・アンソニー・ウィルコックス"
+    ],
+    "aliasDetails": [],
+    "canonicalName": "ヘンリー・アンソニー・ウィルコックス"
   },
   {
     "id": "johansen",
@@ -256,7 +481,13 @@
     "desc": "ノルウェー人船乗り。南太平洋で遭遇した出来事を航海記録に残し、ルルイエとクトゥルフに関する直接的な証言を提供する。",
     "image": "",
     "imageCredit": "",
-    "source": "https://www.hplovecraft.com/writings/fiction/c.aspx"
+    "source": "https://www.hplovecraft.com/writings/fiction/c.aspx",
+    "aliases": [
+      "Gustaf Johansen",
+      "グスタフ・ヨハンセン"
+    ],
+    "aliasDetails": [],
+    "canonicalName": "グスタフ・ヨハンセン"
   },
   {
     "id": "carter",
@@ -273,7 +504,13 @@
     "desc": "夢の国を旅する人物で、ラヴクラフト作品の複数作に登場する。『ランドルフ・カーターの陳述』では墓地の地下で起きた出来事を証言し、後の夢の国作品では探求者として描かれる。",
     "image": "",
     "imageCredit": "",
-    "source": "https://www.hplovecraft.com/writings/fiction/s.aspx"
+    "source": "https://www.hplovecraft.com/writings/fiction/s.aspx",
+    "aliases": [
+      "Randolph Carter",
+      "ランドルフ・カーター"
+    ],
+    "aliasDetails": [],
+    "canonicalName": "ランドルフ・カーター"
   },
   {
     "id": "arkham",
@@ -290,7 +527,13 @@
     "desc": "マサチューセッツ州にある架空の古い町。ミスカトニック大学を擁し、ニューイングランドの歴史や怪異を結びつける中心的な舞台の一つ。",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Map_of_the_Principal_Parts_of_Arkham,_Massachusetts.png",
     "imageCredit": "ファン制作のアーカム市街図。原作公式地図ではない。",
-    "source": "https://www.hplovecraft.com/writings/fiction/"
+    "source": "https://www.hplovecraft.com/writings/fiction/",
+    "aliases": [
+      "Arkham",
+      "アーカム"
+    ],
+    "aliasDetails": [],
+    "canonicalName": "アーカム"
   },
   {
     "id": "innsmouth",
@@ -304,7 +547,13 @@
     "desc": "マサチューセッツ沿岸の衰退した港町。異様な外見の住民、荒れた建物、港の臭気、海との秘密の取引が町全体を不穏な場所にしている。",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lovecraft_country.jpg",
     "imageCredit": "ラヴクラフト作品の地理を示すファン制作地図。",
-    "source": "https://www.hplovecraft.com/writings/fiction/s.aspx"
+    "source": "https://www.hplovecraft.com/writings/fiction/s.aspx",
+    "aliases": [
+      "Innsmouth",
+      "インスマス"
+    ],
+    "aliasDetails": [],
+    "canonicalName": "インスマス"
   },
   {
     "id": "dunwich",
@@ -318,7 +567,27 @@
     "desc": "マサチューセッツ州の人里離れた村。荒廃した農家、丘陵、古い伝承が残り、ウェイトリー家の異常な歴史と怪物の出現の舞台となる。",
     "image": "",
     "imageCredit": "",
-    "source": "https://www.hplovecraft.com/writings/fiction/d.aspx"
+    "source": "https://www.hplovecraft.com/writings/fiction/d.aspx",
+    "aliases": [
+      "Dunwich",
+      "ダニッチ",
+      "ダンウィッチ"
+    ],
+    "aliasDetails": [
+      {
+        "value": "ダニッチ",
+        "kind": "異表記・別訳候補",
+        "source": "出典未照合",
+        "note": "翻訳書・出版社・版を確認後に出典を追記"
+      },
+      {
+        "value": "ダンウィッチ",
+        "kind": "異表記・別訳候補",
+        "source": "出典未照合",
+        "note": "翻訳書・出版社・版を確認後に出典を追記"
+      }
+    ],
+    "canonicalName": "ダンウィッチ"
   },
   {
     "id": "miskatonic",
@@ -334,7 +603,13 @@
     "desc": "架空の町アーカムにある大学。図書館や学術探検隊を通じて、禁書や人類以前の遺跡の調査に関わる。ラヴクラフト作品群をつなぐ架空の学術機関。",
     "image": "",
     "imageCredit": "",
-    "source": "https://www.hplovecraft.com/writings/fiction/"
+    "source": "https://www.hplovecraft.com/writings/fiction/",
+    "aliases": [
+      "Miskatonic University",
+      "ミスカトニック大学"
+    ],
+    "aliasDetails": [],
+    "canonicalName": "ミスカトニック大学"
   },
   {
     "id": "exham",
@@ -348,7 +623,14 @@
     "desc": "イングランドのデラポーア家が修復する古い祖先の城館。地下に広大な空洞と一族の忌まわしい歴史を隠している。屋敷の壁の中から聞こえる鼠の音が調査の発端となる。",
     "image": "",
     "imageCredit": "",
-    "source": "https://www.hplovecraft.com/writings/fiction/r.aspx"
+    "source": "https://www.hplovecraft.com/writings/fiction/r.aspx",
+    "aliases": [
+      "Exham Priory",
+      "エクサム修道院",
+      "エクハム・プライア"
+    ],
+    "aliasDetails": [],
+    "canonicalName": "エクハム・プライア"
   },
   {
     "id": "shunned-house",
@@ -362,7 +644,13 @@
     "desc": "プロヴィデンスのベネフィット・ストリートにある古い家。住人が病や衰弱に襲われてきた歴史があり、地下に潜む異常な存在が調査の対象となる。",
     "image": "",
     "imageCredit": "",
-    "source": "https://www.hplovecraft.com/writings/fiction/s.aspx"
+    "source": "https://www.hplovecraft.com/writings/fiction/s.aspx",
+    "aliases": [
+      "The Shunned House",
+      "忌み嫌われる家"
+    ],
+    "aliasDetails": [],
+    "canonicalName": "忌み嫌われる家"
   },
   {
     "id": "trap",
@@ -376,7 +664,13 @@
     "desc": "暗い教会に保管されていた多面体の遺物。内部に異様な光景を見せ、闇に関わる存在との接触を可能にする。ロバート・ブレイクが教会の秘密を調べるきっかけとなる。",
     "image": "",
     "imageCredit": "",
-    "source": "https://www.hplovecraft.com/writings/fiction/h.aspx"
+    "source": "https://www.hplovecraft.com/writings/fiction/h.aspx",
+    "aliases": [
+      "Shining Trapezohedron",
+      "輝くトラペゾヘドロン"
+    ],
+    "aliasDetails": [],
+    "canonicalName": "輝くトラペゾヘドロン"
   },
   {
     "id": "silver-key",
@@ -391,6 +685,191 @@
     "desc": "ランドルフ・カーターの夢と記憶、失われた幼年期への回帰に関係する不思議な鍵。現実世界と夢の領域の境界を越える象徴的な役割を担う。",
     "image": "",
     "imageCredit": "",
-    "source": "https://www.hplovecraft.com/writings/fiction/s.aspx"
+    "source": "https://www.hplovecraft.com/writings/fiction/s.aspx",
+    "aliases": [
+      "Silver Key",
+      "銀の鍵"
+    ],
+    "aliasDetails": [],
+    "canonicalName": "銀の鍵"
+  },
+  {
+    "id": "pnakotic",
+    "name": "ナコト写本",
+    "original": "Pnakotic Manuscripts",
+    "type": "魔導書・古文書",
+    "category": "魔導書・禁断の文献",
+    "works": [
+      "Polaris",
+      "The Other Gods",
+      "The Dream-Quest of Unknown Kadath"
+    ],
+    "desc": "人類以前の時代に由来するとされる古文書群。ラヴクラフトの夢の国関連作品などで言及され、太古の種族や失われた歴史に関する知識を伝える文献として扱われる。作中で全内容が提示されるわけではなく、断片的な言及から性格を読み取る必要がある。",
+    "image": "",
+    "imageCredit": "",
+    "source": "https://www.hplovecraft.com/writings/fiction/",
+    "aliases": [
+      "Pnakotic Manuscripts",
+      "ナコト写本",
+      "ナコト・マニュスクリプト",
+      "プナコティック写本"
+    ],
+    "aliasDetails": [
+      {
+        "value": "ナコト写本",
+        "kind": "異表記・別訳候補",
+        "source": "出典未照合",
+        "note": "翻訳書・出版社・版を確認後に出典を追記"
+      },
+      {
+        "value": "ナコト・マニュスクリプト",
+        "kind": "異表記・別訳候補",
+        "source": "出典未照合",
+        "note": "翻訳書・出版社・版を確認後に出典を追記"
+      },
+      {
+        "value": "プナコティック写本",
+        "kind": "異表記・別訳候補",
+        "source": "出典未照合",
+        "note": "翻訳書・出版社・版を確認後に出典を追記"
+      }
+    ],
+    "canonicalName": "ナコト写本"
+  },
+  {
+    "id": "book-eibon",
+    "name": "エイボンの書",
+    "original": "Book of Eibon",
+    "type": "魔導書",
+    "category": "魔導書・禁断の文献",
+    "works": [
+      "The Hound"
+    ],
+    "desc": "クラーク・アシュトン・スミスが創作した架空の魔導書。ラヴクラフトも自作に取り入れ、禁断の知識を記す書物として言及した。ラヴクラフト自身が最初に創作した書物ではないため、他作家由来の設定として区別する。",
+    "image": "",
+    "imageCredit": "",
+    "source": "https://www.hplovecraft.com/writings/fiction/",
+    "aliases": [
+      "Book of Eibon",
+      "エイボンの書",
+      "イーボンの書"
+    ],
+    "aliasDetails": [
+      {
+        "value": "エイボンの書",
+        "kind": "異表記・別訳候補",
+        "source": "出典未照合",
+        "note": "翻訳書・出版社・版を確認後に出典を追記"
+      },
+      {
+        "value": "イーボンの書",
+        "kind": "異表記・別訳候補",
+        "source": "出典未照合",
+        "note": "翻訳書・出版社・版を確認後に出典を追記"
+      }
+    ],
+    "canonicalName": "エイボンの書"
+  },
+  {
+    "id": "seven-books-hsan",
+    "name": "フサンの七秘聖典",
+    "original": "Seven Cryptical Books of Hsan",
+    "type": "魔導書・文献",
+    "category": "魔導書・禁断の文献",
+    "works": [
+      "The Other Gods",
+      "The Dream-Quest of Unknown Kadath"
+    ],
+    "desc": "夢の国に関係する文献としてラヴクラフト作品に登場する書物。題名の異表記・日本語訳が複数あり得るため、原題を基準に管理する。作中で内容の全貌が説明されるわけではない。",
+    "image": "",
+    "imageCredit": "",
+    "source": "https://www.hplovecraft.com/writings/fiction/",
+    "aliases": [
+      "Seven Cryptical Books of Hsan",
+      "フサンの七秘聖典",
+      "ハサンの七つの秘本"
+    ],
+    "aliasDetails": [],
+    "canonicalName": "フサンの七秘聖典"
+  },
+  {
+    "id": "eltdown-shards",
+    "name": "エルトダウン陶片",
+    "original": "Eltdown Shards",
+    "type": "古代文献・遺物",
+    "category": "魔導書・禁断の文献",
+    "works": [
+      "The Shadow out of Time"
+    ],
+    "desc": "古代の記録を刻んだ陶片として言及される文献資料。『時間からの影』の古代文明・大いなる種族をめぐる知識の一部を構成する。通常の書物というより、考古学的な断片資料として扱うのが適切。",
+    "image": "",
+    "imageCredit": "",
+    "source": "https://www.hplovecraft.com/writings/fiction/",
+    "aliases": [
+      "Eltdown Shards",
+      "エルトダウン陶片"
+    ],
+    "aliasDetails": [],
+    "canonicalName": "エルトダウン陶片"
+  },
+  {
+    "id": "cultes-des-goules",
+    "name": "屍食教典儀",
+    "original": "Cultes des Goules",
+    "type": "禁書",
+    "category": "魔導書・禁断の文献",
+    "works": [
+      "The Hound"
+    ],
+    "desc": "フランス語題の架空の禁書。『魔犬』で言及される。後世のクトゥルフ神話作品でも扱われるが、このアーカイブではラヴクラフト作品内で確認できる言及と、後世の追加設定を分けて記録する。",
+    "image": "",
+    "imageCredit": "",
+    "source": "https://www.hplovecraft.com/writings/fiction/",
+    "aliases": [
+      "Cultes des Goules",
+      "屍食教典儀"
+    ],
+    "aliasDetails": [],
+    "canonicalName": "屍食教典儀"
+  },
+  {
+    "id": "unaussprechlichen",
+    "name": "無名祭祀書",
+    "original": "Unaussprechlichen Kulten",
+    "type": "禁書",
+    "category": "魔導書・禁断の文献",
+    "works": [
+      "The Hound"
+    ],
+    "desc": "ロバート・E・ハワードが創作した架空の書物。ラヴクラフトの『魔犬』にも題名が登場する。原作者はラヴクラフトではなく、友人作家の創作を共有・引用した例として収録する。",
+    "image": "",
+    "imageCredit": "",
+    "source": "https://www.hplovecraft.com/writings/fiction/",
+    "aliases": [
+      "Unaussprechlichen Kulten",
+      "無名祭祀書"
+    ],
+    "aliasDetails": [],
+    "canonicalName": "無名祭祀書"
+  },
+  {
+    "id": "lovecraft",
+    "name": "H・P・ラヴクラフト",
+    "original": "Howard Phillips Lovecraft",
+    "type": "実在人物・作家",
+    "category": "人物",
+    "works": [],
+    "aliases": [
+      "H. P. Lovecraft",
+      "Howard Phillips Lovecraft",
+      "ラヴクラフト",
+      "ハワード・フィリップス・ラヴクラフト"
+    ],
+    "desc": "アメリカの怪奇小説作家（1890–1937）。宇宙的恐怖を描く作品群で知られ、クトゥルフ神話の基礎となる多くの存在・土地・文献を創作した。本アーカイブでは、本人の生涯・著作・文通関係・共同制作／改稿作品を、作中の架空人物とは区別して扱う。",
+    "image": "",
+    "imageCredit": "",
+    "source": "https://www.hplovecraft.com/",
+    "aliasDetails": [],
+    "canonicalName": "H・P・ラヴクラフト"
   }
 ]

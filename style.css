@@ -150,3 +150,17 @@ body[data-text-size="4"]{--type-scale:1.20}
 #entitySearch{min-width:0;flex:1;background:var(--panel);color:var(--ink);border:1px solid var(--line);padding:10px}
 #entityCategory{background:var(--panel);color:var(--ink);border:1px solid var(--line);padding:10px}
 @media(max-width:760px){.entity-grid{grid-template-columns:1fr}.entity-card{padding:12px}.entity-card h3{font-size:17px}}
+
+/* v1.1: clickable cross-links between work keywords and the encyclopedia */
+.keyword-link{font:inherit;font-size:inherit;background:transparent;cursor:pointer;text-align:left}
+.keyword-link:hover{background:var(--gold);color:#17130d}
+
+/* v1.2: alternate spellings and transliteration variants */
+.alias-section{margin:20px 0;padding:14px;background:var(--panel);border:1px solid var(--line)}
+.alias-section h3{margin:0 0 12px;font:18px var(--serif);color:var(--paper)}
+.alias-primary{display:flex;gap:14px;align-items:baseline;padding:8px 0;border-bottom:1px solid var(--line)}
+.alias-primary b,.alias-item span{font-size:11px;color:var(--gold)}
+.alias-list{display:grid;gap:8px;margin-top:10px}
+.alias-item{display:grid;grid-template-columns:minmax(120px,1fr) auto;gap:3px 10px;padding:8px 0;border-bottom:1px dotted var(--line)}
+.alias-item b{font-size:14px}
+.alias-item small{grid-column:1/-1;color:var(--muted);font-size:10px;line-height:1.5}
