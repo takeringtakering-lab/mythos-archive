@@ -621,3 +621,61 @@ body.map-modal-open{overflow:hidden}
 @media(max-width:600px){.map-modal{padding:0}.map-modal-panel{height:100dvh;max-height:100dvh;border-radius:0;padding:12px}.map-stage{height:58dvh;min-height:250px}.map-viewer-toolbar{gap:6px}.map-zoom-tools{width:100%;margin-left:0;justify-content:flex-end}.map-card{min-height:145px}}
 
 .map-external-notice{max-width:620px;padding:28px;text-align:center;color:var(--ink);line-height:1.8}.map-external-notice p{margin:0 0 18px}.map-external-notice .read-button{display:inline-flex;align-items:center;justify-content:center}
+
+/* v2.32 semantic color system: consistent across timeline and archive categories */
+:root{
+ --cat-fiction:#9a78d1;
+ --cat-people:#d45b61;
+ --cat-science:#c99a27;
+ --cat-history:#5793b3;
+ --cat-literary:#4b9b83;
+ --cat-being:#a36ac2;
+ --cat-species:#6e9b70;
+ --cat-place:#4e8eaa;
+ --cat-building:#7b86b8;
+ --cat-book:#b18a45;
+ --cat-artifact:#bd7950;
+ --cat-organization:#9b6f9d;
+}
+.timeline-event{border-left:5px solid var(--cat-history);position:relative}
+.timeline-event:before{content:"";position:absolute;left:12px;right:12px;top:auto;bottom:0;height:2px;background:var(--track-color,var(--cat-history));opacity:.8}
+.timeline-event.fiction{--track-color:var(--cat-fiction);border-left-color:var(--cat-fiction)}
+.timeline-event.people{--track-color:var(--cat-people);border-left-color:var(--cat-people)}
+.timeline-event.science{--track-color:var(--cat-science);border-left-color:var(--cat-science)}
+.timeline-event.history{--track-color:var(--cat-history);border-left-color:var(--cat-history)}
+.timeline-event.literary{--track-color:var(--cat-literary);border-left-color:var(--cat-literary)}
+.timeline-event.fiction .timeline-kind{color:var(--cat-fiction)}
+.timeline-event.people .timeline-kind{color:var(--cat-people)}
+.timeline-event.science .timeline-kind{color:var(--cat-science)}
+.timeline-event.history .timeline-kind{color:var(--cat-history)}
+.timeline-event.literary .timeline-kind{color:var(--cat-literary)}
+.timeline-event.fiction h4{ text-decoration:underline; text-decoration-color:var(--cat-fiction); text-decoration-thickness:2px; text-underline-offset:5px}
+.timeline-event.people h4{ text-decoration:underline; text-decoration-color:var(--cat-people); text-decoration-thickness:2px; text-underline-offset:5px}
+.timeline-event.science h4{ text-decoration:underline; text-decoration-color:var(--cat-science); text-decoration-thickness:2px; text-underline-offset:5px}
+.timeline-event.history h4{ text-decoration:underline; text-decoration-color:var(--cat-history); text-decoration-thickness:2px; text-underline-offset:5px}
+.timeline-event.literary h4{ text-decoration:underline; text-decoration-color:var(--cat-literary); text-decoration-thickness:2px; text-underline-offset:5px}
+.timeline-legend{display:flex;flex-wrap:wrap;gap:8px 14px;margin:0 0 14px;padding:10px 12px;border:1px solid var(--line);background:var(--panel);border-radius:10px}
+.timeline-legend-item{display:inline-flex;align-items:center;gap:6px;font-size:11px;color:var(--ink)}
+.timeline-legend-item i{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--legend-color)}
+.timeline-legend-item.fiction{--legend-color:var(--cat-fiction)}
+.timeline-legend-item.people{--legend-color:var(--cat-people)}
+.timeline-legend-item.science{--legend-color:var(--cat-science)}
+.timeline-legend-item.history{--legend-color:var(--cat-history)}
+.timeline-legend-item.literary{--legend-color:var(--cat-literary)}
+.archive-category{border:1px solid currentColor!important;font-weight:700}
+.category-person{color:var(--cat-people)!important;border-color:var(--cat-people)!important;background:color-mix(in srgb,var(--cat-people) 12%,var(--panel))!important}
+.category-being{color:var(--cat-being)!important;border-color:var(--cat-being)!important;background:color-mix(in srgb,var(--cat-being) 12%,var(--panel))!important}
+.category-species{color:var(--cat-species)!important;border-color:var(--cat-species)!important;background:color-mix(in srgb,var(--cat-species) 12%,var(--panel))!important}
+.category-place{color:var(--cat-place)!important;border-color:var(--cat-place)!important;background:color-mix(in srgb,var(--cat-place) 12%,var(--panel))!important}
+.category-building{color:var(--cat-building)!important;border-color:var(--cat-building)!important;background:color-mix(in srgb,var(--cat-building) 12%,var(--panel))!important}
+.category-book{color:var(--cat-book)!important;border-color:var(--cat-book)!important;background:color-mix(in srgb,var(--cat-book) 12%,var(--panel))!important}
+.category-artifact{color:var(--cat-artifact)!important;border-color:var(--cat-artifact)!important;background:color-mix(in srgb,var(--cat-artifact) 12%,var(--panel))!important}
+.category-organization{color:var(--cat-organization)!important;border-color:var(--cat-organization)!important;background:color-mix(in srgb,var(--cat-organization) 12%,var(--panel))!important}
+.category-literary{color:var(--cat-literary)!important;border-color:var(--cat-literary)!important;background:color-mix(in srgb,var(--cat-literary) 12%,var(--panel))!important}
+.category-neutral{color:var(--muted)!important;border-color:var(--line)!important;background:var(--panel2)!important}
+:root[data-theme="light"] .timeline-event.people .timeline-kind{color:#a52d3b!important}
+:root[data-theme="light"] .timeline-event.science .timeline-kind{color:#8b6500!important}
+:root[data-theme="light"] .timeline-event.fiction .timeline-kind{color:#6943a0!important}
+:root[data-theme="light"] .timeline-event.history .timeline-kind{color:#276b91!important}
+:root[data-theme="light"] .timeline-event.literary .timeline-kind{color:#24745d!important}
+@media(max-width:600px){.timeline-legend{gap:7px 10px}.timeline-legend-item{font-size:10px}.timeline-event:before{left:9px;right:9px}}
