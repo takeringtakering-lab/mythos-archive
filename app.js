@@ -1,4 +1,4 @@
-let works=[];let entities=[];let timelineEvents=[];let books=[];let readings={};let activeReadingId=null;let view="home",lastView="works",query="",formFilter="all",openWorkId=null;let viewHistory=[];let restoringView=false;
+let works=[];let entities=[];let timelineEvents=[];let books=[];let readings={};let activeReadingId=null;let view="home",lastView="works",query="",formFilter="all",openWorkId=null;let viewHistory=[];let restoringView=false;let returnFromEntityWork=false;
 const $=s=>document.querySelector(s);
 async function init(){
  const status=document.createElement("p");status.className="load-state";status.textContent="アーカイブの資料を読み込んでいます…";document.querySelector("main").prepend(status);
@@ -21,7 +21,8 @@ function updateGlobalBack(){
  const sub=["entityDetail","reader","detail"].includes(view);
  const hasSearch=Boolean(String(query||"").trim());
  b.hidden=!(hasSearch||(sub&&viewHistory.length));
- b.textContent=hasSearch?"← 検索を解除して一覧に戻る":"← 一覧に戻る";
+ document.body.classList.toggle("has-global-back",!b.hidden);
+ b.textContent=returnFromEntityWork?"← 固有名詞の詳細に戻る":hasSearch?"← 検索を解除して一覧に戻る":"← 一覧に戻る";
  b.setAttribute("aria-label",b.textContent);
 }
 function show(v,opts={}){
@@ -34,6 +35,7 @@ function show(v,opts={}){
  updateDisplayButtons();updateGlobalBack();
 }
 function backToPrevious(){
+ returnFromEntityWork=false;
  const state=viewHistory.pop();
  if(!state){show("works",{skipHistory:true});return;}
  restoringView=true;
@@ -139,15 +141,33 @@ function renderEntities(){
  $("#entityCount").textContent=`${list.length} 件${entityGroup!=="all"?"（カテゴリー絞り込み）":" / "+entities.length+" 件"}`;
  $("#entityList").innerHTML=list.map(x=>isCompact("entities")?`<button class="entity-card compact-entity" data-entity="${esc(x.id)}"><h3>${esc(x.name)}</h3></button>`:`<button class="entity-card" data-entity="${esc(x.id)}"><span class="tag">${esc(x.category)}</span><span class="tag provenance-tag">${esc(x.origin||"由来要確認")}</span><h3>${esc(x.name)}</h3><div class="original">${esc(x.original)}</div><p>${esc(x.desc.slice(0,92))}…</p><span class="meta">関連作品 ${(x.works||[]).length}件</span></button>`).join("")||"<p class='empty-state'>該当する項目はありません。検索語や分類を変えてください。</p>";
 }
+
+function openWorkFromEntity(id){
+ const w=works.find(item=>item.id===id);if(!w)return;
+ // 辞典詳細の状態を履歴に残し、該当作品だけを表示する。
+ viewHistory.push(captureView());
+ returnFromEntityWork=true;
+ query=w.title;formFilter="all";openWorkId=w.id;
+ if($("#search"))$("#search").value=w.title;
+ if($("#form"))$("#form").value="all";
+ show("works",{skipHistory:true});
+ filter();updateGlobalBack();
+ requestAnimationFrame(()=>requestAnimationFrame(()=>{
+  const target=[...document.querySelectorAll("#catalogue [data-id]")].find(el=>el.dataset.id===w.id);
+  if(target){target.scrollIntoView({behavior:"smooth",block:"start"});target.focus({preventScroll:true});}
+ }));
+}
+
 function entityDetail(id){
  const x=entities.find(e=>e.id===id);if(!x)return;
- $("#entityDetail").innerHTML=`<span class="tag">${esc(x.category)} / ${esc(x.type)}</span><span class="tag provenance-tag">由来：${esc(x.origin||"要確認")}</span><h2>${esc(x.name)}</h2>${x.originNote?`<p class="entity-note">創案・継承の区分：${esc(x.originNote)}</p>`:""}<div class="original large">${esc(x.original)}</div><section class="alias-section"><h3>表記・読み方</h3><div class="alias-primary"><b>標準表記</b><span>${esc(x.canonicalName||x.name)}</span></div>${(x.aliasDetails||[]).length?`<div class="alias-list">${x.aliasDetails.map(a=>`<div class="alias-item"><b>${esc(a.value)}</b><span>${esc(a.kind||"別表記")}</span><small>${esc(a.source||"出典未登録")} — ${esc(a.note||"")}</small></div>`).join("")}</div>`:`<p class="entity-note">現在、確認済みの別表記データはありません。別表記は今後、文献・版情報とともに追加します。</p>`}<p class="entity-note">別表記で検索しても、この項目にたどり着けます。出典未照合の表記は確定情報ではありません。</p></section>${x.image?`<figure class="entity-visual"><img src="${esc(x.image)}" alt="${esc(x.name)}の参考ビジュアル" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>${esc(x.imageCredit||"参考画像")} ${x.source?`<a href="${esc(x.source)}" target="_blank" rel="noopener">画像・出典情報 ↗</a>`:""}</figcaption></figure>`:""}<section class="synopsis"><h3>概要</h3><p>${linkifyText(x.desc)}</p></section><h3>登場する作品</h3><div class="entity-work-list">${(x.works||[]).map(t=>{const w=works.find(w=>w.originalTitle===t||w.title===t);return w?`<button class="keyword keyword-link" data-id="${esc(w.id)}">${esc(w.title)} ↗</button>`:`<span class="keyword">${esc(t)}</span>`}).join("")}</div><p class="entity-note">※ここに記載した作品名はラヴクラフト本人の作品を対象にしています。図像は原作本文の公式デザインではなく、現代の解釈図を含みます。</p><p><a href="${esc(x.source)}" target="_blank" rel="noopener">参考資料・画像の出典を開く ↗</a></p>`;
+ $("#entityDetail").innerHTML=`<span class="tag">${esc(x.category)} / ${esc(x.type)}</span><span class="tag provenance-tag">由来：${esc(x.origin||"要確認")}</span><h2>${esc(x.name)}</h2>${x.originNote?`<p class="entity-note">創案・継承の区分：${esc(x.originNote)}</p>`:""}<div class="original large">${esc(x.original)}</div><section class="alias-section"><h3>表記・読み方</h3><div class="alias-primary"><b>標準表記</b><span>${esc(x.canonicalName||x.name)}</span></div>${(x.aliasDetails||[]).length?`<div class="alias-list">${x.aliasDetails.map(a=>`<div class="alias-item"><b>${esc(a.value)}</b><span>${esc(a.kind||"別表記")}</span><small>${esc(a.source||"出典未登録")} — ${esc(a.note||"")}</small></div>`).join("")}</div>`:`<p class="entity-note">現在、確認済みの別表記データはありません。別表記は今後、文献・版情報とともに追加します。</p>`}<p class="entity-note">別表記で検索しても、この項目にたどり着けます。出典未照合の表記は確定情報ではありません。</p></section>${x.image?`<figure class="entity-visual"><img src="${esc(x.image)}" alt="${esc(x.name)}の参考ビジュアル" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>${esc(x.imageCredit||"参考画像")} ${x.source?`<a href="${esc(x.source)}" target="_blank" rel="noopener">画像・出典情報 ↗</a>`:""}</figcaption></figure>`:""}<section class="synopsis"><h3>概要</h3><p>${linkifyText(x.desc)}</p></section><h3>登場する作品</h3><div class="entity-work-list">${(x.works||[]).map(t=>{const w=works.find(w=>w.originalTitle===t||w.title===t);return w?`<button class="entity-work-link" type="button" data-work-id="${esc(w.id)}"><span class="entity-work-title">${esc(w.title)}</span><span class="entity-work-original">${esc(w.originalTitle)}</span><span class="entity-work-action">この作品を開く ↗</span></button>`:`<span class="keyword">${esc(t)}</span>`}).join("")}</div><p class="entity-note">※ここに記載した作品名はラヴクラフト本人の作品を対象にしています。図像は原作本文の公式デザインではなく、現代の解釈図を含みます。</p><p><a href="${esc(x.source)}" target="_blank" rel="noopener">参考資料・画像の出典を開く ↗</a></p>`;
  show("entityDetail");
 }
 $("#entitySearch").addEventListener("input",renderEntities);
 $("#entityCategory").addEventListener("change",renderEntities);
 
 document.addEventListener("click",e=>{const n=e.target.closest("[data-entity]");if(n)entityDetail(n.dataset.entity);});
+document.addEventListener("click",e=>{const n=e.target.closest("[data-work-id]");if(n){e.preventDefault();openWorkFromEntity(n.dataset.workId);}});
 document.addEventListener("click",e=>{const n=e.target.closest("[data-read-id]");if(n){e.preventDefault();e.stopPropagation();openReading(n.dataset.readId);}});
 
 let lastNavTap={view:null,time:0};
@@ -184,7 +204,7 @@ function applySettings(){
  applySiteTextScale();
  filter();
 }
-$("#globalBack").onclick=()=>{if(String(query||"").trim())returnToSearchBase();else backToPrevious();};
+$("#globalBack").onclick=()=>{if(returnFromEntityWork)backToPrevious();else if(String(query||"").trim())returnToSearchBase();else backToPrevious();};
 $("#settingsToggle").onclick=()=>{const panel=$("#settingsPanel");panel.hidden=!panel.hidden;$("#settingsToggle").setAttribute("aria-expanded",String(!panel.hidden));};
 $("#settingsClose").onclick=()=>{$("#settingsPanel").hidden=true;$("#settingsToggle").setAttribute("aria-expanded","false");};
 function bindChoiceGroup(id,selector,key){
