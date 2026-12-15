@@ -59,14 +59,7 @@
       "provider": "青空文庫",
       "rights": "翻訳者の著作権・公開条件は作品カードに従う。本文は転載せず、公開元へのリンク。"
     },
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "fiction-002",
@@ -102,14 +95,7 @@
       "サミュエル・ジョンソン",
       "ジェームズ・ボズウェル"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "fiction-003",
@@ -141,14 +127,7 @@
       "地下洞窟",
       "遭難"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "fiction-004",
@@ -180,14 +159,7 @@
       "廃墟",
       "文明の滅亡"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "fiction-005",
@@ -223,14 +195,7 @@
       "宇宙的知性",
       "ジョー・スレーター"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "fiction-006",
@@ -272,14 +237,7 @@
       "provider": "青空文庫",
       "rights": "翻訳者の著作権・公開条件は作品カードに従う。本文は転載せず、公開元へのリンク。"
     },
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "fiction-007",
@@ -319,14 +277,7 @@
       "ドリエブ",
       "Dorieb"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "fiction-008",
@@ -364,14 +315,7 @@
       "ランドルフ・カーター",
       "ハーリー・ウォーレン"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "fiction-009",
@@ -413,14 +357,7 @@
     ],
     "titleAliases": [
       "サルナスの滅亡"
-    ],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    ]
   },
   {
     "id": "fiction-010",
@@ -456,14 +393,7 @@
       "報復",
       "Ulthar"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "fiction-011",
@@ -509,14 +439,7 @@
     },
     "titleAliases": [
       "ナイアルラトホテップ"
-    ],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    ]
   },
   {
     "id": "fiction-012",
@@ -556,14 +479,7 @@
     ],
     "titleAliases": [
       "北極星"
-    ],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    ]
   },
   {
     "id": "fiction-013",
@@ -597,14 +513,7 @@
     ],
     "titleAliases": [
       "無名都市"
-    ],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    ]
   },
   {
     "id": "fiction-014",
@@ -664,14 +573,7 @@
     ],
     "titleAliases": [
       "蕃神"
-    ],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    ]
   },
   {
     "id": "fiction-015",
@@ -721,14 +623,7 @@
     ],
     "titleAliases": [
       "魔犬"
-    ],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    ]
   },
   {
     "id": "fiction-016",
@@ -800,14 +695,7 @@
       "ウィリアム・トービー",
       "William Tobey"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "fiction-017",
@@ -845,14 +733,7 @@
     ],
     "titleAliases": [
       "壁のなかの鼠"
-    ],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    ]
   },
   {
     "id": "fiction-018",
@@ -890,14 +771,7 @@
     ],
     "titleAliases": [
       "魔宴"
-    ],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    ]
   },
   {
     "id": "fiction-019",
@@ -935,14 +809,7 @@
     ],
     "titleAliases": [
       "名状しがたいもの"
-    ],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    ]
   },
   {
     "id": "fiction-020",
@@ -980,14 +847,7 @@
       "カール・ハインリヒ伯爵",
       "Count Karl Heinrich"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "fiction-021",
@@ -1025,14 +885,7 @@
     ],
     "titleAliases": [
       "死体安置所にて"
-    ],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    ]
   },
   {
     "id": "fiction-022",
@@ -1070,14 +923,7 @@
       "食屍鬼",
       "Ghouls"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "fiction-023",
@@ -1113,14 +959,7 @@
     ],
     "titleAliases": [
       "月の湿原"
-    ],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    ]
   },
   {
     "id": "fiction-024",
@@ -1158,14 +997,7 @@
       "トーマス・F・マローン",
       "ロバート・サイダム"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "fiction-025",
@@ -1219,14 +1051,7 @@
       "provider": "青空文庫",
       "rights": "翻訳者の著作権・公開条件は作品カードに従う。本文は転載せず、公開元へのリンク。"
     },
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "fiction-026",
@@ -1302,14 +1127,7 @@
     ],
     "inUniverseSort": 19250323,
     "inUniverseDate": "1925年3月23日〜4月2日",
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "fiction-027",
@@ -1343,14 +1161,7 @@
       "低温",
       "生命維持"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "fiction-028",
@@ -1424,14 +1235,7 @@
       "マーシー・デクスター",
       "Mercy Dexter"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "fiction-029",
@@ -1551,14 +1355,7 @@
     "inUniverseDate": "1928年8月",
     "titleAliases": [
       "ダニッチの怪"
-    ],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    ]
   },
   {
     "id": "fiction-030",
@@ -1648,14 +1445,7 @@
       "デクスター教授",
       "Professor Dexter"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "fiction-031",
@@ -1773,14 +1563,7 @@
       "provider": "青空文庫",
       "rights": "翻訳者の著作権・公開条件は作品カードに従う。本文は転載せず、公開元へのリンク。"
     },
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "fiction-032",
@@ -1864,14 +1647,7 @@
     "inUniverseDate": "1927年7月6日（物語上の出来事）",
     "titleAliases": [
       "インスマウスの影"
-    ],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    ]
   },
   {
     "id": "fiction-033",
@@ -2006,14 +1782,7 @@
     },
     "inUniverseSort": 19350603,
     "inUniverseDate": "1935年6月3日（発掘開始）",
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "fiction-034",
@@ -2075,14 +1844,7 @@
     },
     "titleAliases": [
       "闇に蠢くもの"
-    ],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    ]
   },
   {
     "id": "added-035",
@@ -2107,14 +1869,7 @@
       "エーリッヒ・ツァン",
       "Erich Zann"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "added-036",
@@ -2223,14 +1978,7 @@
       "ルーク・フェナー",
       "Luke Fenner"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "added-037",
@@ -2249,14 +1997,7 @@
     "keywords": [
       "第3巻"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "added-038",
@@ -2293,14 +2034,7 @@
       "ダニエル・アップトン",
       "Daniel Upton"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "added-039",
@@ -2337,14 +2071,7 @@
       "ピックマンの地下通路",
       "Pickman’s Tunnel"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "added-040",
@@ -2363,14 +2090,7 @@
     "keywords": [
       "第4巻"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "added-041",
@@ -2389,14 +2109,7 @@
     "keywords": [
       "第4巻"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "added-042",
@@ -2415,14 +2128,7 @@
     "keywords": [
       "第5巻"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "added-043",
@@ -2515,14 +2221,7 @@
       "アナスタシア・ヴォレイコ",
       "Anastasia Wolejko"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "added-044",
@@ -2555,14 +2254,7 @@
       "クラネス王",
       "King Kuranes"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "added-045",
@@ -2591,14 +2283,7 @@
       "銀の鍵",
       "Silver Key"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "added-046",
@@ -2627,14 +2312,7 @@
       "銀の鍵",
       "Silver Key"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "added-047",
@@ -2743,14 +2421,7 @@
       "賢者バルザイ",
       "Barzai the Wise"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "added-048",
@@ -2769,14 +2440,7 @@
     "keywords": [
       "第7巻"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "added-049",
@@ -2795,14 +2459,7 @@
     "keywords": [
       "第7巻"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "added-050",
@@ -2821,14 +2478,7 @@
     "keywords": [
       "第7巻・Winifred V. Jacksonとの共作"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "added-051",
@@ -2847,14 +2497,7 @@
     "keywords": [
       "第7巻"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "added-052",
@@ -2873,14 +2516,7 @@
     "keywords": [
       "第7巻"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "added-053",
@@ -2899,14 +2535,7 @@
     "keywords": [
       "第7巻"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "added-054",
@@ -2925,14 +2554,7 @@
     "keywords": [
       "第7巻・Harry Houdini名義"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "added-055",
@@ -2961,14 +2583,7 @@
       "霧の高みの家",
       "Strange High House"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "added-056",
@@ -2987,14 +2602,7 @@
     "keywords": [
       "別巻上・Winifred V. Jackson"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "added-057",
@@ -3013,14 +2621,7 @@
     "keywords": [
       "別巻上・S. H. Green"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "added-058",
@@ -3039,14 +2640,7 @@
     "keywords": [
       "別巻上・C. M. Eddy Jr."
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "added-059",
@@ -3065,14 +2659,7 @@
     "keywords": [
       "別巻上・C. M. Eddy Jr."
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "added-060",
@@ -3091,14 +2678,7 @@
     "keywords": [
       "別巻上・C. M. Eddy Jr."
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "added-061",
@@ -3117,14 +2697,7 @@
     "keywords": [
       "別巻上・C. M. Eddy Jr."
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "added-062",
@@ -3143,14 +2716,7 @@
     "keywords": [
       "別巻上・W. B. Talman"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "added-063",
@@ -3169,14 +2735,7 @@
     "keywords": [
       "別巻上・A. de Castro"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "added-064",
@@ -3209,14 +2768,7 @@
       "黒い石",
       "Black Stone"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "added-065",
@@ -3235,14 +2787,7 @@
     "keywords": [
       "別巻上・A. de Castro"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "added-066",
@@ -3261,14 +2806,7 @@
     "keywords": [
       "別巻上・Zealia Bishop"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "added-067",
@@ -3287,14 +2825,7 @@
     "keywords": [
       "別巻上・H. S. Whitehead"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "added-068",
@@ -3313,14 +2844,7 @@
     "keywords": [
       "別巻下・Hazel Heald"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "added-069",
@@ -3339,14 +2863,7 @@
     "keywords": [
       "別巻下・Hazel Heald"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "added-070",
@@ -3365,14 +2882,7 @@
     "keywords": [
       "別巻下・Hazel Heald"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "added-071",
@@ -3397,14 +2907,7 @@
       "ガタノソア",
       "Ghatanothoa"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "added-072",
@@ -3423,14 +2926,7 @@
     "keywords": [
       "別巻下・Hazel Heald"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "added-073",
@@ -3449,14 +2945,7 @@
     "keywords": [
       "別巻下・Duane W. Rimel"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "added-074",
@@ -3477,14 +2966,7 @@
     ],
     "titleAliases": [
       "夜の海"
-    ],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    ]
   },
   {
     "id": "added-075",
@@ -3503,14 +2985,7 @@
     "keywords": [
       "別巻下・Duane W. Rimel"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "added-076",
@@ -3529,14 +3004,7 @@
     "keywords": [
       "別巻下・William Lumley"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "added-077",
@@ -3555,14 +3023,7 @@
     "keywords": [
       "別巻下・Kenneth Sterling"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "added-078",
@@ -3581,14 +3042,7 @@
     "keywords": [
       "初期作品"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "added-079",
@@ -3607,14 +3061,7 @@
     "keywords": [
       "補完"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "added-080",
@@ -3633,14 +3080,7 @@
     "keywords": [
       "補完"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "added-081",
@@ -3659,14 +3099,7 @@
     "keywords": [
       "補完"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "added-082",
@@ -3685,14 +3118,7 @@
     "keywords": [
       "補完"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "added-083",
@@ -3729,14 +3155,7 @@
       "アザトースの宮廷",
       "Court of Azathoth"
     ],
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "essay-001",
@@ -3761,14 +3180,7 @@
       "provider": "青空文庫",
       "rights": "翻訳者の著作権・公開条件は作品カードに従う。本文は転載せず、公開元へのリンク。"
     },
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "added-086",
@@ -3802,14 +3214,7 @@
     ],
     "summaryType": "原作内容に基づく作品紹介",
     "keywordType": "人物・地名・存在・物品・主題の索引語",
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "added-087",
@@ -3829,14 +3234,7 @@
     "namedEntities": [],
     "summaryType": "概要紹介",
     "keywordType": "人物・地名・存在・物品・主題の索引語",
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "added-088",
@@ -3856,14 +3254,7 @@
     "namedEntities": [],
     "summaryType": "概要紹介",
     "keywordType": "人物・地名・存在・物品・主題の索引語",
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   },
   {
     "id": "added-089",
@@ -3883,13 +3274,6 @@
     "namedEntities": [],
     "summaryType": "概要紹介",
     "keywordType": "人物・地名・存在・物品・主題の索引語",
-    "titleAliases": [],
-    "originalFullText": {
-      "title": "原作全文（英語）",
-      "url": "https://www.hplovecraft.com/writings/texts/",
-      "provider": "The H. P. Lovecraft Archive",
-      "access": "公開元の電子テキスト一覧",
-      "note": "一覧から原題を選択して原文を閲覧。アーカイブ内には本文を転載せず、公開元へリンク。"
-    }
+    "titleAliases": []
   }
 ]
