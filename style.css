@@ -415,39 +415,53 @@ body.has-global-back:before{content:"";position:fixed;z-index:59;top:0;left:0;ri
 }
 
 
-/* v2.24: visual atmosphere presets, independent from light/dark theme */
-.mood-choices{display:flex;flex-wrap:wrap;gap:7px}
-.mood-choices button{min-width:0;flex:1 1 88px;padding:8px 10px;font-size:12px}
+/* v2.25: strongly differentiated visual atmospheres; layout and controls remain unchanged */
 :root[data-mood="neutral"]{--mood-radius:3px;--mood-border:1px;--mood-shadow:none;--mood-glow:none}
-:root[data-mood="gothic"]{--mood-radius:0px;--mood-border:2px;--mood-shadow:inset 0 0 0 1px color-mix(in srgb,var(--gold) 24%,transparent);--mood-glow:none}
-:root[data-mood="eldritch"]{--mood-radius:7px;--mood-border:1px;--mood-shadow:0 0 0 1px color-mix(in srgb,var(--red) 28%,transparent),inset 0 0 24px color-mix(in srgb,var(--red) 8%,transparent);--mood-glow:0 0 18px color-mix(in srgb,var(--red) 13%,transparent)}
-:root[data-mood="gothic"] .hero,.
-:root[data-mood="gothic"] .section-head,
-:root[data-mood="gothic"] .detail-meta{border-color:var(--gold)}
-:root[data-mood="gothic"] .record-card,
-:root[data-mood="gothic"] .record-row,
-:root[data-mood="gothic"] .detail-card,
-:root[data-mood="gothic"] .prose,
-:root[data-mood="gothic"] .feature,
-:root[data-mood="gothic"] .settings-panel{border-radius:0!important;border-width:var(--mood-border)!important;box-shadow:var(--mood-shadow)}
-:root[data-mood="gothic"] .hero h1,
-:root[data-mood="gothic"] .section-head h2,
-:root[data-mood="gothic"] .detail-card h2{letter-spacing:.13em;text-shadow:1px 1px 0 color-mix(in srgb,var(--gold) 22%,transparent)}
-:root[data-mood="gothic"] .tag,
-:root[data-mood="gothic"] .keyword,
-:root[data-mood="gothic"] .mini-keywords span{border-radius:0;border-width:1px 0 1px 0;padding-left:9px;padding-right:9px}
-:root[data-mood="eldritch"] .record-card,
-:root[data-mood="eldritch"] .record-row,
-:root[data-mood="eldritch"] .detail-card,
-:root[data-mood="eldritch"] .prose,
-:root[data-mood="eldritch"] .feature,
-:root[data-mood="eldritch"] .stats,
-:root[data-mood="eldritch"] .gallery-item,
-:root[data-mood="eldritch"] .entity-visual{border-color:color-mix(in srgb,var(--red) 58%,var(--line));box-shadow:var(--mood-shadow);border-radius:var(--mood-radius)}
-:root[data-mood="eldritch"] .hero{border-bottom-color:color-mix(in srgb,var(--red) 65%,var(--line))}
-:root[data-mood="eldritch"] .eyebrow,
-:root[data-mood="eldritch"] .tag,
-:root[data-mood="eldritch"] .original{color:color-mix(in srgb,var(--red) 72%,var(--gold))}
-:root[data-mood="eldritch"] .settings-fab,
-:root[data-mood="eldritch"] .settings-panel{border-color:color-mix(in srgb,var(--red) 70%,var(--line))!important;box-shadow:var(--mood-glow),0 10px 30px rgba(0,0,0,.32)}
-:root[data-mood="eldritch"] .nav.active{outline:1px solid color-mix(in srgb,var(--red) 55%,transparent);outline-offset:-2px}
+:root[data-mood="gothic"]{
+ --mood-radius:0px;--mood-border:2px;
+ --mood-shadow:inset 0 0 0 1px rgba(190,158,99,.30),0 8px 22px rgba(0,0,0,.18);
+ --mood-glow:none;--line:#796544;--gold:#d2b477;
+ --serif:"Palatino Linotype","Book Antiqua", "Yu Mincho",serif;
+}
+:root[data-mood="eldritch"]{
+ --mood-radius:2px;--mood-border:1px;
+ --mood-shadow:0 0 0 1px rgba(133,45,58,.5),inset 0 0 34px rgba(115,25,43,.16);
+ --mood-glow:0 0 22px rgba(143,42,62,.24);
+ --line:#63333d;--gold:#c29a82;--red:#a33d50;
+ --serif:Georgia,"Yu Mincho",serif;
+}
+/* GOTHIC: antique bookplate, engraved double rules, formal typography */
+:root[data-mood="gothic"] body{font-family:var(--serif);letter-spacing:.018em;background-color:var(--bg);background-image:radial-gradient(ellipse at 50% 0%,rgba(174,139,82,.10),transparent 55%),repeating-linear-gradient(90deg,transparent 0 79px,rgba(190,158,99,.025) 80px)}
+:root[data-mood="gothic"] .topbar,:root[data-mood="gothic"] .sidebar{background:linear-gradient(180deg,#211d18,#171613);border-color:#8b744e}
+:root[data-mood="gothic"] .hero{border:0;border-bottom:3px double var(--gold);padding-bottom:28px;position:relative}
+:root[data-mood="gothic"] .hero:before,:root[data-mood="gothic"] .hero:after{content:"✦";display:block;position:absolute;bottom:-12px;color:var(--gold);background:var(--bg);padding:0 12px;font-size:17px}
+:root[data-mood="gothic"] .hero:before{left:0}:root[data-mood="gothic"] .hero:after{right:0}
+:root[data-mood="gothic"] .hero h1,:root[data-mood="gothic"] .home-welcome h2{font-family:"Palatino Linotype","Book Antiqua","Yu Mincho",serif;font-variant:small-caps;letter-spacing:.16em;text-shadow:0 1px 0 #000,0 0 16px rgba(190,158,99,.16)}
+:root[data-mood="gothic"] .section-head h2,:root[data-mood="gothic"] .detail-card h2,:root[data-mood="gothic"] .home-feature-section h2{font-family:"Palatino Linotype","Book Antiqua","Yu Mincho",serif;font-variant:small-caps;letter-spacing:.12em}
+:root[data-mood="gothic"] .record-card,:root[data-mood="gothic"] .record-row,:root[data-mood="gothic"] .detail-card,:root[data-mood="gothic"] .prose,:root[data-mood="gothic"] .feature,:root[data-mood="gothic"] .stats,:root[data-mood="gothic"] .home-essay,:root[data-mood="gothic"] .home-share-install{border:3px double #8e754d!important;border-radius:0!important;box-shadow:inset 0 0 0 4px rgba(190,158,99,.07),var(--mood-shadow);background-image:linear-gradient(145deg,rgba(180,145,88,.07),transparent 48%)}
+:root[data-mood="gothic"] .record-card h3,:root[data-mood="gothic"] .record-row h3,:root[data-mood="gothic"] .feature b{font-family:"Palatino Linotype","Book Antiqua","Yu Mincho",serif;font-variant:small-caps;letter-spacing:.06em}
+:root[data-mood="gothic"] .tag,:root[data-mood="gothic"] .keyword,:root[data-mood="gothic"] .mini-keywords span{border:1px solid var(--gold);border-radius:0;padding:3px 10px;letter-spacing:.13em;text-transform:uppercase}
+:root[data-mood="gothic"] .nav.active,:root[data-mood="gothic"] .nav:hover{background:linear-gradient(90deg,rgba(190,158,99,.18),transparent);border-left:3px solid var(--gold);color:var(--paper)}
+:root[data-mood="gothic"] .settings-panel,:root[data-mood="gothic"] .settings-fab,:root[data-mood="gothic"] .global-back{border:2px solid var(--gold);border-radius:0;box-shadow:inset 0 0 0 3px rgba(190,158,99,.10),0 8px 24px rgba(0,0,0,.35)}
+:root[data-mood="gothic"] .eyebrow,:root[data-mood="gothic"] .side-label{font-family:var(--serif);letter-spacing:.28em}
+:root[data-mood="gothic"] .lovecraft-gallery figure{border:3px double #8e754d;padding:7px;background:#211d18}
+:root[data-mood="gothic"] .detail-meta{border-top:3px double var(--gold);border-bottom:3px double var(--gold)}
+/* ELDRITCH: abyssal field, fractured red rules, strange technical typography */
+:root[data-mood="eldritch"] body{font-family:"Courier New","Yu Gothic",monospace;letter-spacing:.012em;background-color:#100f13;background-image:radial-gradient(ellipse at 50% 12%,rgba(94,28,48,.28),transparent 58%),radial-gradient(ellipse at 5% 80%,rgba(20,72,75,.13),transparent 38%),repeating-linear-gradient(0deg,transparent 0 5px,rgba(160,48,67,.018) 6px)}
+:root[data-mood="eldritch"] .topbar,:root[data-mood="eldritch"] .sidebar{background:linear-gradient(180deg,#171116,#0d1114);border-color:#713747}
+:root[data-mood="eldritch"] .hero{border-bottom:1px solid #873b50;position:relative}
+:root[data-mood="eldritch"] .hero:after{content:"✧  ✦  ✧";display:block;margin-top:22px;color:#a34b60;letter-spacing:.8em;font-size:12px;text-shadow:0 0 12px rgba(180,55,80,.65)}
+:root[data-mood="eldritch"] .hero h1,:root[data-mood="eldritch"] .home-welcome h2{font-family:Georgia,"Yu Mincho",serif;font-style:italic;font-weight:normal;letter-spacing:.075em;color:#d4b5b0;text-shadow:0 0 8px rgba(153,43,65,.55),2px 2px 0 #27151d}
+:root[data-mood="eldritch"] .section-head h2,:root[data-mood="eldritch"] .detail-card h2{font-family:Georgia,"Yu Mincho",serif;font-style:italic;letter-spacing:.045em;color:#d4b5b0}
+:root[data-mood="eldritch"] .record-card,:root[data-mood="eldritch"] .record-row,:root[data-mood="eldritch"] .detail-card,:root[data-mood="eldritch"] .prose,:root[data-mood="eldritch"] .feature,:root[data-mood="eldritch"] .stats,:root[data-mood="eldritch"] .home-essay,:root[data-mood="eldritch"] .home-share-install{border:1px solid #783748!important;border-left:4px solid #8e3b50!important;border-radius:2px!important;background:linear-gradient(135deg,rgba(87,29,46,.24),rgba(14,17,21,.97) 58%);box-shadow:inset 0 0 30px rgba(111,30,51,.10),0 0 15px rgba(107,32,52,.12)}
+:root[data-mood="eldritch"] .record-card h3,:root[data-mood="eldritch"] .record-row h3,:root[data-mood="eldritch"] .feature b{font-family:Georgia,"Yu Mincho",serif;font-style:italic;letter-spacing:.025em}
+:root[data-mood="eldritch"] .tag,:root[data-mood="eldritch"] .keyword,:root[data-mood="eldritch"] .mini-keywords span{border:1px solid #884253;border-radius:1px;background:rgba(93,28,48,.18);color:#d49a9e;letter-spacing:.09em}
+:root[data-mood="eldritch"] .nav.active,:root[data-mood="eldritch"] .nav:hover{background:linear-gradient(90deg,rgba(133,43,65,.27),rgba(24,65,69,.10));border-left:3px solid #a34b60;color:#e0c5c0;text-shadow:0 0 8px rgba(170,51,75,.4)}
+:root[data-mood="eldritch"] .settings-panel,:root[data-mood="eldritch"] .settings-fab,:root[data-mood="eldritch"] .global-back{border:1px solid #a04459!important;border-radius:2px;box-shadow:0 0 20px rgba(151,42,67,.22),inset 0 0 16px rgba(122,31,54,.12)}
+:root[data-mood="eldritch"] .eyebrow,:root[data-mood="eldritch"] .side-label{font-family:"Courier New",monospace;letter-spacing:.24em;color:#b66b79}
+:root[data-mood="eldritch"] .lovecraft-gallery figure{border:1px solid #884253;padding:5px;background:#171116;box-shadow:0 0 16px rgba(125,34,57,.20)}
+:root[data-mood="eldritch"] .detail-meta{border-color:#783748}
+:root[data-mood="eldritch"] .search-wrap{border-color:#884253;background:linear-gradient(90deg,rgba(91,27,48,.2),var(--panel))}
+:root[data-mood="eldritch"] a{ text-decoration-color:rgba(180,91,110,.55);text-underline-offset:3px }
+/* preserve readable text and touch targets in every mood */
+:root[data-mood="gothic"] button,:root[data-mood="eldritch"] button{letter-spacing:inherit}
