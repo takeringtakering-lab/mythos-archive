@@ -72,7 +72,7 @@ $("#entityCategory").addEventListener("change",renderEntities);
 $("#entityBack").onclick=()=>show("entities");
 document.addEventListener("click",e=>{const n=e.target.closest("[data-entity]");if(n)entityDetail(n.dataset.entity);});
 document.addEventListener("click",e=>{let n=e.target.closest("[data-view]");if(n)show(n.dataset.view);let eg=e.target.closest("[data-entity-group]");if(eg)openEntityGroup(eg.dataset.entityGroup);let g=e.target.closest("[data-go]");if(g)show(g.dataset.go);let r=e.target.closest("[data-id]");if(r)detail(r.dataset.id);});
-$("#back").onclick=()=>show(lastView);$("#sort").onchange=filter;$("#form").onchange=e=>{formFilter=e.target.value;filter();};$("#search").oninput=e=>{query=e.target.value;filter();if(query&&view!=="works")show("works");};document.addEventListener("keydown",e=>{if(e.key==="/"&&document.activeElement.tagName!=="INPUT"){e.preventDefault();$("#search").focus();}});
+$("#back").onclick=()=>show(lastView);$("#sort").onchange=filter;$("#form").onchange=e=>{formFilter=e.target.value;filter();};$("#archiveSearchForm").addEventListener("submit",e=>{e.preventDefault();query=$("#search").value.trim();filter();show("works");window.scrollTo(0,0);});document.addEventListener("keydown",e=>{if(e.key==="/"&&document.activeElement.tagName!=="INPUT"){e.preventDefault();$("#search").focus();}});
 // 表示設定：端末内に保存
 function applySiteTextScale(){
  const choice=localStorage.getItem("ma-text-size")||"small";

@@ -1149,5 +1149,887 @@
       "translator": "The Creative CAT",
       "rights": "翻訳の公開条件は作品ファイル記載のライセンスを参照。"
     }
+  },
+  {
+    "id": "added-035",
+    "category": "小説・物語",
+    "title": "エーリッヒ・ツァンの音楽",
+    "originalTitle": "The Music of Erich Zann",
+    "composition": "1921年",
+    "firstPublication": "1922年3月",
+    "venue": "要確認",
+    "form": "短編",
+    "summary": "第2巻。この作品のラヴクラフトの関与の程度と書誌情報は、研究書・初出資料との照合を継続中。",
+    "verification": "創元推理文庫の収録目次およびH. P. Lovecraft Archiveの作品目録を起点に追加。初出・執筆年・関与区分は要個別照合。",
+    "source": "H. P. Lovecraft Archive — Fiction catalogue / 創元推理文庫『ラヴクラフト全集』",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/default.aspx",
+    "synopsis": "第2巻。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
+    "keywords": [
+      "第2巻"
+    ]
+  },
+  {
+    "id": "added-036",
+    "category": "小説・物語",
+    "title": "チャールズ・ウォードの奇怪な事件",
+    "originalTitle": "The Case of Charles Dexter Ward",
+    "composition": "1927年",
+    "firstPublication": "1941年5〜7月",
+    "venue": "要確認",
+    "form": "長編",
+    "summary": "第2巻。この作品のラヴクラフトの関与の程度と書誌情報は、研究書・初出資料との照合を継続中。",
+    "verification": "創元推理文庫の収録目次およびH. P. Lovecraft Archiveの作品目録を起点に追加。初出・執筆年・関与区分は要個別照合。",
+    "source": "H. P. Lovecraft Archive — Fiction catalogue / 創元推理文庫『ラヴクラフト全集』",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/default.aspx",
+    "synopsis": "第2巻。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
+    "keywords": [
+      "第2巻"
+    ]
+  },
+  {
+    "id": "added-037",
+    "category": "小説・物語",
+    "title": "家の中の絵",
+    "originalTitle": "The Picture in the House",
+    "composition": "1920年",
+    "firstPublication": "1921年7月",
+    "venue": "要確認",
+    "form": "短編",
+    "summary": "第3巻。この作品のラヴクラフトの関与の程度と書誌情報は、研究書・初出資料との照合を継続中。",
+    "verification": "創元推理文庫の収録目次およびH. P. Lovecraft Archiveの作品目録を起点に追加。初出・執筆年・関与区分は要個別照合。",
+    "source": "H. P. Lovecraft Archive — Fiction catalogue / 創元推理文庫『ラヴクラフト全集』",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/default.aspx",
+    "synopsis": "第3巻。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
+    "keywords": [
+      "第3巻"
+    ]
+  },
+  {
+    "id": "added-038",
+    "category": "小説・物語",
+    "title": "戸口にあらわれたもの",
+    "originalTitle": "The Thing on the Doorstep",
+    "composition": "1933年",
+    "firstPublication": "1937年1月",
+    "venue": "要確認",
+    "form": "短編",
+    "summary": "第3巻。この作品のラヴクラフトの関与の程度と書誌情報は、研究書・初出資料との照合を継続中。",
+    "verification": "創元推理文庫の収録目次およびH. P. Lovecraft Archiveの作品目録を起点に追加。初出・執筆年・関与区分は要個別照合。",
+    "source": "H. P. Lovecraft Archive — Fiction catalogue / 創元推理文庫『ラヴクラフト全集』",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/default.aspx",
+    "synopsis": "第3巻。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
+    "keywords": [
+      "第3巻"
+    ]
+  },
+  {
+    "id": "added-039",
+    "category": "小説・物語",
+    "title": "ピックマンのモデル",
+    "originalTitle": "Pickman’s Model",
+    "composition": "1926年",
+    "firstPublication": "1927年10月",
+    "venue": "要確認",
+    "form": "短編",
+    "summary": "第4巻。この作品のラヴクラフトの関与の程度と書誌情報は、研究書・初出資料との照合を継続中。",
+    "verification": "創元推理文庫の収録目次およびH. P. Lovecraft Archiveの作品目録を起点に追加。初出・執筆年・関与区分は要個別照合。",
+    "source": "H. P. Lovecraft Archive — Fiction catalogue / 創元推理文庫『ラヴクラフト全集』",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/default.aspx",
+    "synopsis": "第4巻。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
+    "keywords": [
+      "第4巻"
+    ]
+  },
+  {
+    "id": "added-040",
+    "category": "小説・物語",
+    "title": "故アーサー・ジャーミンとその家系に関する事実",
+    "originalTitle": "Facts Concerning the Late Arthur Jermyn and His Family",
+    "composition": "1920年",
+    "firstPublication": "1921年3月",
+    "venue": "要確認",
+    "form": "短編",
+    "summary": "第4巻。この作品のラヴクラフトの関与の程度と書誌情報は、研究書・初出資料との照合を継続中。",
+    "verification": "創元推理文庫の収録目次およびH. P. Lovecraft Archiveの作品目録を起点に追加。初出・執筆年・関与区分は要個別照合。",
+    "source": "H. P. Lovecraft Archive — Fiction catalogue / 創元推理文庫『ラヴクラフト全集』",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/default.aspx",
+    "synopsis": "第4巻。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
+    "keywords": [
+      "第4巻"
+    ]
+  },
+  {
+    "id": "added-041",
+    "category": "小説・物語",
+    "title": "彼方より",
+    "originalTitle": "From Beyond",
+    "composition": "1920年",
+    "firstPublication": "1934年6月",
+    "venue": "要確認",
+    "form": "短編",
+    "summary": "第4巻。この作品のラヴクラフトの関与の程度と書誌情報は、研究書・初出資料との照合を継続中。",
+    "verification": "創元推理文庫の収録目次およびH. P. Lovecraft Archiveの作品目録を起点に追加。初出・執筆年・関与区分は要個別照合。",
+    "source": "H. P. Lovecraft Archive — Fiction catalogue / 創元推理文庫『ラヴクラフト全集』",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/default.aspx",
+    "synopsis": "第4巻。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
+    "keywords": [
+      "第4巻"
+    ]
+  },
+  {
+    "id": "added-042",
+    "category": "小説・物語",
+    "title": "死体蘇生者ハーバート・ウェスト",
+    "originalTitle": "Herbert West—Reanimator",
+    "composition": "1921〜1922年",
+    "firstPublication": "1922年2〜7月",
+    "venue": "要確認",
+    "form": "連作短編",
+    "summary": "第5巻。この作品のラヴクラフトの関与の程度と書誌情報は、研究書・初出資料との照合を継続中。",
+    "verification": "創元推理文庫の収録目次およびH. P. Lovecraft Archiveの作品目録を起点に追加。初出・執筆年・関与区分は要個別照合。",
+    "source": "H. P. Lovecraft Archive — Fiction catalogue / 創元推理文庫『ラヴクラフト全集』",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/default.aspx",
+    "synopsis": "第5巻。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
+    "keywords": [
+      "第5巻"
+    ]
+  },
+  {
+    "id": "added-043",
+    "category": "小説・物語",
+    "title": "魔女の家の夢",
+    "originalTitle": "The Dreams in the Witch House",
+    "composition": "1932年",
+    "firstPublication": "1933年7月",
+    "venue": "要確認",
+    "form": "短編",
+    "summary": "第5巻。この作品のラヴクラフトの関与の程度と書誌情報は、研究書・初出資料との照合を継続中。",
+    "verification": "創元推理文庫の収録目次およびH. P. Lovecraft Archiveの作品目録を起点に追加。初出・執筆年・関与区分は要個別照合。",
+    "source": "H. P. Lovecraft Archive — Fiction catalogue / 創元推理文庫『ラヴクラフト全集』",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/default.aspx",
+    "synopsis": "第5巻。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
+    "keywords": [
+      "第5巻"
+    ]
+  },
+  {
+    "id": "added-044",
+    "category": "小説・物語",
+    "title": "セレファイス",
+    "originalTitle": "Celephaïs",
+    "composition": "1920年",
+    "firstPublication": "1922年5月",
+    "venue": "要確認",
+    "form": "短編",
+    "summary": "第6巻。この作品のラヴクラフトの関与の程度と書誌情報は、研究書・初出資料との照合を継続中。",
+    "verification": "創元推理文庫の収録目次およびH. P. Lovecraft Archiveの作品目録を起点に追加。初出・執筆年・関与区分は要個別照合。",
+    "source": "H. P. Lovecraft Archive — Fiction catalogue / 創元推理文庫『ラヴクラフト全集』",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/default.aspx",
+    "synopsis": "第6巻。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
+    "keywords": [
+      "第6巻"
+    ]
+  },
+  {
+    "id": "added-045",
+    "category": "小説・物語",
+    "title": "銀の鍵",
+    "originalTitle": "The Silver Key",
+    "composition": "1926年",
+    "firstPublication": "1929年1月",
+    "venue": "要確認",
+    "form": "短編",
+    "summary": "第6巻。この作品のラヴクラフトの関与の程度と書誌情報は、研究書・初出資料との照合を継続中。",
+    "verification": "創元推理文庫の収録目次およびH. P. Lovecraft Archiveの作品目録を起点に追加。初出・執筆年・関与区分は要個別照合。",
+    "source": "H. P. Lovecraft Archive — Fiction catalogue / 創元推理文庫『ラヴクラフト全集』",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/default.aspx",
+    "synopsis": "第6巻。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
+    "keywords": [
+      "第6巻"
+    ]
+  },
+  {
+    "id": "added-046",
+    "category": "小説・物語",
+    "title": "銀の鍵の門を越えて",
+    "originalTitle": "Through the Gates of the Silver Key",
+    "composition": "1932〜1933年",
+    "firstPublication": "1934年7月",
+    "venue": "要確認",
+    "form": "中編",
+    "summary": "第6巻。この作品のラヴクラフトの関与の程度と書誌情報は、研究書・初出資料との照合を継続中。",
+    "verification": "創元推理文庫の収録目次およびH. P. Lovecraft Archiveの作品目録を起点に追加。初出・執筆年・関与区分は要個別照合。",
+    "source": "H. P. Lovecraft Archive — Fiction catalogue / 創元推理文庫『ラヴクラフト全集』",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/default.aspx",
+    "synopsis": "第6巻。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
+    "keywords": [
+      "第6巻"
+    ]
+  },
+  {
+    "id": "added-047",
+    "category": "小説・物語",
+    "title": "未知なるカダスを夢に求めて",
+    "originalTitle": "The Dream-Quest of Unknown Kadath",
+    "composition": "1926〜1927年",
+    "firstPublication": "1943年（遺稿刊行）",
+    "venue": "要確認",
+    "form": "長編",
+    "summary": "第6巻。この作品のラヴクラフトの関与の程度と書誌情報は、研究書・初出資料との照合を継続中。",
+    "verification": "創元推理文庫の収録目次およびH. P. Lovecraft Archiveの作品目録を起点に追加。初出・執筆年・関与区分は要個別照合。",
+    "source": "H. P. Lovecraft Archive — Fiction catalogue / 創元推理文庫『ラヴクラフト全集』",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/default.aspx",
+    "synopsis": "第6巻。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
+    "keywords": [
+      "第6巻"
+    ]
+  },
+  {
+    "id": "added-048",
+    "category": "小説・物語",
+    "title": "イラノンの探求",
+    "originalTitle": "The Quest of Iranon",
+    "composition": "1921年",
+    "firstPublication": "1935年7月",
+    "venue": "要確認",
+    "form": "短編",
+    "summary": "第7巻。この作品のラヴクラフトの関与の程度と書誌情報は、研究書・初出資料との照合を継続中。",
+    "verification": "創元推理文庫の収録目次およびH. P. Lovecraft Archiveの作品目録を起点に追加。初出・執筆年・関与区分は要個別照合。",
+    "source": "H. P. Lovecraft Archive — Fiction catalogue / 創元推理文庫『ラヴクラフト全集』",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/default.aspx",
+    "synopsis": "第7巻。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
+    "keywords": [
+      "第7巻"
+    ]
+  },
+  {
+    "id": "added-049",
+    "category": "小説・物語",
+    "title": "木",
+    "originalTitle": "The Tree",
+    "composition": "1920年",
+    "firstPublication": "1921年10月",
+    "venue": "要確認",
+    "form": "短編",
+    "summary": "第7巻。この作品のラヴクラフトの関与の程度と書誌情報は、研究書・初出資料との照合を継続中。",
+    "verification": "創元推理文庫の収録目次およびH. P. Lovecraft Archiveの作品目録を起点に追加。初出・執筆年・関与区分は要個別照合。",
+    "source": "H. P. Lovecraft Archive — Fiction catalogue / 創元推理文庫『ラヴクラフト全集』",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/default.aspx",
+    "synopsis": "第7巻。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
+    "keywords": [
+      "第7巻"
+    ]
+  },
+  {
+    "id": "added-050",
+    "category": "小説・物語",
+    "title": "緑の草原",
+    "originalTitle": "The Green Meadow",
+    "composition": "1918〜1919年",
+    "firstPublication": "1927年4月",
+    "venue": "要確認",
+    "form": "共作",
+    "summary": "第7巻・Winifred V. Jacksonとの共作。この作品のラヴクラフトの関与の程度と書誌情報は、研究書・初出資料との照合を継続中。",
+    "verification": "創元推理文庫の収録目次およびH. P. Lovecraft Archiveの作品目録を起点に追加。初出・執筆年・関与区分は要個別照合。",
+    "source": "H. P. Lovecraft Archive — Fiction catalogue / 創元推理文庫『ラヴクラフト全集』",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/default.aspx",
+    "synopsis": "第7巻・Winifred V. Jacksonとの共作。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
+    "keywords": [
+      "第7巻・Winifred V. Jacksonとの共作"
+    ]
+  },
+  {
+    "id": "added-051",
+    "category": "小説・物語",
+    "title": "眠りの神",
+    "originalTitle": "Hypnos",
+    "composition": "1922年",
+    "firstPublication": "1923年5月",
+    "venue": "要確認",
+    "form": "短編",
+    "summary": "第7巻。この作品のラヴクラフトの関与の程度と書誌情報は、研究書・初出資料との照合を継続中。",
+    "verification": "創元推理文庫の収録目次およびH. P. Lovecraft Archiveの作品目録を起点に追加。初出・執筆年・関与区分は要個別照合。",
+    "source": "H. P. Lovecraft Archive — Fiction catalogue / 創元推理文庫『ラヴクラフト全集』",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/default.aspx",
+    "synopsis": "第7巻。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
+    "keywords": [
+      "第7巻"
+    ]
+  },
+  {
+    "id": "added-052",
+    "category": "小説・物語",
+    "title": "あの男",
+    "originalTitle": "He",
+    "composition": "1925年",
+    "firstPublication": "1926年9月",
+    "venue": "要確認",
+    "form": "短編",
+    "summary": "第7巻。この作品のラヴクラフトの関与の程度と書誌情報は、研究書・初出資料との照合を継続中。",
+    "verification": "創元推理文庫の収録目次およびH. P. Lovecraft Archiveの作品目録を起点に追加。初出・執筆年・関与区分は要個別照合。",
+    "source": "H. P. Lovecraft Archive — Fiction catalogue / 創元推理文庫『ラヴクラフト全集』",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/default.aspx",
+    "synopsis": "第7巻。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
+    "keywords": [
+      "第7巻"
+    ]
+  },
+  {
+    "id": "added-053",
+    "category": "小説・物語",
+    "title": "霊廟",
+    "originalTitle": "The Tomb",
+    "composition": "1917年",
+    "firstPublication": "1926年3月",
+    "venue": "要確認",
+    "form": "短編",
+    "summary": "第7巻。この作品のラヴクラフトの関与の程度と書誌情報は、研究書・初出資料との照合を継続中。",
+    "verification": "創元推理文庫の収録目次およびH. P. Lovecraft Archiveの作品目録を起点に追加。初出・執筆年・関与区分は要個別照合。",
+    "source": "H. P. Lovecraft Archive — Fiction catalogue / 創元推理文庫『ラヴクラフト全集』",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/default.aspx",
+    "synopsis": "第7巻。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
+    "keywords": [
+      "第7巻"
+    ]
+  },
+  {
+    "id": "added-054",
+    "category": "小説・物語",
+    "title": "ファラオとともに幽閉されて",
+    "originalTitle": "Imprisoned with the Pharaohs",
+    "composition": "1924年",
+    "firstPublication": "1924年5〜7月",
+    "venue": "要確認",
+    "form": "短編・代作協力",
+    "summary": "第7巻・Harry Houdini名義。この作品のラヴクラフトの関与の程度と書誌情報は、研究書・初出資料との照合を継続中。",
+    "verification": "創元推理文庫の収録目次およびH. P. Lovecraft Archiveの作品目録を起点に追加。初出・執筆年・関与区分は要個別照合。",
+    "source": "H. P. Lovecraft Archive — Fiction catalogue / 創元推理文庫『ラヴクラフト全集』",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/default.aspx",
+    "synopsis": "第7巻・Harry Houdini名義。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
+    "keywords": [
+      "第7巻・Harry Houdini名義"
+    ]
+  },
+  {
+    "id": "added-055",
+    "category": "小説・物語",
+    "title": "霧の高みの不思議な家",
+    "originalTitle": "The Strange High House in the Mist",
+    "composition": "1926年",
+    "firstPublication": "1931年10月",
+    "venue": "要確認",
+    "form": "短編",
+    "summary": "第7巻。この作品のラヴクラフトの関与の程度と書誌情報は、研究書・初出資料との照合を継続中。",
+    "verification": "創元推理文庫の収録目次およびH. P. Lovecraft Archiveの作品目録を起点に追加。初出・執筆年・関与区分は要個別照合。",
+    "source": "H. P. Lovecraft Archive — Fiction catalogue / 創元推理文庫『ラヴクラフト全集』",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/default.aspx",
+    "synopsis": "第7巻。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
+    "keywords": [
+      "第7巻"
+    ]
+  },
+  {
+    "id": "added-056",
+    "category": "小説・物語",
+    "title": "這い寄る混沌",
+    "originalTitle": "The Crawling Chaos",
+    "composition": "1920年",
+    "firstPublication": "1921年4月",
+    "venue": "要確認",
+    "form": "共作・改稿",
+    "summary": "別巻上・Winifred V. Jackson。この作品のラヴクラフトの関与の程度と書誌情報は、研究書・初出資料との照合を継続中。",
+    "verification": "創元推理文庫の収録目次およびH. P. Lovecraft Archiveの作品目録を起点に追加。初出・執筆年・関与区分は要個別照合。",
+    "source": "H. P. Lovecraft Archive — Fiction catalogue / 創元推理文庫『ラヴクラフト全集』",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/default.aspx",
+    "synopsis": "別巻上・Winifred V. Jackson。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
+    "keywords": [
+      "別巻上・Winifred V. Jackson"
+    ]
+  },
+  {
+    "id": "added-057",
+    "category": "小説・物語",
+    "title": "マーティン浜辺の恐怖",
+    "originalTitle": "The Horror at Martin’s Beach",
+    "composition": "1922年",
+    "firstPublication": "1923年11月",
+    "venue": "要確認",
+    "form": "共作・改稿",
+    "summary": "別巻上・S. H. Green。この作品のラヴクラフトの関与の程度と書誌情報は、研究書・初出資料との照合を継続中。",
+    "verification": "創元推理文庫の収録目次およびH. P. Lovecraft Archiveの作品目録を起点に追加。初出・執筆年・関与区分は要個別照合。",
+    "source": "H. P. Lovecraft Archive — Fiction catalogue / 創元推理文庫『ラヴクラフト全集』",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/default.aspx",
+    "synopsis": "別巻上・S. H. Green。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
+    "keywords": [
+      "別巻上・S. H. Green"
+    ]
+  },
+  {
+    "id": "added-058",
+    "category": "小説・物語",
+    "title": "灰",
+    "originalTitle": "Ashes",
+    "composition": "1923年",
+    "firstPublication": "1924年",
+    "venue": "要確認",
+    "form": "共作・改稿",
+    "summary": "別巻上・C. M. Eddy Jr.。この作品のラヴクラフトの関与の程度と書誌情報は、研究書・初出資料との照合を継続中。",
+    "verification": "創元推理文庫の収録目次およびH. P. Lovecraft Archiveの作品目録を起点に追加。初出・執筆年・関与区分は要個別照合。",
+    "source": "H. P. Lovecraft Archive — Fiction catalogue / 創元推理文庫『ラヴクラフト全集』",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/default.aspx",
+    "synopsis": "別巻上・C. M. Eddy Jr.。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
+    "keywords": [
+      "別巻上・C. M. Eddy Jr."
+    ]
+  },
+  {
+    "id": "added-059",
+    "category": "小説・物語",
+    "title": "幽霊を喰らうもの",
+    "originalTitle": "The Ghost-Eater",
+    "composition": "1923年",
+    "firstPublication": "1924年",
+    "venue": "要確認",
+    "form": "改稿",
+    "summary": "別巻上・C. M. Eddy Jr.。この作品のラヴクラフトの関与の程度と書誌情報は、研究書・初出資料との照合を継続中。",
+    "verification": "創元推理文庫の収録目次およびH. P. Lovecraft Archiveの作品目録を起点に追加。初出・執筆年・関与区分は要個別照合。",
+    "source": "H. P. Lovecraft Archive — Fiction catalogue / 創元推理文庫『ラヴクラフト全集』",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/default.aspx",
+    "synopsis": "別巻上・C. M. Eddy Jr.。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
+    "keywords": [
+      "別巻上・C. M. Eddy Jr."
+    ]
+  },
+  {
+    "id": "added-060",
+    "category": "小説・物語",
+    "title": "最愛の死者",
+    "originalTitle": "The Loved Dead",
+    "composition": "1923年",
+    "firstPublication": "1924年",
+    "venue": "要確認",
+    "form": "改稿",
+    "summary": "別巻上・C. M. Eddy Jr.。この作品のラヴクラフトの関与の程度と書誌情報は、研究書・初出資料との照合を継続中。",
+    "verification": "創元推理文庫の収録目次およびH. P. Lovecraft Archiveの作品目録を起点に追加。初出・執筆年・関与区分は要個別照合。",
+    "source": "H. P. Lovecraft Archive — Fiction catalogue / 創元推理文庫『ラヴクラフト全集』",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/default.aspx",
+    "synopsis": "別巻上・C. M. Eddy Jr.。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
+    "keywords": [
+      "別巻上・C. M. Eddy Jr."
+    ]
+  },
+  {
+    "id": "added-061",
+    "category": "小説・物語",
+    "title": "見えず、聞こえず、語れずとも",
+    "originalTitle": "Deaf, Dumb, and Blind",
+    "composition": "1924年",
+    "firstPublication": "1925年",
+    "venue": "要確認",
+    "form": "改稿",
+    "summary": "別巻上・C. M. Eddy Jr.。この作品のラヴクラフトの関与の程度と書誌情報は、研究書・初出資料との照合を継続中。",
+    "verification": "創元推理文庫の収録目次およびH. P. Lovecraft Archiveの作品目録を起点に追加。初出・執筆年・関与区分は要個別照合。",
+    "source": "H. P. Lovecraft Archive — Fiction catalogue / 創元推理文庫『ラヴクラフト全集』",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/default.aspx",
+    "synopsis": "別巻上・C. M. Eddy Jr.。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
+    "keywords": [
+      "別巻上・C. M. Eddy Jr."
+    ]
+  },
+  {
+    "id": "added-062",
+    "category": "小説・物語",
+    "title": "二本の黒い壜",
+    "originalTitle": "The Two Black Bottles",
+    "composition": "1926年",
+    "firstPublication": "1927年",
+    "venue": "要確認",
+    "form": "改稿",
+    "summary": "別巻上・W. B. Talman。この作品のラヴクラフトの関与の程度と書誌情報は、研究書・初出資料との照合を継続中。",
+    "verification": "創元推理文庫の収録目次およびH. P. Lovecraft Archiveの作品目録を起点に追加。初出・執筆年・関与区分は要個別照合。",
+    "source": "H. P. Lovecraft Archive — Fiction catalogue / 創元推理文庫『ラヴクラフト全集』",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/default.aspx",
+    "synopsis": "別巻上・W. B. Talman。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
+    "keywords": [
+      "別巻上・W. B. Talman"
+    ]
+  },
+  {
+    "id": "added-063",
+    "category": "小説・物語",
+    "title": "最後の検査",
+    "originalTitle": "The Last Test",
+    "composition": "1927年",
+    "firstPublication": "1928年",
+    "venue": "要確認",
+    "form": "改稿",
+    "summary": "別巻上・A. de Castro。この作品のラヴクラフトの関与の程度と書誌情報は、研究書・初出資料との照合を継続中。",
+    "verification": "創元推理文庫の収録目次およびH. P. Lovecraft Archiveの作品目録を起点に追加。初出・執筆年・関与区分は要個別照合。",
+    "source": "H. P. Lovecraft Archive — Fiction catalogue / 創元推理文庫『ラヴクラフト全集』",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/default.aspx",
+    "synopsis": "別巻上・A. de Castro。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
+    "keywords": [
+      "別巻上・A. de Castro"
+    ]
+  },
+  {
+    "id": "added-064",
+    "category": "小説・物語",
+    "title": "イグの呪い",
+    "originalTitle": "The Curse of Yig",
+    "composition": "1928年",
+    "firstPublication": "1929年",
+    "venue": "要確認",
+    "form": "改稿",
+    "summary": "別巻上・Zealia Bishop。この作品のラヴクラフトの関与の程度と書誌情報は、研究書・初出資料との照合を継続中。",
+    "verification": "創元推理文庫の収録目次およびH. P. Lovecraft Archiveの作品目録を起点に追加。初出・執筆年・関与区分は要個別照合。",
+    "source": "H. P. Lovecraft Archive — Fiction catalogue / 創元推理文庫『ラヴクラフト全集』",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/default.aspx",
+    "synopsis": "別巻上・Zealia Bishop。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
+    "keywords": [
+      "別巻上・Zealia Bishop"
+    ]
+  },
+  {
+    "id": "added-065",
+    "category": "小説・物語",
+    "title": "電気処刑器",
+    "originalTitle": "The Electric Executioner",
+    "composition": "1929年",
+    "firstPublication": "1930年",
+    "venue": "要確認",
+    "form": "改稿",
+    "summary": "別巻上・A. de Castro。この作品のラヴクラフトの関与の程度と書誌情報は、研究書・初出資料との照合を継続中。",
+    "verification": "創元推理文庫の収録目次およびH. P. Lovecraft Archiveの作品目録を起点に追加。初出・執筆年・関与区分は要個別照合。",
+    "source": "H. P. Lovecraft Archive — Fiction catalogue / 創元推理文庫『ラヴクラフト全集』",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/default.aspx",
+    "synopsis": "別巻上・A. de Castro。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
+    "keywords": [
+      "別巻上・A. de Castro"
+    ]
+  },
+  {
+    "id": "added-066",
+    "category": "小説・物語",
+    "title": "メドゥサの髪",
+    "originalTitle": "Medusa’s Coil",
+    "composition": "1930年",
+    "firstPublication": "1939年",
+    "venue": "要確認",
+    "form": "改稿",
+    "summary": "別巻上・Zealia Bishop。この作品のラヴクラフトの関与の程度と書誌情報は、研究書・初出資料との照合を継続中。",
+    "verification": "創元推理文庫の収録目次およびH. P. Lovecraft Archiveの作品目録を起点に追加。初出・執筆年・関与区分は要個別照合。",
+    "source": "H. P. Lovecraft Archive — Fiction catalogue / 創元推理文庫『ラヴクラフト全集』",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/default.aspx",
+    "synopsis": "別巻上・Zealia Bishop。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
+    "keywords": [
+      "別巻上・Zealia Bishop"
+    ]
+  },
+  {
+    "id": "added-067",
+    "category": "小説・物語",
+    "title": "罠",
+    "originalTitle": "The Trap",
+    "composition": "要確認",
+    "firstPublication": "要確認",
+    "venue": "要確認",
+    "form": "改稿",
+    "summary": "別巻上・H. S. Whitehead。この作品のラヴクラフトの関与の程度と書誌情報は、研究書・初出資料との照合を継続中。",
+    "verification": "創元推理文庫の収録目次およびH. P. Lovecraft Archiveの作品目録を起点に追加。初出・執筆年・関与区分は要個別照合。",
+    "source": "H. P. Lovecraft Archive — Fiction catalogue / 創元推理文庫『ラヴクラフト全集』",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/default.aspx",
+    "synopsis": "別巻上・H. S. Whitehead。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
+    "keywords": [
+      "別巻上・H. S. Whitehead"
+    ]
+  },
+  {
+    "id": "added-068",
+    "category": "小説・物語",
+    "title": "石の男",
+    "originalTitle": "The Man of Stone",
+    "composition": "1932年",
+    "firstPublication": "1932年",
+    "venue": "要確認",
+    "form": "改稿",
+    "summary": "別巻下・Hazel Heald。この作品のラヴクラフトの関与の程度と書誌情報は、研究書・初出資料との照合を継続中。",
+    "verification": "創元推理文庫の収録目次およびH. P. Lovecraft Archiveの作品目録を起点に追加。初出・執筆年・関与区分は要個別照合。",
+    "source": "H. P. Lovecraft Archive — Fiction catalogue / 創元推理文庫『ラヴクラフト全集』",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/default.aspx",
+    "synopsis": "別巻下・Hazel Heald。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
+    "keywords": [
+      "別巻下・Hazel Heald"
+    ]
+  },
+  {
+    "id": "added-069",
+    "category": "小説・物語",
+    "title": "羽のある死神",
+    "originalTitle": "Winged Death",
+    "composition": "1933年",
+    "firstPublication": "1934年",
+    "venue": "要確認",
+    "form": "改稿",
+    "summary": "別巻下・Hazel Heald。この作品のラヴクラフトの関与の程度と書誌情報は、研究書・初出資料との照合を継続中。",
+    "verification": "創元推理文庫の収録目次およびH. P. Lovecraft Archiveの作品目録を起点に追加。初出・執筆年・関与区分は要個別照合。",
+    "source": "H. P. Lovecraft Archive — Fiction catalogue / 創元推理文庫『ラヴクラフト全集』",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/default.aspx",
+    "synopsis": "別巻下・Hazel Heald。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
+    "keywords": [
+      "別巻下・Hazel Heald"
+    ]
+  },
+  {
+    "id": "added-070",
+    "category": "小説・物語",
+    "title": "博物館の恐怖",
+    "originalTitle": "The Horror in the Museum",
+    "composition": "1932年",
+    "firstPublication": "1933年",
+    "venue": "要確認",
+    "form": "改稿",
+    "summary": "別巻下・Hazel Heald。この作品のラヴクラフトの関与の程度と書誌情報は、研究書・初出資料との照合を継続中。",
+    "verification": "創元推理文庫の収録目次およびH. P. Lovecraft Archiveの作品目録を起点に追加。初出・執筆年・関与区分は要個別照合。",
+    "source": "H. P. Lovecraft Archive — Fiction catalogue / 創元推理文庫『ラヴクラフト全集』",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/default.aspx",
+    "synopsis": "別巻下・Hazel Heald。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
+    "keywords": [
+      "別巻下・Hazel Heald"
+    ]
+  },
+  {
+    "id": "added-071",
+    "category": "小説・物語",
+    "title": "永劫より",
+    "originalTitle": "Out of the Eons",
+    "composition": "1933年",
+    "firstPublication": "1935年",
+    "venue": "要確認",
+    "form": "改稿",
+    "summary": "別巻下・Hazel Heald。この作品のラヴクラフトの関与の程度と書誌情報は、研究書・初出資料との照合を継続中。",
+    "verification": "創元推理文庫の収録目次およびH. P. Lovecraft Archiveの作品目録を起点に追加。初出・執筆年・関与区分は要個別照合。",
+    "source": "H. P. Lovecraft Archive — Fiction catalogue / 創元推理文庫『ラヴクラフト全集』",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/default.aspx",
+    "synopsis": "別巻下・Hazel Heald。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
+    "keywords": [
+      "別巻下・Hazel Heald"
+    ]
+  },
+  {
+    "id": "added-072",
+    "category": "小説・物語",
+    "title": "墓地の恐怖",
+    "originalTitle": "The Horror in the Burying-Ground",
+    "composition": "要確認",
+    "firstPublication": "要確認",
+    "venue": "要確認",
+    "form": "改稿",
+    "summary": "別巻下・Hazel Heald。この作品のラヴクラフトの関与の程度と書誌情報は、研究書・初出資料との照合を継続中。",
+    "verification": "創元推理文庫の収録目次およびH. P. Lovecraft Archiveの作品目録を起点に追加。初出・執筆年・関与区分は要個別照合。",
+    "source": "H. P. Lovecraft Archive — Fiction catalogue / 創元推理文庫『ラヴクラフト全集』",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/default.aspx",
+    "synopsis": "別巻下・Hazel Heald。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
+    "keywords": [
+      "別巻下・Hazel Heald"
+    ]
+  },
+  {
+    "id": "added-073",
+    "category": "小説・物語",
+    "title": "山の木",
+    "originalTitle": "The Tree on the Hill",
+    "composition": "1930年",
+    "firstPublication": "1940年",
+    "venue": "要確認",
+    "form": "共作・改稿",
+    "summary": "別巻下・Duane W. Rimel。この作品のラヴクラフトの関与の程度と書誌情報は、研究書・初出資料との照合を継続中。",
+    "verification": "創元推理文庫の収録目次およびH. P. Lovecraft Archiveの作品目録を起点に追加。初出・執筆年・関与区分は要個別照合。",
+    "source": "H. P. Lovecraft Archive — Fiction catalogue / 創元推理文庫『ラヴクラフト全集』",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/default.aspx",
+    "synopsis": "別巻下・Duane W. Rimel。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
+    "keywords": [
+      "別巻下・Duane W. Rimel"
+    ]
+  },
+  {
+    "id": "added-074",
+    "category": "小説・物語",
+    "title": "すべての海が",
+    "originalTitle": "The Night Ocean",
+    "composition": "1936年",
+    "firstPublication": "1936年",
+    "venue": "要確認",
+    "form": "共作・改稿",
+    "summary": "別巻下・R. H. Barlow。この作品のラヴクラフトの関与の程度と書誌情報は、研究書・初出資料との照合を継続中。",
+    "verification": "創元推理文庫の収録目次およびH. P. Lovecraft Archiveの作品目録を起点に追加。初出・執筆年・関与区分は要個別照合。",
+    "source": "H. P. Lovecraft Archive — Fiction catalogue / 創元推理文庫『ラヴクラフト全集』",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/default.aspx",
+    "synopsis": "別巻下・R. H. Barlow。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
+    "keywords": [
+      "別巻下・R. H. Barlow"
+    ]
+  },
+  {
+    "id": "added-075",
+    "category": "小説・物語",
+    "title": "墓を暴く",
+    "originalTitle": "The Disinterment",
+    "composition": "1935年",
+    "firstPublication": "1936年",
+    "venue": "要確認",
+    "form": "改稿",
+    "summary": "別巻下・Duane W. Rimel。この作品のラヴクラフトの関与の程度と書誌情報は、研究書・初出資料との照合を継続中。",
+    "verification": "創元推理文庫の収録目次およびH. P. Lovecraft Archiveの作品目録を起点に追加。初出・執筆年・関与区分は要個別照合。",
+    "source": "H. P. Lovecraft Archive — Fiction catalogue / 創元推理文庫『ラヴクラフト全集』",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/default.aspx",
+    "synopsis": "別巻下・Duane W. Rimel。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
+    "keywords": [
+      "別巻下・Duane W. Rimel"
+    ]
+  },
+  {
+    "id": "added-076",
+    "category": "小説・物語",
+    "title": "アロンゾウ・タイパーの日記",
+    "originalTitle": "The Diary of Alonzo Typer",
+    "composition": "1935年",
+    "firstPublication": "1938年",
+    "venue": "要確認",
+    "form": "改稿",
+    "summary": "別巻下・William Lumley。この作品のラヴクラフトの関与の程度と書誌情報は、研究書・初出資料との照合を継続中。",
+    "verification": "創元推理文庫の収録目次およびH. P. Lovecraft Archiveの作品目録を起点に追加。初出・執筆年・関与区分は要個別照合。",
+    "source": "H. P. Lovecraft Archive — Fiction catalogue / 創元推理文庫『ラヴクラフト全集』",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/default.aspx",
+    "synopsis": "別巻下・William Lumley。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
+    "keywords": [
+      "別巻下・William Lumley"
+    ]
+  },
+  {
+    "id": "added-077",
+    "category": "小説・物語",
+    "title": "エリュクスの壁のなかで",
+    "originalTitle": "In the Walls of Eryx",
+    "composition": "1936年",
+    "firstPublication": "1939年",
+    "venue": "要確認",
+    "form": "共作",
+    "summary": "別巻下・Kenneth Sterling。この作品のラヴクラフトの関与の程度と書誌情報は、研究書・初出資料との照合を継続中。",
+    "verification": "創元推理文庫の収録目次およびH. P. Lovecraft Archiveの作品目録を起点に追加。初出・執筆年・関与区分は要個別照合。",
+    "source": "H. P. Lovecraft Archive — Fiction catalogue / 創元推理文庫『ラヴクラフト全集』",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/default.aspx",
+    "synopsis": "別巻下・Kenneth Sterling。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
+    "keywords": [
+      "別巻下・Kenneth Sterling"
+    ]
+  },
+  {
+    "id": "added-078",
+    "category": "小説・物語",
+    "title": "オールド・バグズ",
+    "originalTitle": "Old Bugs",
+    "composition": "1919年",
+    "firstPublication": "1959年",
+    "venue": "要確認",
+    "form": "短編",
+    "summary": "初期作品。この作品のラヴクラフトの関与の程度と書誌情報は、研究書・初出資料との照合を継続中。",
+    "verification": "創元推理文庫の収録目次およびH. P. Lovecraft Archiveの作品目録を起点に追加。初出・執筆年・関与区分は要個別照合。",
+    "source": "H. P. Lovecraft Archive — Fiction catalogue / 創元推理文庫『ラヴクラフト全集』",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/default.aspx",
+    "synopsis": "初期作品。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
+    "keywords": [
+      "初期作品"
+    ]
+  },
+  {
+    "id": "added-079",
+    "category": "小説・物語",
+    "title": "エクス・オブリヴィオーネ",
+    "originalTitle": "Ex Oblivione",
+    "composition": "1921年",
+    "firstPublication": "1921年3月",
+    "venue": "要確認",
+    "form": "散文詩",
+    "summary": "補完。この作品のラヴクラフトの関与の程度と書誌情報は、研究書・初出資料との照合を継続中。",
+    "verification": "創元推理文庫の収録目次およびH. P. Lovecraft Archiveの作品目録を起点に追加。初出・執筆年・関与区分は要個別照合。",
+    "source": "H. P. Lovecraft Archive — Fiction catalogue / 創元推理文庫『ラヴクラフト全集』",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/default.aspx",
+    "synopsis": "補完。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
+    "keywords": [
+      "補完"
+    ]
+  },
+  {
+    "id": "added-080",
+    "category": "小説・物語",
+    "title": "夢がもたらすもの",
+    "originalTitle": "What the Moon Brings",
+    "composition": "1922年",
+    "firstPublication": "1923年5月",
+    "venue": "要確認",
+    "form": "短編",
+    "summary": "補完。この作品のラヴクラフトの関与の程度と書誌情報は、研究書・初出資料との照合を継続中。",
+    "verification": "創元推理文庫の収録目次およびH. P. Lovecraft Archiveの作品目録を起点に追加。初出・執筆年・関与区分は要個別照合。",
+    "source": "H. P. Lovecraft Archive — Fiction catalogue / 創元推理文庫『ラヴクラフト全集』",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/default.aspx",
+    "synopsis": "補完。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
+    "keywords": [
+      "補完"
+    ]
+  },
+  {
+    "id": "added-081",
+    "category": "小説・物語",
+    "title": "子孫",
+    "originalTitle": "The Descendant",
+    "composition": "1927年",
+    "firstPublication": "1938年",
+    "venue": "要確認",
+    "form": "短編・未完",
+    "summary": "補完。この作品のラヴクラフトの関与の程度と書誌情報は、研究書・初出資料との照合を継続中。",
+    "verification": "創元推理文庫の収録目次およびH. P. Lovecraft Archiveの作品目録を起点に追加。初出・執筆年・関与区分は要個別照合。",
+    "source": "H. P. Lovecraft Archive — Fiction catalogue / 創元推理文庫『ラヴクラフト全集』",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/default.aspx",
+    "synopsis": "補完。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
+    "keywords": [
+      "補完"
+    ]
+  },
+  {
+    "id": "added-082",
+    "category": "小説・物語",
+    "title": "書物",
+    "originalTitle": "The Book",
+    "composition": "1933年",
+    "firstPublication": "1938年",
+    "venue": "要確認",
+    "form": "短編・断片",
+    "summary": "補完。この作品のラヴクラフトの関与の程度と書誌情報は、研究書・初出資料との照合を継続中。",
+    "verification": "創元推理文庫の収録目次およびH. P. Lovecraft Archiveの作品目録を起点に追加。初出・執筆年・関与区分は要個別照合。",
+    "source": "H. P. Lovecraft Archive — Fiction catalogue / 創元推理文庫『ラヴクラフト全集』",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/default.aspx",
+    "synopsis": "補完。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
+    "keywords": [
+      "補完"
+    ]
+  },
+  {
+    "id": "added-083",
+    "category": "小説・物語",
+    "title": "アザトース",
+    "originalTitle": "Azathoth",
+    "composition": "1922年",
+    "firstPublication": "1938年",
+    "venue": "要確認",
+    "form": "断片",
+    "summary": "補完。この作品のラヴクラフトの関与の程度と書誌情報は、研究書・初出資料との照合を継続中。",
+    "verification": "創元推理文庫の収録目次およびH. P. Lovecraft Archiveの作品目録を起点に追加。初出・執筆年・関与区分は要個別照合。",
+    "source": "H. P. Lovecraft Archive — Fiction catalogue / 創元推理文庫『ラヴクラフト全集』",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/default.aspx",
+    "synopsis": "補完。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
+    "keywords": [
+      "補完"
+    ]
   }
 ]
