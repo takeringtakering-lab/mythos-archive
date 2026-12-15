@@ -286,3 +286,19 @@ input,select,button{letter-spacing:inherit}
  .compact-event time{flex-basis:76px}
  .search-wrap input{font-size:14px}
 }
+
+/* v2.3: inline expanding work details and left-aligned timeline years */
+.record-row.accordion-trigger{position:relative;padding-right:42px}
+.accordion-mark{position:absolute;right:15px;top:50%;transform:translateY(-50%);font-size:18px;color:var(--gold);font-family:system-ui}
+.inline-work-detail{background:var(--panel);border:1px solid var(--gold);border-top:0;padding:clamp(18px,3vw,30px);margin-top:-9px;margin-bottom:8px;animation:detail-expand .22s ease-out;overflow-wrap:anywhere}
+.inline-work-detail h2{font:28px var(--serif);color:var(--paper);margin:8px 0}
+.inline-work-detail p{color:#c3bba9;font-size:13px;line-height:1.8}
+.inline-work-detail h3{font:16px var(--serif);color:var(--paper);margin:20px 0 8px}
+.inline-work-detail a{color:var(--gold)}
+@keyframes detail-expand{from{opacity:.35;transform:translateY(-5px)}to{opacity:1;transform:translateY(0)}}
+.timeline-year{display:grid;grid-template-columns:88px minmax(0,1fr);gap:16px;align-items:start}
+.timeline-year-label{position:sticky;top:82px;font:700 25px var(--serif);color:var(--gold);padding:13px 8px 0 0;text-align:left;letter-spacing:.02em}
+.timeline-year .timeline-events{min-width:0}
+.timeline-year .timeline-event{border-left:3px solid var(--gold)}
+.timeline-year .timeline-event.history{border-left-color:#8196a0}
+@media(max-width:760px){.timeline-year{grid-template-columns:64px minmax(0,1fr);gap:9px}.timeline-year-label{font-size:20px;top:72px;padding-top:11px}.inline-work-detail{padding:17px}.inline-work-detail h2{font-size:23px}}
