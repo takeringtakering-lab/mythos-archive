@@ -715,3 +715,56 @@ body.map-modal-open{overflow:hidden}
 :root[data-theme="light"] .mini-keywords span,
 :root[data-theme="light"] .tag.archive-category,
 :root[data-theme="light"] .timeline-event .timeline-kind{color:var(--ink)!important}
+
+
+/* v2.35: every genre label uses its genre-colored frame; label text remains white in both themes */
+.archive-category,
+.keyword-category-heading,
+.keyword-category-group .keyword,
+.mini-keywords span,
+.tag.archive-category {
+  color:#fff !important;
+  background:transparent !important;
+  text-shadow:0 1px 2px rgba(0,0,0,.35);
+}
+.keyword-category-heading.category-person,
+.keyword-category-group .keyword.category-person,
+.mini-keywords .category-person,
+.tag.archive-category.category-person {border-color:var(--cat-people)!important}
+.keyword-category-heading.category-being,
+.keyword-category-group .keyword.category-being,
+.mini-keywords .category-being,
+.tag.archive-category.category-being {border-color:var(--cat-being)!important}
+.keyword-category-heading.category-species,
+.keyword-category-group .keyword.category-species,
+.mini-keywords .category-species,
+.tag.archive-category.category-species {border-color:var(--cat-species)!important}
+.keyword-category-heading.category-place,
+.keyword-category-group .keyword.category-place,
+.mini-keywords .category-place,
+.tag.archive-category.category-place {border-color:var(--cat-place)!important}
+.keyword-category-heading.category-building,
+.keyword-category-group .keyword.category-building,
+.mini-keywords .category-building,
+.tag.archive-category.category-building {border-color:var(--cat-building)!important}
+.keyword-category-heading.category-book,
+.keyword-category-group .keyword.category-book,
+.mini-keywords .category-book,
+.tag.archive-category.category-book {border-color:var(--cat-book)!important}
+.keyword-category-heading.category-artifact,
+.keyword-category-group .keyword.category-artifact,
+.mini-keywords .category-artifact,
+.tag.archive-category.category-artifact {border-color:var(--cat-artifact)!important}
+.keyword-category-heading.category-organization,
+.keyword-category-group .keyword.category-organization,
+.mini-keywords .category-organization,
+.tag.archive-category.category-organization {border-color:var(--cat-organization)!important}
+.keyword-category-heading.category-literary,
+.keyword-category-group .keyword.category-literary,
+.mini-keywords .category-literary,
+.tag.archive-category.category-literary {border-color:var(--cat-literary)!important}
+:root[data-theme="light"] .archive-category,
+:root[data-theme="light"] .keyword-category-heading,
+:root[data-theme="light"] .keyword-category-group .keyword,
+:root[data-theme="light"] .mini-keywords span,
+:root[data-theme="light"] .tag.archive-category {color:#fff!important}
