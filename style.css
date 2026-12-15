@@ -256,3 +256,33 @@ body.home-active .hero{display:block}
 
 /* v2.1: Lovecraft biography home and explicit search submit */
 .search-wrap{max-width:760px}.search-submit{flex:0 0 auto;background:var(--gold);color:#191a18;border:0;padding:7px 15px;font-size:12px;cursor:pointer;font-weight:700}.lovecraft-gallery{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 14px;scrollbar-color:var(--gold) var(--panel)}.lovecraft-gallery figure{flex:0 0 min(245px,72vw);margin:0;background:var(--panel);border:1px solid var(--line);scroll-snap-align:start}.lovecraft-gallery img{display:block;width:100%;height:285px;object-fit:cover;object-position:center 25%;background:var(--panel2)}.lovecraft-gallery figcaption{padding:10px 12px}.lovecraft-gallery figcaption b,.lovecraft-gallery figcaption span{display:block}.lovecraft-gallery figcaption b{font:15px var(--serif);color:var(--paper)}.lovecraft-gallery figcaption span,.gallery-source{font-size:10px;color:var(--muted)}.gallery-source a,.source-links a{color:var(--gold)}.home-feature-section{margin:28px 0 36px}.home-essay-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.home-essay{background:var(--panel);border:1px solid var(--line);padding:20px}.home-essay h3{font:19px var(--serif);color:var(--paper);margin:6px 0 10px}.home-essay p{font-size:12px;line-height:1.95;color:#c3bba9;margin:8px 0}.home-warning{border-left:3px solid #9b6257}.source-links{font-size:10px!important}.home-stats{margin-top:30px}@media(max-width:760px){.home-essay-grid{grid-template-columns:1fr}.home-essay{padding:16px}.lovecraft-gallery figure{flex-basis:76vw}.lovecraft-gallery img{height:300px}.search-submit{padding:7px 11px}}
+
+/* v2.2: stable tab rendering, per-tab compact lists, sharper typography */
+html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility}
+body{letter-spacing:.012em;line-height:1.72}
+input,select,button{letter-spacing:inherit}
+.search-wrap input{font-size:15px;line-height:1.5;letter-spacing:.025em;padding:3px 0;caret-color:var(--gold)}
+.search-wrap input:focus{outline:none}
+.search-wrap:focus-within{border-color:var(--gold);box-shadow:0 0 0 2px rgba(184,154,105,.12)}
+.home-welcome h2{white-space:nowrap;font-size:clamp(22px,4vw,34px);letter-spacing:.035em;line-height:1.35}
+.home-full-name{font-size:11px!important;letter-spacing:.08em;color:var(--gold)!important}
+.display-toggle{flex:0 0 auto;border:1px solid var(--gold);background:transparent;color:var(--gold);padding:8px 11px;border-radius:3px;font-size:11px;cursor:pointer;white-space:nowrap}
+.display-toggle[aria-pressed="true"]{background:var(--gold);color:#191a18}
+.compact-row{display:block;padding:8px 13px!important;min-height:42px;border-left:2px solid transparent}
+.compact-row h3{font:15px/1.35 var(--serif)!important;margin:0!important;letter-spacing:.025em}
+.compact-entity{padding:9px 12px!important;min-height:42px;justify-content:center}
+.compact-entity h3{font:15px/1.35 var(--serif)!important;margin:0!important}
+.compact-book{display:block;text-align:left;width:100%;min-height:48px;padding:10px 14px!important}
+.compact-book h3{font:16px/1.4 var(--serif)!important;margin:0!important}
+.compact-event{padding:8px 12px!important;display:flex;align-items:center;gap:14px}
+.compact-event time{flex:0 0 90px;font-size:10px;color:var(--muted)}
+.compact-event h4{font:15px/1.4 var(--serif)!important;margin:0!important}
+.empty-state,.load-state,.load-error{padding:18px;background:var(--panel);border:1px solid var(--line);color:var(--muted);font-size:13px}
+.load-error{border-color:var(--red);color:#d5aaa3}
+@media(max-width:760px){
+ .home-welcome h2{font-size:clamp(19px,5.6vw,24px);letter-spacing:0}
+ .display-toggle{padding:7px 9px;font-size:10px}
+ .section-head{align-items:center}
+ .compact-event time{flex-basis:76px}
+ .search-wrap input{font-size:14px}
+}

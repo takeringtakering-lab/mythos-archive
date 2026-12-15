@@ -1,11 +1,34 @@
 let works=[];let entities=[];let timelineEvents=[];let books=[];let view="home",lastView="works",query="",formFilter="all";
 const $=s=>document.querySelector(s);
-async function init(){try{const [wr,er,tr,br]=await Promise.all([fetch("./works.json"),fetch("./entities.json"),fetch("./timeline.json"),fetch("./books.json")]);if(!wr.ok||!er.ok||!tr.ok||!br.ok)throw new Error("data");works=await wr.json();entities=await er.json();timelineEvents=await tr.json();books=await br.json();}catch(e){$("#catalogue").innerHTML="<p>データを読み込めませんでした。通信状態を確認してください。</p>";return;}$("#total").textContent=works.length;$("#entityTotal").textContent=entities.length;$("#timelineTotal").textContent=timelineEvents.length;render();renderEntities();renderTimeline();renderBooks();}
-function show(v){view=v;document.body.classList.toggle("home-active",v==="home");document.querySelectorAll(".view").forEach(x=>x.hidden=true);$("#"+v+"View").hidden=false;document.querySelectorAll(".nav").forEach(x=>x.classList.toggle("active",x.dataset.view===v));}
+async function init(){
+ const status=document.createElement("p");status.className="load-state";status.textContent="アーカイブの資料を読み込んでいます…";document.querySelector("main").prepend(status);
+ try{
+  const files=["works.json","entities.json","timeline.json","books.json"];
+  const responses=await Promise.all(files.map(f=>fetch("./"+f,{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(f+" の読み込みに失敗");return r.json();})));
+  [works,entities,timelineEvents,books]=responses;
+  if(!Array.isArray(works)||!Array.isArray(entities)||!Array.isArray(timelineEvents)||!Array.isArray(books))throw new Error("データ形式が正しくありません");
+  status.remove();
+ }catch(e){status.className="load-error";status.textContent="資料を読み込めませんでした。通信状態を確認し、ページを再読み込みしてください。";console.error(e);return;}
+ $("#total").textContent=works.length;$("#entityTotal").textContent=entities.length;$("#timelineTotal").textContent=timelineEvents.length;
+ try{render();}catch(e){$("#catalogue").innerHTML="<p class='load-error'>作品一覧の表示に失敗しました。ページを再読み込みしてください。</p>";console.error(e);}
+ try{renderEntities();}catch(e){$("#entityList").innerHTML="<p class='load-error'>固有名詞一覧の表示に失敗しました。</p>";console.error(e);}
+ try{renderTimeline();}catch(e){$("#timelineList").innerHTML="<p class='load-error'>年表の表示に失敗しました。</p>";console.error(e);}
+ try{renderBooks();}catch(e){$("#bookList").innerHTML="<p class='load-error'>収録巻一覧の表示に失敗しました。</p>";console.error(e);}
+}
+function show(v){
+ view=v;document.body.classList.toggle("home-active",v==="home");
+ document.querySelectorAll(".view").forEach(x=>x.hidden=true);
+ const target=$("#"+v+"View");if(target)target.hidden=false;
+ document.querySelectorAll(".nav").forEach(x=>x.classList.toggle("active",x.dataset.view===v));
+ // タブを開いた瞬間に内容を再描画し、未描画のままになる状態を防ぐ
+ if(v==="works")filter();if(v==="timeline")renderTimeline();if(v==="books")renderBooks();if(v==="entities")renderEntities();
+ updateDisplayButtons();
+}
 function esc(s=""){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
 function card(w){return `<button class="record-card" data-id="${w.id}"><span class="tag">${esc(w.form)}</span><h3>${esc(w.title)}</h3><div class="original">${esc(w.originalTitle)}</div><p>${esc(w.summary)}</p><span class="meta">執筆 ${esc(w.composition)}　/　初出 ${esc(w.firstPublication)}</span></button>`;}
 function row(w){
- return `<button class="record-row" data-id="${w.id}"><div class="date-col"><span>初出</span><b>${esc(w.firstPublication)}</b><small>執筆 ${esc(w.composition)}</small></div><div><span class="tag">${esc(w.form)}</span><h3>${esc(w.title)}</h3><div class="original">${esc(w.originalTitle)}</div><p>${esc(w.venue)}</p></div></button>`;
+ if(isCompact("works"))return `<button class="record-row compact-row" data-id="${esc(w.id)}"><h3>${esc(w.title)}</h3></button>`;
+ return `<button class="record-row" data-id="${esc(w.id)}"><div class="date-col"><span>初出</span><b>${esc(w.firstPublication)}</b><small>執筆 ${esc(w.composition)}</small></div><div><span class="tag">${esc(w.form)}</span><h3>${esc(w.title)}</h3><div class="original">${esc(w.originalTitle)}</div><p>${esc(w.venue)}</p></div></button>`;
 }
 function sortData(a){let mode=$("#sort").value;return [...a].sort((x,y)=>mode==="title"?x.originalTitle.localeCompare(y.originalTitle):mode==="composition"?x.composition.localeCompare(y.composition):mode==="inUniverse"?((x.inUniverseSort||99999999)-(y.inUniverseSort||99999999))||x.originalTitle.localeCompare(y.originalTitle):x.firstPublication.localeCompare(y.firstPublication));}
 function render(){let featured=works.filter(w=>["The Call of Cthulhu","The Dunwich Horror","At the Mountains of Madness","The Shadow over Innsmouth"].includes(w.originalTitle));$("#featured").innerHTML=featured.map(card).join("");filter();}
@@ -19,7 +42,7 @@ function filter(){
  const er=$("#globalEntityResults");
  er.hidden=!matchedEntities.length;
  er.innerHTML=matchedEntities.length?`<div class="global-entity-heading">固有名詞の検索結果 <span>${matchedEntities.length}件</span></div>`+matchedEntities.map(x=>`<button class="entity-card" data-entity="${esc(x.id)}"><span class="tag">${esc(x.category)}</span><h3>${esc(x.canonicalName||x.name)}</h3><div class="original">${esc(x.original)}</div><p>検索語「${esc(query)}」に一致する別表記・関連語があります</p><span class="meta">固有名詞の詳細を開く ↗</span></button>`).join(""):"";
- $("#catalogue").innerHTML=sortData(list).map(row).join("")||"<p class='muted'>該当する作品はありません。</p>";
+ $("#catalogue").innerHTML=sortData(list).map(row).join("")||"<p class='empty-state'>該当する作品はありません。形式や検索語を変えてください。</p>";
 }
 function normalizeName(s){return String(s||"").normalize("NFKC").toLocaleLowerCase().replace(/[\s・･＝=‐‑‒–—ー’'"「」『』]/g,"");}
 function entityNames(x){return [x.name,x.canonicalName,x.original,...(x.aliases||[]),...(x.aliasDetails||[]).map(a=>a.value)].filter(Boolean);}
@@ -30,7 +53,7 @@ function renderBooks(){
  const q=normalizeName($("#bookSearch")?.value||"");
  const list=books.filter(b=>normalizeName([b.volume,b.translator,b.isbn,...b.contents,...(b.appendices||[])].join(" ")).includes(q));
  $("#bookCount").textContent=`${list.length} / ${books.length}冊`;
- $("#bookList").innerHTML=list.map(b=>`<article class="book-card"><div class="book-card-head"><div><span class="tag">${esc(b.imprint)}</span><h3>${esc(b.series)} ${esc(b.volume)}</h3><div class="original">${esc(b.translator)} 訳</div></div><span class="book-volume-mark">${esc(b.label)}</span></div><div class="book-meta">ISBN ${esc(b.isbn)}　／　初版 ${esc(b.firstPublication)}</div><h4>収録作品</h4><ol class="book-contents">${b.contents.map(t=>{const w=works.find(w=>w.title===t);return `<li>${w?`<button class="book-work-link" data-id="${esc(w.id)}">${esc(t)} ↗</button>`:esc(t)}</li>`}).join("")}</ol>${b.appendices?.length?`<div class="book-appendices"><b>資料・付録</b><ul>${b.appendices.map(t=>`<li>${esc(t)}</li>`).join("")}</ul></div>`:""}<div class="book-card-foot"><span>${esc(b.status)}</span><a href="${esc(b.url)}" target="_blank" rel="noopener">出版社の書籍情報 ↗</a></div></article>`).join("")||"<p class='muted'>該当する巻はありません。</p>";
+ $("#bookList").innerHTML=list.map(b=>isCompact("books")?`<button class="book-card compact-book" data-book-volume="${esc(b.volume)}"><h3>${esc(b.series)} ${esc(b.volume)}</h3></button>`:`<article class="book-card"><div class="book-card-head"><div><span class="tag">${esc(b.imprint)}</span><h3>${esc(b.series)} ${esc(b.volume)}</h3><div class="original">${esc(b.translator)} 訳</div></div><span class="book-volume-mark">${esc(b.label)}</span></div><div class="book-meta">ISBN ${esc(b.isbn)}　／　初版 ${esc(b.firstPublication)}</div><h4>収録作品</h4><ol class="book-contents">${b.contents.map(t=>{const w=works.find(w=>w.title===t);return `<li>${w?`<button class="book-work-link" data-id="${esc(w.id)}">${esc(t)} ↗</button>`:esc(t)}</li>`}).join("")}</ol>${b.appendices?.length?`<div class="book-appendices"><b>資料・付録</b><ul>${b.appendices.map(t=>`<li>${esc(t)}</li>`).join("")}</ul></div>`:""}<div class="book-card-foot"><span>${esc(b.status)}</span><a href="${esc(b.url)}" target="_blank" rel="noopener">出版社の書籍情報 ↗</a></div></article>`).join("")||"<p class='muted'>該当する巻はありません。</p>";
 }
 $("#bookSearch")?.addEventListener("input",renderBooks);
 function bookBadgesForWork(w){const matches=books.filter(b=>b.contents.some(t=>t===w.title));if(!matches.length)return "";return `<section class="work-volume-links"><h3>創元推理文庫での収録</h3>${matches.map(b=>`<button class="keyword keyword-link" data-go="books">${esc(b.series)} ${esc(b.volume)} ↗</button>`).join(" ")}</section>`;}
@@ -39,7 +62,7 @@ function renderTimeline(){
  const list=timelineEvents.filter(e=>(track==="all"||e.track===track)&&(period==="all"||String(Math.floor(Number(e.year)/10)*10)===period) ).sort((a,b)=>a.sort-b.sort);
  $("#timelineCount").textContent=`${list.length}件`;
  const groups=[...new Set(list.map(e=>e.year))];
- $("#timelineList").innerHTML=groups.map(y=>`<section class="timeline-year"><h3>${esc(y)}年</h3><div class="timeline-events">${list.filter(e=>e.year===y).map(e=>{const w=e.work?works.find(w=>w.originalTitle===e.work):null;return `<article class="timeline-event ${e.track}"><div class="timeline-event-head"><span class="timeline-kind">${e.track==="fiction"?"作品内時間":e.track==="people"?"人物の生涯":"現実の歴史"}</span><time>${esc(e.date)}</time></div><h4>${esc(e.title)}</h4>${e.description?`<p>${esc(e.description)}</p>`:""}<div class="timeline-event-foot"><span>${esc(e.precision||"")}</span>${w?`<button class="keyword keyword-link" data-id="${esc(w.id)}">関連作品：${esc(w.title)} ↗</button>`:""}<a href="${esc(e.source)}" target="_blank" rel="noopener">出典 ↗</a></div></article>`}).join("")}</div></section>`).join("")||"<p class='muted'>該当する出来事はありません。</p>";
+ $("#timelineList").innerHTML=groups.map(y=>`<section class="timeline-year"><h3>${esc(y)}年</h3><div class="timeline-events">${list.filter(e=>e.year===y).map(e=>{const w=e.work?works.find(w=>w.originalTitle===e.work):null;return isCompact("timeline")?`<article class="timeline-event compact-event ${e.track}"><time>${esc(e.date)}</time><h4>${esc(e.title)}</h4></article>`:`<article class="timeline-event ${e.track}"><div class="timeline-event-head"><span class="timeline-kind">${e.track==="fiction"?"作品内時間":e.track==="people"?"人物の生涯":"現実の歴史"}</span><time>${esc(e.date)}</time></div><h4>${esc(e.title)}</h4>${e.description?`<p>${esc(e.description)}</p>`:""}<div class="timeline-event-foot"><span>${esc(e.precision||"")}</span>${w?`<button class="keyword keyword-link" data-id="${esc(w.id)}">関連作品：${esc(w.title)} ↗</button>`:""}<a href="${esc(e.source)}" target="_blank" rel="noopener">出典 ↗</a></div></article>`}).join("")}</div></section>`).join("")||"<p class='muted'>該当する出来事はありません。</p>";
 }
 $("#timelineTrack").addEventListener("change",renderTimeline);$("#timelinePeriod").addEventListener("change",renderTimeline);
 let entityGroup="all";
@@ -60,7 +83,7 @@ function renderEntities(){
  const cat=$("#entityCategory")?.value||"all";
  const list=entities.filter(x=>(cat==="all"||x.category===cat)&&inEntityGroup(x,entityGroup)&&normalizeName([...entityNames(x),x.type,x.desc,...x.works].join(" ")).includes(q));
  $("#entityCount").textContent=`${list.length} 件${entityGroup!=="all"?"（カテゴリー絞り込み）":" / "+entities.length+" 件"}`;
- $("#entityList").innerHTML=list.map(x=>`<button class="entity-card" data-entity="${esc(x.id)}"><span class="tag">${esc(x.category)}</span><h3>${esc(x.name)}</h3><div class="original">${esc(x.original)}</div><p>${esc(x.desc.slice(0,92))}…</p><span class="meta">関連作品 ${x.works.length}件</span></button>`).join("")||"<p class='muted'>該当する項目はありません。</p>";
+ $("#entityList").innerHTML=list.map(x=>isCompact("entities")?`<button class="entity-card compact-entity" data-entity="${esc(x.id)}"><h3>${esc(x.name)}</h3></button>`:`<button class="entity-card" data-entity="${esc(x.id)}"><span class="tag">${esc(x.category)}</span><h3>${esc(x.name)}</h3><div class="original">${esc(x.original)}</div><p>${esc(x.desc.slice(0,92))}…</p><span class="meta">関連作品 ${x.works.length}件</span></button>`).join("")||"<p class='empty-state'>該当する項目はありません。検索語や分類を変えてください。</p>";
 }
 function entityDetail(id){
  const x=entities.find(e=>e.id===id);if(!x)return;
@@ -120,6 +143,11 @@ bindChoiceGroup("#textChoices","[data-text]","ma-text-size");
 bindChoiceGroup("#themeChoices","[data-theme]","ma-theme");
 $("#settingsReset").onclick=()=>{["ma-text-size","ma-theme"].forEach(k=>localStorage.removeItem(k));applySettings();};
 applySettings();
+function isCompact(key){return localStorage.getItem("ma-display-"+key)==="compact";}
+function updateDisplayButtons(){document.querySelectorAll("[data-display]").forEach(b=>{const compact=isCompact(b.dataset.display);b.textContent=compact?"表示：タイトルのみ":"表示：詳細";b.setAttribute("aria-pressed",String(compact));});}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-display]");if(!b)return;const key=b.dataset.display;localStorage.setItem("ma-display-"+key,isCompact(key)?"detail":"compact");if(key==="works")filter();if(key==="timeline")renderTimeline();if(key==="books")renderBooks();if(key==="entities")renderEntities();updateDisplayButtons();});
+document.addEventListener("click",e=>{const b=e.target.closest("[data-book-volume]");if(!b)return;const volume=b.dataset.bookVolume;const item=books.find(x=>x.volume===volume);if(item){localStorage.setItem("ma-display-books","detail");renderBooks();}});
+updateDisplayButtons();
 document.body.classList.add("home-active");
 // 後から描画される作品カード・詳細欄にも同じ文字倍率を適用
 const textScaleObserver=new MutationObserver(()=>applySiteTextScale());
