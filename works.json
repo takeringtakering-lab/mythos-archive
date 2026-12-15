@@ -856,7 +856,9 @@
       "Cthulhu",
       "R’lyeh",
       "Cthulhu Cult"
-    ]
+    ],
+    "inUniverseSort": 19250323,
+    "inUniverseDate": "1925年3月23日〜4月2日"
   },
   {
     "id": "fiction-027",
@@ -957,7 +959,9 @@
       "Miskatonic University",
       "Necronomicon",
       "Shoggoth"
-    ]
+    ],
+    "inUniverseSort": 19280801,
+    "inUniverseDate": "1928年8月"
   },
   {
     "id": "fiction-030",
@@ -1023,7 +1027,9 @@
       "古のもの",
       "Shoggoth",
       "古代都市"
-    ]
+    ],
+    "inUniverseSort": 19310122,
+    "inUniverseDate": "1931年1月22日（探検隊の発見）"
   },
   {
     "id": "fiction-032",
@@ -1058,7 +1064,9 @@
       "Manuxet River",
       "Deep Ones",
       "海底都市"
-    ]
+    ],
+    "inUniverseSort": 19270706,
+    "inUniverseDate": "1927年7月6日（物語上の出来事）"
   },
   {
     "id": "fiction-033",
@@ -1098,7 +1106,9 @@
       "catalog": "https://www.aozora.gr.jp/cards/001699/card57342.html",
       "translator": "The Creative CAT",
       "rights": "青空文庫では著作権存続表示。閲覧は公開元で可能。本文の転載・再配布はしない。"
-    }
+    },
+    "inUniverseSort": 19350603,
+    "inUniverseDate": "1935年6月3日（発掘開始）"
   },
   {
     "id": "fiction-034",
