@@ -26,7 +26,9 @@
         "note": "翻訳書・出版社・版を確認後に出典を追記"
       }
     ],
-    "canonicalName": "ダゴン"
+    "canonicalName": "ダゴン",
+    "origin": "既存神話・伝承の再構成",
+    "originNote": "既存神話・伝承の再構成"
   },
   {
     "id": "cthulhu",
@@ -61,7 +63,9 @@
         "note": "翻訳書・出版社・版を確認後に出典を追記"
       }
     ],
-    "canonicalName": "クトゥルフ"
+    "canonicalName": "クトゥルフ",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案"
   },
   {
     "id": "rlyeh",
@@ -103,7 +107,9 @@
         "note": "翻訳書・出版社・版を確認後に出典を追記"
       }
     ],
-    "canonicalName": "ルルイエ"
+    "canonicalName": "ルルイエ",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案"
   },
   {
     "id": "necronomicon",
@@ -126,7 +132,9 @@
       "ネクロノミコン"
     ],
     "aliasDetails": [],
-    "canonicalName": "ネクロノミコン"
+    "canonicalName": "ネクロノミコン",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案"
   },
   {
     "id": "deep-ones",
@@ -147,7 +155,9 @@
       "ディープ・ワンズ"
     ],
     "aliasDetails": [],
-    "canonicalName": "深きものども"
+    "canonicalName": "深きものども",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案"
   },
   {
     "id": "mi-go",
@@ -167,7 +177,9 @@
       "ミ＝ゴ"
     ],
     "aliasDetails": [],
-    "canonicalName": "ミ＝ゴ"
+    "canonicalName": "ミ＝ゴ",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案"
   },
   {
     "id": "shoggoth",
@@ -187,7 +199,9 @@
       "ショゴス"
     ],
     "aliasDetails": [],
-    "canonicalName": "ショゴス"
+    "canonicalName": "ショゴス",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案"
   },
   {
     "id": "elder-things",
@@ -207,7 +221,9 @@
       "古のもの"
     ],
     "aliasDetails": [],
-    "canonicalName": "古のもの"
+    "canonicalName": "古のもの",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案"
   },
   {
     "id": "nyarlathotep",
@@ -256,7 +272,9 @@
         "note": "翻訳書・出版社・版を確認後に出典を追記"
       }
     ],
-    "canonicalName": "ナイアーラトテップ"
+    "canonicalName": "ナイアーラトテップ",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案"
   },
   {
     "id": "azathoth",
@@ -291,7 +309,9 @@
         "note": "翻訳書・出版社・版を確認後に出典を追記"
       }
     ],
-    "canonicalName": "アザトース"
+    "canonicalName": "アザトース",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案"
   },
   {
     "id": "yog-sothoth",
@@ -333,7 +353,9 @@
         "note": "翻訳書・出版社・版を確認後に出典を追記"
       }
     ],
-    "canonicalName": "ヨグ＝ソトース"
+    "canonicalName": "ヨグ＝ソトース",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案"
   },
   {
     "id": "wilbur",
@@ -353,7 +375,9 @@
       "ウィルバー・ウェイトリー"
     ],
     "aliasDetails": [],
-    "canonicalName": "ウィルバー・ウェイトリー"
+    "canonicalName": "ウィルバー・ウェイトリー",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案"
   },
   {
     "id": "armitage",
@@ -373,7 +397,9 @@
       "ヘンリー・アーミテッジ"
     ],
     "aliasDetails": [],
-    "canonicalName": "ヘンリー・アーミテッジ"
+    "canonicalName": "ヘンリー・アーミテッジ",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案"
   },
   {
     "id": "obediah",
@@ -407,7 +433,9 @@
         "note": "翻訳書・出版社・版を確認後に出典を追記"
       }
     ],
-    "canonicalName": "オベド・マーシュ"
+    "canonicalName": "オベド・マーシュ",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案"
   },
   {
     "id": "zadok",
@@ -427,7 +455,9 @@
       "ザドック・アレン"
     ],
     "aliasDetails": [],
-    "canonicalName": "ザドック・アレン"
+    "canonicalName": "ザドック・アレン",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案"
   },
   {
     "id": "thurston",
@@ -447,7 +477,9 @@
       "フランシス・ウェイランド・サーストン"
     ],
     "aliasDetails": [],
-    "canonicalName": "フランシス・ウェイランド・サーストン"
+    "canonicalName": "フランシス・ウェイランド・サーストン",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案"
   },
   {
     "id": "wilcox",
@@ -467,7 +499,9 @@
       "ヘンリー・アンソニー・ウィルコックス"
     ],
     "aliasDetails": [],
-    "canonicalName": "ヘンリー・アンソニー・ウィルコックス"
+    "canonicalName": "ヘンリー・アンソニー・ウィルコックス",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案"
   },
   {
     "id": "johansen",
@@ -487,7 +521,9 @@
       "グスタフ・ヨハンセン"
     ],
     "aliasDetails": [],
-    "canonicalName": "グスタフ・ヨハンセン"
+    "canonicalName": "グスタフ・ヨハンセン",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案"
   },
   {
     "id": "carter",
@@ -510,7 +546,9 @@
       "ランドルフ・カーター"
     ],
     "aliasDetails": [],
-    "canonicalName": "ランドルフ・カーター"
+    "canonicalName": "ランドルフ・カーター",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案"
   },
   {
     "id": "arkham",
@@ -533,7 +571,9 @@
       "アーカム"
     ],
     "aliasDetails": [],
-    "canonicalName": "アーカム"
+    "canonicalName": "アーカム",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案"
   },
   {
     "id": "innsmouth",
@@ -553,7 +593,9 @@
       "インスマス"
     ],
     "aliasDetails": [],
-    "canonicalName": "インスマス"
+    "canonicalName": "インスマス",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案"
   },
   {
     "id": "dunwich",
@@ -587,7 +629,9 @@
         "note": "翻訳書・出版社・版を確認後に出典を追記"
       }
     ],
-    "canonicalName": "ダンウィッチ"
+    "canonicalName": "ダンウィッチ",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案"
   },
   {
     "id": "miskatonic",
@@ -609,7 +653,9 @@
       "ミスカトニック大学"
     ],
     "aliasDetails": [],
-    "canonicalName": "ミスカトニック大学"
+    "canonicalName": "ミスカトニック大学",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案"
   },
   {
     "id": "exham",
@@ -630,7 +676,9 @@
       "エクハム・プライア"
     ],
     "aliasDetails": [],
-    "canonicalName": "エクハム・プライア"
+    "canonicalName": "エクハム・プライア",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案"
   },
   {
     "id": "shunned-house",
@@ -650,7 +698,9 @@
       "忌み嫌われる家"
     ],
     "aliasDetails": [],
-    "canonicalName": "忌み嫌われる家"
+    "canonicalName": "忌み嫌われる家",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案"
   },
   {
     "id": "trap",
@@ -670,7 +720,9 @@
       "輝くトラペゾヘドロン"
     ],
     "aliasDetails": [],
-    "canonicalName": "輝くトラペゾヘドロン"
+    "canonicalName": "輝くトラペゾヘドロン",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案"
   },
   {
     "id": "silver-key",
@@ -691,7 +743,9 @@
       "銀の鍵"
     ],
     "aliasDetails": [],
-    "canonicalName": "銀の鍵"
+    "canonicalName": "銀の鍵",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案"
   },
   {
     "id": "pnakotic",
@@ -734,7 +788,9 @@
         "note": "翻訳書・出版社・版を確認後に出典を追記"
       }
     ],
-    "canonicalName": "ナコト写本"
+    "canonicalName": "ナコト写本",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案"
   },
   {
     "id": "book-eibon",
@@ -768,7 +824,9 @@
         "note": "翻訳書・出版社・版を確認後に出典を追記"
       }
     ],
-    "canonicalName": "エイボンの書"
+    "canonicalName": "エイボンの書",
+    "origin": "他作家から継承（クラーク・アシュトン・スミス）",
+    "originNote": "他作家から継承（クラーク・アシュトン・スミス）"
   },
   {
     "id": "seven-books-hsan",
@@ -790,7 +848,9 @@
       "ハサンの七つの秘本"
     ],
     "aliasDetails": [],
-    "canonicalName": "フサンの七秘聖典"
+    "canonicalName": "フサンの七秘聖典",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案"
   },
   {
     "id": "eltdown-shards",
@@ -810,7 +870,9 @@
       "エルトダウン陶片"
     ],
     "aliasDetails": [],
-    "canonicalName": "エルトダウン陶片"
+    "canonicalName": "エルトダウン陶片",
+    "origin": "共同創作・改稿関係",
+    "originNote": "共同創作・改稿関係"
   },
   {
     "id": "cultes-des-goules",
@@ -830,7 +892,9 @@
       "屍食教典儀"
     ],
     "aliasDetails": [],
-    "canonicalName": "屍食教典儀"
+    "canonicalName": "屍食教典儀",
+    "origin": "他作家から継承（ロバート・ブロック）",
+    "originNote": "他作家から継承（ロバート・ブロック）"
   },
   {
     "id": "unaussprechlichen",
@@ -850,7 +914,9 @@
       "無名祭祀書"
     ],
     "aliasDetails": [],
-    "canonicalName": "無名祭祀書"
+    "canonicalName": "無名祭祀書",
+    "origin": "他作家から継承（ロバート・E・ハワード）",
+    "originNote": "他作家から継承（ロバート・E・ハワード）"
   },
   {
     "id": "lovecraft",
@@ -870,6 +936,1323 @@
     "imageCredit": "",
     "source": "https://www.hplovecraft.com/",
     "aliasDetails": [],
-    "canonicalName": "H・P・ラヴクラフト"
+    "canonicalName": "H・P・ラヴクラフト",
+    "origin": "実在人物",
+    "originNote": "実在人物"
+  },
+  {
+    "id": "shub-niggurath",
+    "name": "シュブ＝ニグラス",
+    "original": "Shub-Niggurath",
+    "type": "神格",
+    "category": "神格・存在",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案",
+    "works": [
+      "The Dunwich Horror",
+      "The Whisperer in Darkness",
+      "The Dreams in the Witch House"
+    ],
+    "desc": "「千匹の仔を孕みし森の黒山羊」と呼ばれる存在。ラヴクラフトの作品・書簡に現れるが、姿や体系は断片的で、後代の神話体系で大きく定型化された。",
+    "aliases": [
+      "Shub-Niggurath",
+      "シュブ＝ニグラス"
+    ],
+    "canonicalName": "シュブ＝ニグラス",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "yig",
+    "name": "イグ",
+    "original": "Yig",
+    "type": "神格",
+    "category": "神格・存在",
+    "origin": "共同創作・改稿",
+    "originNote": "共同創作・改稿",
+    "works": [
+      "The Curse of Yig"
+    ],
+    "desc": "蛇を司る存在。ゼリア・ビショップの着想・原稿をラヴクラフトが大幅に改稿した「The Curse of Yig」に登場するため、単純な単独創案とは区別する。",
+    "aliases": [
+      "Yig",
+      "イグ"
+    ],
+    "canonicalName": "イグ",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "hastur",
+    "name": "ハスター",
+    "original": "Hastur",
+    "type": "神格",
+    "category": "神格・存在",
+    "origin": "既存作品から継承",
+    "originNote": "既存作品から継承",
+    "works": [
+      "The Whisperer in Darkness"
+    ],
+    "desc": "アンブローズ・ビアスの作品に先行例があり、ロバート・W・チェンバースが「黄衣の王」で展開した名称。ラヴクラフトは「The Whisperer in Darkness」で言及するが、後代の設定と同一視しない。",
+    "aliases": [
+      "Hastur",
+      "ハスター"
+    ],
+    "canonicalName": "ハスター",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "tsathoggua",
+    "name": "ツァトゥグァ",
+    "original": "Tsathoggua",
+    "type": "神格",
+    "category": "神格・存在",
+    "origin": "他作家から継承",
+    "originNote": "他作家から継承",
+    "works": [
+      "The Mound"
+    ],
+    "desc": "クラーク・アシュトン・スミスが創造した存在。ラヴクラフトは「The Mound」などで言及・共有し、作家間の神話的交流を示す。",
+    "aliases": [
+      "Tsathoggua",
+      "ツァトゥグァ"
+    ],
+    "canonicalName": "ツァトゥグァ",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "ghatanothoa",
+    "name": "ガタノソア",
+    "original": "Ghatanothoa",
+    "type": "神格",
+    "category": "神格・存在",
+    "origin": "共同創作・改稿",
+    "originNote": "共同創作・改稿",
+    "works": [
+      "Out of the Eons"
+    ],
+    "desc": "「Out of the Aeons」に登場する古代の存在。ヘイゼル・ヒールドの原案をラヴクラフトが改稿した作品に属する。",
+    "aliases": [
+      "Ghatanothoa",
+      "ガタノソア"
+    ],
+    "canonicalName": "ガタノソア",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "elder-gods",
+    "name": "旧神",
+    "original": "Elder Gods",
+    "type": "神格",
+    "category": "神格・存在",
+    "origin": "後代の体系化",
+    "originNote": "後代の体系化",
+    "works": [
+      "The Dunwich Horror"
+    ],
+    "desc": "ラヴクラフト自身の作品で確立された対抗神族ではなく、主にオーガスト・ダーレス以降の神話整理で定着した概念。ラヴクラフトの記述と後代設定を分けて扱う。",
+    "aliases": [
+      "Elder Gods",
+      "旧神"
+    ],
+    "canonicalName": "旧神",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "night-gaunts",
+    "name": "夜鬼",
+    "original": "Night-gaunts",
+    "type": "種族",
+    "category": "種族・生物",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案",
+    "works": [
+      "The Dream-Quest of Unknown Kadath",
+      "The Other Gods"
+    ],
+    "desc": "ドリームランドに現れる、顔のない黒い翼ある存在。夢の世界の住人として複数作品に登場する。",
+    "aliases": [
+      "Night-gaunts",
+      "夜鬼"
+    ],
+    "canonicalName": "夜鬼",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "ghouls",
+    "name": "食屍鬼",
+    "original": "Ghouls",
+    "type": "種族",
+    "category": "種族・生物",
+    "origin": "既存伝承の再構成",
+    "originNote": "既存伝承の再構成",
+    "works": [
+      "The Outsider",
+      "The Dream-Quest of Unknown Kadath"
+    ],
+    "desc": "中東伝承や英文学に先行する食屍鬼像を、地下世界・夢の世界に住む種族として再構成したもの。",
+    "aliases": [
+      "Ghouls",
+      "食屍鬼"
+    ],
+    "canonicalName": "食屍鬼",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "gug",
+    "name": "ググ",
+    "original": "Gug",
+    "type": "種族",
+    "category": "種族・生物",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案",
+    "works": [
+      "The Dream-Quest of Unknown Kadath"
+    ],
+    "desc": "ドリームランドの地下に住む巨大な生物。『未知なるカダスを夢に求めて』に登場する。",
+    "aliases": [
+      "Gug",
+      "ググ"
+    ],
+    "canonicalName": "ググ",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "zoog",
+    "name": "ズーグ",
+    "original": "Zoog",
+    "type": "種族",
+    "category": "種族・生物",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案",
+    "works": [
+      "The Dream-Quest of Unknown Kadath"
+    ],
+    "desc": "夢の世界の森に住む小型の知的生物。猫と関係する描写がある。",
+    "aliases": [
+      "Zoog",
+      "ズーグ"
+    ],
+    "canonicalName": "ズーグ",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "moon-beasts",
+    "name": "月棲獣",
+    "original": "Moon-beasts",
+    "type": "種族",
+    "category": "種族・生物",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案",
+    "works": [
+      "The Dream-Quest of Unknown Kadath"
+    ],
+    "desc": "ドリームランドの月に関係する異形の種族。夢の世界の航路や奴隷交易に関わる。",
+    "aliases": [
+      "Moon-beasts",
+      "月棲獣"
+    ],
+    "canonicalName": "月棲獣",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "gnoph-keh",
+    "name": "ノフ＝ケー",
+    "original": "Gnoph-keh",
+    "type": "種族",
+    "category": "種族・生物",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案",
+    "works": [
+      "At the Mountains of Madness"
+    ],
+    "desc": "極北の荒野に棲むとされる怪物。『狂気の山脈にて』などで言及される。",
+    "aliases": [
+      "Gnoph-keh",
+      "ノフ＝ケー"
+    ],
+    "canonicalName": "ノフ＝ケー",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "flying-polyps",
+    "name": "盲目白痴のもの／盲目のポリプ",
+    "original": "Flying Polyps",
+    "type": "種族",
+    "category": "種族・生物",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案",
+    "works": [
+      "The Shadow out of Time"
+    ],
+    "desc": "古代に地球へ到来し、巨大な都市を築いたとされる非人間的存在。時間移動する大いなる種族と敵対した。",
+    "aliases": [
+      "Flying Polyps",
+      "盲目白痴のもの／盲目のポリプ"
+    ],
+    "canonicalName": "盲目白痴のもの／盲目のポリプ",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "great-race-yith",
+    "name": "イースの大いなる種族",
+    "original": "Great Race of Yith",
+    "type": "種族",
+    "category": "種族・文明",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案",
+    "works": [
+      "The Shadow out of Time"
+    ],
+    "desc": "精神を時空を越えて交換する能力を持つ種族。『時間からの影』の中心的存在。",
+    "aliases": [
+      "Great Race of Yith",
+      "イースの大いなる種族"
+    ],
+    "canonicalName": "イースの大いなる種族",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "elder-things-civilization",
+    "name": "古のものの文明",
+    "original": "Elder Things",
+    "type": "文明",
+    "category": "種族・文明",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案",
+    "works": [
+      "At the Mountains of Madness"
+    ],
+    "desc": "南極に巨大な都市を築いた古代種族。生物工学によってショゴスを作り出したとされる。",
+    "aliases": [
+      "Elder Things",
+      "古のものの文明"
+    ],
+    "canonicalName": "古のものの文明",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "mi-go-yuggoth",
+    "name": "ユゴスのミ＝ゴ",
+    "original": "Mi-go of Yuggoth",
+    "type": "種族",
+    "category": "種族・文明",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案",
+    "works": [
+      "The Whisperer in Darkness"
+    ],
+    "desc": "ユゴス（冥王星と同定されることがある）を拠点とする菌類的・節足動物的存在。地球で鉱物資源の採掘や脳の保存実験を行う。",
+    "aliases": [
+      "Mi-go of Yuggoth",
+      "ユゴスのミ＝ゴ"
+    ],
+    "canonicalName": "ユゴスのミ＝ゴ",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "deep-one-hybrid",
+    "name": "深きものとの混血",
+    "original": "Deep One Hybrid",
+    "type": "種族",
+    "category": "種族・生物",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案",
+    "works": [
+      "The Shadow over Innsmouth"
+    ],
+    "desc": "人間と深きものどもの血を引く者。年齢とともに身体的特徴が変化し、海へ帰る運命をたどるという。",
+    "aliases": [
+      "Deep One Hybrid",
+      "深きものとの混血"
+    ],
+    "canonicalName": "深きものとの混血",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "dunwich-whateley",
+    "name": "ウェイトリー家",
+    "original": "Whateley Family",
+    "type": "家系",
+    "category": "人物・家系",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案",
+    "works": [
+      "The Dunwich Horror"
+    ],
+    "desc": "ダンウィッチの有力な農家。オールド・ウェイトリー、ラヴィニア、ウィルバーらを中心に異形の存在との関係が描かれる。",
+    "aliases": [
+      "Whateley Family",
+      "ウェイトリー家"
+    ],
+    "canonicalName": "ウェイトリー家",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "lavinia-whateley",
+    "name": "ラヴィニア・ウェイトリー",
+    "original": "Lavinia Whateley",
+    "type": "人物",
+    "category": "人物",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案",
+    "works": [
+      "The Dunwich Horror"
+    ],
+    "desc": "ダンウィッチのウェイトリー家の娘。ヨグ＝ソトースとの関係を持つとされ、ウィルバーと双子の存在を産む。",
+    "aliases": [
+      "Lavinia Whateley",
+      "ラヴィニア・ウェイトリー"
+    ],
+    "canonicalName": "ラヴィニア・ウェイトリー",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "old-whateley",
+    "name": "オールド・ウェイトリー",
+    "original": "Old Whateley",
+    "type": "人物",
+    "category": "人物",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案",
+    "works": [
+      "The Dunwich Horror"
+    ],
+    "desc": "ダンウィッチのウェイトリー家の家長。禁断の知識と儀式に通じ、家系の秘密を守る。",
+    "aliases": [
+      "Old Whateley",
+      "オールド・ウェイトリー"
+    ],
+    "canonicalName": "オールド・ウェイトリー",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "curwen",
+    "name": "ジョセフ・カーウィン",
+    "original": "Joseph Curwen",
+    "type": "人物",
+    "category": "人物",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案",
+    "works": [
+      "The Case of Charles Dexter Ward"
+    ],
+    "desc": "18世紀のプロヴィデンスに実在したかのように記述される魔術師。死者の蘇生と古代知識の研究を行った。",
+    "aliases": [
+      "Joseph Curwen",
+      "ジョセフ・カーウィン"
+    ],
+    "canonicalName": "ジョセフ・カーウィン",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "charles-ward",
+    "name": "チャールズ・デクスター・ウォード",
+    "original": "Charles Dexter Ward",
+    "type": "人物",
+    "category": "人物",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案",
+    "works": [
+      "The Case of Charles Dexter Ward"
+    ],
+    "desc": "プロヴィデンスの青年。祖先ジョセフ・カーウィンの調査を通じて危険な復活術に没頭する。",
+    "aliases": [
+      "Charles Dexter Ward",
+      "チャールズ・デクスター・ウォード"
+    ],
+    "canonicalName": "チャールズ・デクスター・ウォード",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "willett",
+    "name": "マリナス・ビックネル・ウィレット",
+    "original": "Marinus Bicknell Willett",
+    "type": "人物",
+    "category": "人物",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案",
+    "works": [
+      "The Case of Charles Dexter Ward"
+    ],
+    "desc": "チャールズ・デクスター・ウォードの主治医であり、事件の調査に関わる医師。",
+    "aliases": [
+      "Marinus Bicknell Willett",
+      "マリナス・ビックネル・ウィレット"
+    ],
+    "canonicalName": "マリナス・ビックネル・ウィレット",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "danforth",
+    "name": "ダンフォース",
+    "original": "Danforth",
+    "type": "人物",
+    "category": "人物",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案",
+    "works": [
+      "At the Mountains of Madness"
+    ],
+    "desc": "ミスカトニック大学の南極探検隊に参加した大学院生。古代都市での体験により精神的打撃を受ける。",
+    "aliases": [
+      "Danforth",
+      "ダンフォース"
+    ],
+    "canonicalName": "ダンフォース",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "lake",
+    "name": "レイク",
+    "original": "Lake",
+    "type": "人物",
+    "category": "人物",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案",
+    "works": [
+      "At the Mountains of Madness"
+    ],
+    "desc": "ミスカトニック大学南極探検隊の生物学者。山脈で未知の生物の遺骸を発見する。",
+    "aliases": [
+      "Lake",
+      "レイク"
+    ],
+    "canonicalName": "レイク",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "peabody",
+    "name": "ピーボディ",
+    "original": "Peabody",
+    "type": "人物",
+    "category": "人物",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案",
+    "works": [
+      "At the Mountains of Madness"
+    ],
+    "desc": "南極探検隊の技術者。探検隊の装備・輸送に関わる。",
+    "aliases": [
+      "Peabody",
+      "ピー body"
+    ],
+    "canonicalName": "ピー body",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "amesbury",
+    "name": "エイムズベリー",
+    "original": "Amesbury",
+    "type": "人物",
+    "category": "人物",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案",
+    "works": [
+      "The Shadow over Innsmouth"
+    ],
+    "desc": "『インスマスを覆う影』に登場する人物名として言及される。個別の役割は本文上限定的。",
+    "aliases": [
+      "Amesbury",
+      "エイムズベリー"
+    ],
+    "canonicalName": "エイムズベリー",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "pickman",
+    "name": "リチャード・アプトン・ピックマン",
+    "original": "Richard Upton Pickman",
+    "type": "人物",
+    "category": "人物",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案",
+    "works": [
+      "Pickman’s Model",
+      "The Dream-Quest of Unknown Kadath"
+    ],
+    "desc": "怪異を写実的に描く画家。地下世界の食屍鬼と接触したことが示唆される。",
+    "aliases": [
+      "Richard Upton Pickman",
+      "リチャード・アプトン・ピックマン"
+    ],
+    "canonicalName": "リチャード・アプトン・ピックマン",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "erich-zann",
+    "name": "エーリッヒ・ツァン",
+    "original": "Erich Zann",
+    "type": "人物",
+    "category": "人物",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案",
+    "works": [
+      "The Music of Erich Zann"
+    ],
+    "desc": "異様な音楽を奏でる無口なヴィオラ奏者。屋根裏部屋から聞こえる音楽が宇宙的な恐怖と結びつく。",
+    "aliases": [
+      "Erich Zann",
+      "エーリッヒ・ツァン"
+    ],
+    "canonicalName": "エーリッヒ・ツァン",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "asaph-sawyer",
+    "name": "アサフ・ソーヤー",
+    "original": "Asaph Sawyer",
+    "type": "人物",
+    "category": "人物",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案",
+    "works": [
+      "The Curse of Yig"
+    ],
+    "desc": "『The Curse of Yig』に関係する人物。ゼリア・ビショップの原案をラヴクラフトが改稿した作品に登場。",
+    "aliases": [
+      "Asaph Sawyer",
+      "アサフ・ソーヤー"
+    ],
+    "canonicalName": "アサフ・ソーヤー",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "innsmouth-dagon-temple",
+    "name": "ダゴン秘密教団",
+    "original": "Esoteric Order of Dagon",
+    "type": "宗教",
+    "category": "秘密結社・宗教",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案",
+    "works": [
+      "The Shadow over Innsmouth"
+    ],
+    "desc": "インスマスでオベド・マーシュが広めた秘密教団。深きものどもとの協定と海神への崇拝を行う。",
+    "aliases": [
+      "Esoteric Order of Dagon",
+      "ダゴン秘密教団"
+    ],
+    "canonicalName": "ダゴン秘密教団",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "starry-wisdom",
+    "name": "星の智慧派",
+    "original": "Church of Starry Wisdom",
+    "type": "宗教",
+    "category": "秘密結社・宗教",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案",
+    "works": [
+      "The Haunter of the Dark"
+    ],
+    "desc": "プロヴィデンスに存在したとされる宗教団体。輝くトラペゾヘドロンを用いた儀式と結びつく。",
+    "aliases": [
+      "Church of Starry Wisdom",
+      "星の智慧派"
+    ],
+    "canonicalName": "星の智慧派",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "cult-of-cthulhu",
+    "name": "クトゥルフ教団",
+    "original": "Cthulhu Cult",
+    "type": "宗教",
+    "category": "秘密結社・宗教",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案",
+    "works": [
+      "The Call of Cthulhu"
+    ],
+    "desc": "世界各地に散在するクトゥルフ崇拝者のネットワーク。『クトゥルフの呼び声』で調査対象となる。",
+    "aliases": [
+      "Cthulhu Cult",
+      "クトゥルフ教団"
+    ],
+    "canonicalName": "クトゥルフ教団",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "miskatonic-river",
+    "name": "ミスカトニック川",
+    "original": "Miskatonic River",
+    "type": "河川",
+    "category": "地名・河川",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案",
+    "works": [
+      "The Dunwich Horror",
+      "The Shadow over Innsmouth"
+    ],
+    "desc": "マサチューセッツ州の架空の川。アーカムやダンウィッチ周辺の地理を形作る。",
+    "aliases": [
+      "Miskatonic River",
+      "ミスカトニック川"
+    ],
+    "canonicalName": "ミスカトニック川",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "devils-reef",
+    "name": "悪魔礁",
+    "original": "Devil Reef",
+    "type": "海域",
+    "category": "地名・海域",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案",
+    "works": [
+      "The Shadow over Innsmouth"
+    ],
+    "desc": "インスマス沖に位置する危険な岩礁。深きものどもや海底の遺跡と関係する。",
+    "aliases": [
+      "Devil Reef",
+      "悪魔礁"
+    ],
+    "canonicalName": "悪魔礁",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "miskatonic-valley",
+    "name": "ミスカトニック渓谷",
+    "original": "Miskatonic Valley",
+    "type": "地域",
+    "category": "地名・地域",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案",
+    "works": [
+      "The Dunwich Horror",
+      "The Colour out of Space"
+    ],
+    "desc": "アーカム、ダンウィッチなどの架空の町を含むニューイングランドの地域。",
+    "aliases": [
+      "Miskatonic Valley",
+      "ミスカトニック渓谷"
+    ],
+    "canonicalName": "ミスカトニック渓谷",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "kingsport",
+    "name": "キングスポート",
+    "original": "Kingsport",
+    "type": "都市",
+    "category": "地名・都市",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案",
+    "works": [
+      "The Strange High House in the Mist",
+      "The Festival"
+    ],
+    "desc": "マサチューセッツ州沿岸にある架空の古い港町。『霧の高みの不思議な家』などに登場する。",
+    "aliases": [
+      "Kingsport",
+      "キングスポート"
+    ],
+    "canonicalName": "キングスポート",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "dunwich-hills",
+    "name": "ダンウィッチの丘陵",
+    "original": "Dunwich Hills",
+    "type": "地形",
+    "category": "地名・地形",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案",
+    "works": [
+      "The Dunwich Horror"
+    ],
+    "desc": "ダンウィッチ周辺の丘陵地帯。古い農家や異様な儀式の舞台となる。",
+    "aliases": [
+      "Dunwich Hills",
+      "ダンウィッチの丘陵"
+    ],
+    "canonicalName": "ダンウィッチの丘陵",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "sentinel-hill",
+    "name": "センティネル・ヒル",
+    "original": "Sentinel Hill",
+    "type": "地形",
+    "category": "地名・地形",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案",
+    "works": [
+      "The Dunwich Horror"
+    ],
+    "desc": "ダンウィッチを見下ろす丘。ウェイトリー家の儀式や怪異と結びつく。",
+    "aliases": [
+      "Sentinel Hill",
+      "センティネル・ヒル"
+    ],
+    "canonicalName": "センティネル・ヒル",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "old-ones-city",
+    "name": "古のものの都市",
+    "original": "Elder Things City",
+    "type": "遺跡",
+    "category": "建造物・遺跡",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案",
+    "works": [
+      "At the Mountains of Madness"
+    ],
+    "desc": "南極大陸に残された古代都市。巨大な建築群や壁画から地球史以前の文明が描かれる。",
+    "aliases": [
+      "Elder Things City",
+      "古のものの都市"
+    ],
+    "canonicalName": "古のものの都市",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "witch-house",
+    "name": "魔女の家",
+    "original": "Witch House",
+    "type": "建物",
+    "category": "建造物",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案",
+    "works": [
+      "The Dreams in the Witch House"
+    ],
+    "desc": "アーカムのセーラム街にある古い家。非ユークリッド幾何学的な空間と異次元への通路が現れる。",
+    "aliases": [
+      "Witch House",
+      "魔女の家"
+    ],
+    "canonicalName": "魔女の家",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "pickman-tunnel",
+    "name": "ピックマンの地下通路",
+    "original": "Pickman’s Tunnel",
+    "type": "地下空間",
+    "category": "建造物・地下空間",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案",
+    "works": [
+      "Pickman’s Model"
+    ],
+    "desc": "ボストン地下の通路網。ピックマンの絵画と食屍鬼の世界をつなぐ。",
+    "aliases": [
+      "Pickman’s Tunnel",
+      "ピックマンの地下通路"
+    ],
+    "canonicalName": "ピックマンの地下通路",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "black-stone",
+    "name": "黒い石",
+    "original": "Black Stone",
+    "type": "遺物",
+    "category": "遺物・キーアイテム",
+    "origin": "既存伝承の再構成",
+    "originNote": "既存伝承の再構成",
+    "works": [
+      "The Curse of Yig"
+    ],
+    "desc": "『The Curse of Yig』に関係する黒い石。蛇神信仰や古い儀式の痕跡として描かれる。",
+    "aliases": [
+      "Black Stone",
+      "黒い石"
+    ],
+    "canonicalName": "黒い石",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "yellow-sign",
+    "name": "黄の印",
+    "original": "Yellow Sign",
+    "type": "象徴",
+    "category": "記号・象徴",
+    "origin": "既存作品から継承",
+    "originNote": "既存作品から継承",
+    "works": [
+      "The Whisperer in Darkness"
+    ],
+    "desc": "ロバート・W・チェンバース『黄衣の王』に先行する関連概念がある。ラヴクラフト自身の作品では直接的な中心要素としては扱われず、後代の神話体系で結びつきが強まった。",
+    "aliases": [
+      "Yellow Sign",
+      "黄の印"
+    ],
+    "canonicalName": "黄の印",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "king-in-yellow",
+    "name": "黄衣の王",
+    "original": "The King in Yellow",
+    "type": "文学モチーフ",
+    "category": "存在・文学的モチーフ",
+    "origin": "既存作品から継承",
+    "originNote": "既存作品から継承",
+    "works": [
+      "The Whisperer in Darkness"
+    ],
+    "desc": "ロバート・W・チェンバースの連作短編集に由来する存在・戯曲のモチーフ。ラヴクラフトはその影響圏にある名称を参照する。",
+    "aliases": [
+      "The King in Yellow",
+      "黄衣の王"
+    ],
+    "canonicalName": "黄衣の王",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "book-of-azathoth",
+    "name": "アザトースの書",
+    "original": "Book of Azathoth",
+    "type": "禁書",
+    "category": "書物・禁書",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案",
+    "works": [
+      "The Dreams in the Witch House"
+    ],
+    "desc": "『魔女の家の夢』などに関連して言及される書物名。作中での詳細な内容は限定的。",
+    "aliases": [
+      "Book of Azathoth",
+      "アザトースの書"
+    ],
+    "canonicalName": "アザトースの書",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "sussex-manuscript",
+    "name": "サセックス写本",
+    "original": "Sussex Manuscript",
+    "type": "古文書",
+    "category": "書物・古文書",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案",
+    "works": [
+      "The Dunwich Horror"
+    ],
+    "desc": "『ダンウィッチの怪』に登場する禁断の文献。ネクロノミコンの写本・異本の一つとして言及される。",
+    "aliases": [
+      "Sussex Manuscript",
+      "サセックス写本"
+    ],
+    "canonicalName": "サセックス写本",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "de-vermis-mysteriis",
+    "name": "妖蛆の秘密",
+    "original": "De Vermis Mysteriis",
+    "type": "禁書",
+    "category": "書物・禁書",
+    "origin": "他作家から継承",
+    "originNote": "他作家から継承",
+    "works": [
+      "The Haunter of the Dark"
+    ],
+    "desc": "ロバート・ブロックが創作した架空の魔術書。ラヴクラフト作品に登場し、作家間の共有設定となった。",
+    "aliases": [
+      "De Vermis Mysteriis",
+      "妖蛆の秘密"
+    ],
+    "canonicalName": "妖蛆の秘密",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "rlyehian",
+    "name": "ルルイエ語",
+    "original": "R’lyehian",
+    "type": "言語",
+    "category": "言語",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案",
+    "works": [
+      "The Call of Cthulhu"
+    ],
+    "desc": "クトゥルフ教団の詠唱として示される架空言語。短い定型句が知られるが、体系的な文法は原作で確立されていない。",
+    "aliases": [
+      "R’lyehian",
+      "ルルイエ語"
+    ],
+    "canonicalName": "ルルイエ語",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "great-old-ones",
+    "name": "旧支配者",
+    "original": "Great Old Ones",
+    "type": "分類",
+    "category": "存在の分類",
+    "origin": "後代の体系化",
+    "originNote": "後代の体系化",
+    "works": [
+      "The Call of Cthulhu",
+      "The Dunwich Horror"
+    ],
+    "desc": "ラヴクラフトの作品に見られる異星・異次元の存在をまとめる呼称。後代作家・批評家による体系化の影響を受けるため、作品ごとの用法を優先する。",
+    "aliases": [
+      "Great Old Ones",
+      "旧支配者"
+    ],
+    "canonicalName": "旧支配者",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "dreamlands",
+    "name": "ドリームランド",
+    "original": "Dreamlands",
+    "type": "異世界",
+    "category": "異世界・領域",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案",
+    "works": [
+      "The Dream-Quest of Unknown Kadath",
+      "Celephaïs",
+      "The Other Gods"
+    ],
+    "desc": "夢を通じて到達する異世界。都市、海、山岳、地下世界など複数の地域を持つ。",
+    "aliases": [
+      "Dreamlands",
+      "ドリームランド"
+    ],
+    "canonicalName": "ドリームランド",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "plateau-leng",
+    "name": "レン高原",
+    "original": "Plateau of Leng",
+    "type": "地域",
+    "category": "地名・地域",
+    "origin": "既存伝承の再構成",
+    "originNote": "既存伝承の再構成",
+    "works": [
+      "The Dream-Quest of Unknown Kadath",
+      "The Other Gods"
+    ],
+    "desc": "チベットや中央アジアの神秘地理を思わせる架空の高原。ラヴクラフトの夢の物語に登場し、先行する怪奇文学の影響も受ける。",
+    "aliases": [
+      "Plateau of Leng",
+      "レン高原"
+    ],
+    "canonicalName": "レン高原",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "kadath",
+    "name": "カダス",
+    "original": "Kadath",
+    "type": "山岳",
+    "category": "地名・山岳",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案",
+    "works": [
+      "The Dream-Quest of Unknown Kadath"
+    ],
+    "desc": "ドリームランドの北方にあるとされる未知の山。神々の住処を求める旅の目的地。",
+    "aliases": [
+      "Kadath",
+      "カダス"
+    ],
+    "canonicalName": "カダス",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "ulthar",
+    "name": "ウルタール",
+    "original": "Ulthar",
+    "type": "都市",
+    "category": "地名・都市",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案",
+    "works": [
+      "The Cats of Ulthar",
+      "The Dream-Quest of Unknown Kadath"
+    ],
+    "desc": "猫を殺すことが禁じられている町。猫と住民の関係をめぐる伝説が描かれる。",
+    "aliases": [
+      "Ulthar",
+      "ウルタール"
+    ],
+    "canonicalName": "ウルタール",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "celephais-city",
+    "name": "セレファイス",
+    "original": "Celephaïs",
+    "type": "都市",
+    "category": "地名・都市",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案",
+    "works": [
+      "Celephaïs",
+      "The Dream-Quest of Unknown Kadath"
+    ],
+    "desc": "夢の世界にある美しい都市。クラネスが現実世界から夢の世界へ移り住む物語の舞台。",
+    "aliases": [
+      "Celephaïs",
+      "セレファイス"
+    ],
+    "canonicalName": "セレファイス",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "sarnath",
+    "name": "サーナス",
+    "original": "Sarnath",
+    "type": "都市",
+    "category": "地名・都市",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案",
+    "works": [
+      "The Doom That Came to Sarnath"
+    ],
+    "desc": "ムナールの地に栄え、古代都市イブを滅ぼした都市。後に神罰を受ける。",
+    "aliases": [
+      "Sarnath",
+      "サーナス"
+    ],
+    "canonicalName": "サーナス",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "ib",
+    "name": "イブ",
+    "original": "Ib",
+    "type": "都市",
+    "category": "地名・都市",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案",
+    "works": [
+      "The Doom That Came to Sarnath"
+    ],
+    "desc": "ムナールの地に存在した古代都市。奇妙な住民が暮らし、サーナスによって滅ぼされる。",
+    "aliases": [
+      "Ib",
+      "イブ"
+    ],
+    "canonicalName": "イブ",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "leng-monastery",
+    "name": "レン高原の修道院",
+    "original": "Monastery of Leng",
+    "type": "宗教施設",
+    "category": "建造物・宗教施設",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案",
+    "works": [
+      "The Dream-Quest of Unknown Kadath"
+    ],
+    "desc": "レン高原にあるとされる不気味な修道院。ドリームランドの異形の住人と関係する。",
+    "aliases": [
+      "Monastery of Leng",
+      "レン高原の修道院"
+    ],
+    "canonicalName": "レン高原の修道院",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "strange-high-house",
+    "name": "霧の高みの家",
+    "original": "Strange High House",
+    "type": "建物",
+    "category": "建造物",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案",
+    "works": [
+      "The Strange High House in the Mist"
+    ],
+    "desc": "キングスポートの断崖上に建つ奇妙な家。霧と海、異界への接触を象徴する。",
+    "aliases": [
+      "Strange High House",
+      "霧の高みの家"
+    ],
+    "canonicalName": "霧の高みの家",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "great-library-pnakotus",
+    "name": "大図書館パナコタス",
+    "original": "Great Library of Pnakotus",
+    "type": "図書館",
+    "category": "建造物・施設",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案",
+    "works": [
+      "The Shadow out of Time"
+    ],
+    "desc": "イースの大いなる種族が知識を蓄えた古代の図書館。地球史を記録した膨大な資料を保管する。",
+    "aliases": [
+      "Great Library of Pnakotus",
+      "大図書館パナコタス"
+    ],
+    "canonicalName": "大図書館パナコタス",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "black-goat-woods",
+    "name": "森の黒山羊",
+    "original": "Black Goat of the Woods",
+    "type": "神格",
+    "category": "神格・存在",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案",
+    "works": [
+      "The Whisperer in Darkness"
+    ],
+    "desc": "シュブ＝ニグラスを指す異名の一つ。原作中の表現を後代の固定的な姿・設定と混同しない。",
+    "aliases": [
+      "Black Goat of the Woods",
+      "森の黒山羊"
+    ],
+    "canonicalName": "森の黒山羊",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "azathoth-court",
+    "name": "アザトースの宮廷",
+    "original": "Court of Azathoth",
+    "type": "領域",
+    "category": "異界・神話的領域",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案",
+    "works": [
+      "Azathoth"
+    ],
+    "desc": "宇宙の中心にあると描かれる混沌の領域。後代の体系ではアザトースの宮廷として整理される。",
+    "aliases": [
+      "Court of Azathoth",
+      "アザトースの宮廷"
+    ],
+    "canonicalName": "アザトースの宮廷",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "yuggoth",
+    "name": "ユゴス",
+    "original": "Yuggoth",
+    "type": "天体",
+    "category": "天体・地名",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案",
+    "works": [
+      "The Whisperer in Darkness",
+      "Fungi from Yuggoth"
+    ],
+    "desc": "太陽系外縁にあるとされた惑星。冥王星発見後に冥王星と同定されることがあるが、原作の設定と後世の解釈を区別する。",
+    "aliases": [
+      "Yuggoth",
+      "ユゴス"
+    ],
+    "canonicalName": "ユゴス",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "antarctic-city",
+    "name": "南極の古代都市",
+    "original": "Antarctic City",
+    "type": "遺跡",
+    "category": "建造物・遺跡",
+    "origin": "ラヴクラフト創案",
+    "originNote": "ラヴクラフト創案",
+    "works": [
+      "At the Mountains of Madness"
+    ],
+    "desc": "南極探検隊が発見する古代の巨大都市。古のものの文明とショゴスの歴史を示す。",
+    "aliases": [
+      "Antarctic City",
+      "南極の古代都市"
+    ],
+    "canonicalName": "南極の古代都市",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+  },
+  {
+    "id": "witch-cult",
+    "name": "魔女の集会",
+    "original": "Witch Cult",
+    "type": "宗教",
+    "category": "秘密結社・宗教",
+    "origin": "既存伝承の再構成",
+    "originNote": "既存伝承の再構成",
+    "works": [
+      "The Dreams in the Witch House"
+    ],
+    "desc": "ニューイングランドの魔女伝承やセイラムの歴史的記憶を、異次元・宇宙的恐怖と結びつけて再構成したモチーフ。",
+    "aliases": [
+      "Witch Cult",
+      "魔女の集会"
+    ],
+    "canonicalName": "魔女の集会",
+    "source": "https://www.hplovecraft.com/writings/",
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
   }
 ]

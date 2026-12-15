@@ -337,3 +337,7 @@ input,select,button{letter-spacing:inherit}
  .display-setting-row>span{font-size:11px}
  .display-setting-row button{padding:6px 7px;font-size:9px}
 }
+
+/* Provenance classification */
+.provenance-tag{background:var(--surface-2,rgba(120,130,150,.12));border:1px solid var(--line,rgba(120,130,150,.25));white-space:normal;line-height:1.35}
+.entity-card .provenance-tag{display:inline-block;margin:3px 3px 3px 0;font-size:.72rem}
