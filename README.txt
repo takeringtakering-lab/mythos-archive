@@ -62,3 +62,11 @@ Version 2.6 update (2026-12-15)
 - Removed one unrelated historical entry and merged the Wall Street Crash / Great Depression entry.
 - Sorted timeline records by chronological sort key and reordered decade filters from oldest to newest.
 - Timeline entries now use a deterministic chronological order when dates match.
+
+
+【v2.7 固有名詞辞典の整理】
+・分類を10種類の大分類に整理し、細分化しすぎていた書物分類を「書物・文献」に統合。
+・各項目のtypeは個別の具体的な種別として保持し、categoryを一覧・絞り込み用の統一分類に整理。
+・旧分類の不一致でフィルターから漏れていた項目を解消。人物／存在／地名／書物等のグループ判定を統一分類に変更。
+・同一内容の完全重複のみ除去。別の概念を示す項目は統合せず残す。
+・画像読み込みに失敗した場合は画像枠のみ自動で非表示。

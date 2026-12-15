@@ -76,27 +76,27 @@ function renderTimeline(){
 $("#timelineTrack").addEventListener("change",renderTimeline);$("#timelinePeriod").addEventListener("change",renderTimeline);
 let entityGroup="all";
 function inEntityGroup(x,g){
- const t=String(x.type||"");
+ const c=String(x.category||"");
  if(g==="all")return true;
- if(g==="people")return x.category==="人物"||t.includes("人物")||t.includes("作家");
- if(g==="beings")return x.category==="神格・存在"||/種族|生物|人工生命|神格|存在/.test(t);
- if(g==="places")return x.category==="地名・建造物"||/地名|都市|村|建物|遺跡|機関/.test(t);
- if(g==="books")return /魔導書|禁書|文献|古文書|書物/.test(t)||x.category==="魔導書・禁断の文献"||x.category==="書物・キーアイテム";
- if(g==="artifacts")return /キーアイテム|遺物|装置/.test(t)||x.category==="書物・キーアイテム";
- if(g==="organizations")return /組織|宗教|教団|集団|文明|共同体/.test(t);
+ if(g==="people")return c==="人物";
+ if(g==="beings")return c==="神格・存在"||c==="種族・生物";
+ if(g==="places")return c==="地名"||c==="建造物";
+ if(g==="books")return c==="書物・文献";
+ if(g==="artifacts")return c==="遺物・象徴";
+ if(g==="organizations")return c==="組織・信仰";
  return true;
 }
 function openEntityGroup(group){entityGroup=group||"all";$("#entitySearch").value="";$("#entityCategory").value="all";show("entities");renderEntities();}
 function renderEntities(){
  const q=normalizeName($("#entitySearch")?.value||"");
  const cat=$("#entityCategory")?.value||"all";
- const list=entities.filter(x=>(cat==="all"||x.category===cat)&&inEntityGroup(x,entityGroup)&&normalizeName([...entityNames(x),x.type,x.desc,...x.works].join(" ")).includes(q));
+ const list=entities.filter(x=>(cat==="all"||String(x.category||"")===cat)&&inEntityGroup(x,entityGroup)&&normalizeName([...entityNames(x),x.type,x.desc,...(x.works||[])].join(" ")).includes(q));
  $("#entityCount").textContent=`${list.length} 件${entityGroup!=="all"?"（カテゴリー絞り込み）":" / "+entities.length+" 件"}`;
- $("#entityList").innerHTML=list.map(x=>isCompact("entities")?`<button class="entity-card compact-entity" data-entity="${esc(x.id)}"><h3>${esc(x.name)}</h3></button>`:`<button class="entity-card" data-entity="${esc(x.id)}"><span class="tag">${esc(x.category)}</span><span class="tag provenance-tag">${esc(x.origin||"由来要確認")}</span><h3>${esc(x.name)}</h3><div class="original">${esc(x.original)}</div><p>${esc(x.desc.slice(0,92))}…</p><span class="meta">関連作品 ${x.works.length}件</span></button>`).join("")||"<p class='empty-state'>該当する項目はありません。検索語や分類を変えてください。</p>";
+ $("#entityList").innerHTML=list.map(x=>isCompact("entities")?`<button class="entity-card compact-entity" data-entity="${esc(x.id)}"><h3>${esc(x.name)}</h3></button>`:`<button class="entity-card" data-entity="${esc(x.id)}"><span class="tag">${esc(x.category)}</span><span class="tag provenance-tag">${esc(x.origin||"由来要確認")}</span><h3>${esc(x.name)}</h3><div class="original">${esc(x.original)}</div><p>${esc(x.desc.slice(0,92))}…</p><span class="meta">関連作品 ${(x.works||[]).length}件</span></button>`).join("")||"<p class='empty-state'>該当する項目はありません。検索語や分類を変えてください。</p>";
 }
 function entityDetail(id){
  const x=entities.find(e=>e.id===id);if(!x)return;
- $("#entityDetail").innerHTML=`<span class="tag">${esc(x.category)} / ${esc(x.type)}</span><span class="tag provenance-tag">由来：${esc(x.origin||"要確認")}</span><h2>${esc(x.name)}</h2>${x.originNote?`<p class="entity-note">創案・継承の区分：${esc(x.originNote)}</p>`:""}<div class="original large">${esc(x.original)}</div><section class="alias-section"><h3>表記・読み方</h3><div class="alias-primary"><b>標準表記</b><span>${esc(x.canonicalName||x.name)}</span></div>${(x.aliasDetails||[]).length?`<div class="alias-list">${x.aliasDetails.map(a=>`<div class="alias-item"><b>${esc(a.value)}</b><span>${esc(a.kind||"別表記")}</span><small>${esc(a.source||"出典未登録")} — ${esc(a.note||"")}</small></div>`).join("")}</div>`:`<p class="entity-note">現在、確認済みの別表記データはありません。別表記は今後、文献・版情報とともに追加します。</p>`}<p class="entity-note">別表記で検索しても、この項目にたどり着けます。出典未照合の表記は確定情報ではありません。</p></section>${x.image?`<figure class="entity-visual"><img src="${esc(x.image)}" alt="${esc(x.name)}の参考ビジュアル" loading="lazy"><figcaption>${esc(x.imageCredit||"参考画像")} <a href="${esc(x.source)}" target="_blank" rel="noopener">画像・出典情報 ↗</a></figcaption></figure>`:""}<section class="synopsis"><h3>概要</h3><p>${esc(x.desc)}</p></section><h3>登場する作品</h3><div class="entity-work-list">${x.works.map(t=>{const w=works.find(w=>w.originalTitle===t||w.title===t);return w?`<button class="keyword keyword-link" data-id="${esc(w.id)}">${esc(w.title)} ↗</button>`:`<span class="keyword">${esc(t)}</span>`}).join("")}</div><p class="entity-note">※ここに記載した作品名はラヴクラフト本人の作品を対象にしています。図像は原作本文の公式デザインではなく、現代の解釈図を含みます。</p><p><a href="${esc(x.source)}" target="_blank" rel="noopener">参考資料・画像の出典を開く ↗</a></p>`;
+ $("#entityDetail").innerHTML=`<span class="tag">${esc(x.category)} / ${esc(x.type)}</span><span class="tag provenance-tag">由来：${esc(x.origin||"要確認")}</span><h2>${esc(x.name)}</h2>${x.originNote?`<p class="entity-note">創案・継承の区分：${esc(x.originNote)}</p>`:""}<div class="original large">${esc(x.original)}</div><section class="alias-section"><h3>表記・読み方</h3><div class="alias-primary"><b>標準表記</b><span>${esc(x.canonicalName||x.name)}</span></div>${(x.aliasDetails||[]).length?`<div class="alias-list">${x.aliasDetails.map(a=>`<div class="alias-item"><b>${esc(a.value)}</b><span>${esc(a.kind||"別表記")}</span><small>${esc(a.source||"出典未登録")} — ${esc(a.note||"")}</small></div>`).join("")}</div>`:`<p class="entity-note">現在、確認済みの別表記データはありません。別表記は今後、文献・版情報とともに追加します。</p>`}<p class="entity-note">別表記で検索しても、この項目にたどり着けます。出典未照合の表記は確定情報ではありません。</p></section>${x.image?`<figure class="entity-visual"><img src="${esc(x.image)}" alt="${esc(x.name)}の参考ビジュアル" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>${esc(x.imageCredit||"参考画像")} ${x.source?`<a href="${esc(x.source)}" target="_blank" rel="noopener">画像・出典情報 ↗</a>`:""}</figcaption></figure>`:""}<section class="synopsis"><h3>概要</h3><p>${esc(x.desc)}</p></section><h3>登場する作品</h3><div class="entity-work-list">${(x.works||[]).map(t=>{const w=works.find(w=>w.originalTitle===t||w.title===t);return w?`<button class="keyword keyword-link" data-id="${esc(w.id)}">${esc(w.title)} ↗</button>`:`<span class="keyword">${esc(t)}</span>`}).join("")}</div><p class="entity-note">※ここに記載した作品名はラヴクラフト本人の作品を対象にしています。図像は原作本文の公式デザインではなく、現代の解釈図を含みます。</p><p><a href="${esc(x.source)}" target="_blank" rel="noopener">参考資料・画像の出典を開く ↗</a></p>`;
  show("entityDetail");
 }
 $("#entitySearch").addEventListener("input",renderEntities);
