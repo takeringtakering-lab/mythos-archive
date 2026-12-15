@@ -58,7 +58,8 @@
       "translator": "Morishous T.H.E creative",
       "provider": "青空文庫",
       "rights": "翻訳者の著作権・公開条件は作品カードに従う。本文は転載せず、公開元へのリンク。"
-    }
+    },
+    "titleAliases": []
   },
   {
     "id": "fiction-002",
@@ -93,7 +94,8 @@
       "擬古文",
       "サミュエル・ジョンソン",
       "ジェームズ・ボズウェル"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "fiction-003",
@@ -124,7 +126,8 @@
       "ケンタッキー州",
       "地下洞窟",
       "遭難"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "fiction-004",
@@ -155,7 +158,8 @@
       "遠未来",
       "廃墟",
       "文明の滅亡"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "fiction-005",
@@ -190,7 +194,8 @@
       "意識",
       "宇宙的知性",
       "ジョー・スレーター"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "fiction-006",
@@ -231,7 +236,8 @@
       "translator": "大堀 竜太郎",
       "provider": "青空文庫",
       "rights": "翻訳者の著作権・公開条件は作品カードに従う。本文は転載せず、公開元へのリンク。"
-    }
+    },
+    "titleAliases": []
   },
   {
     "id": "fiction-007",
@@ -270,7 +276,8 @@
       "バシル・エルトン",
       "ドリエブ",
       "Dorieb"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "fiction-008",
@@ -307,7 +314,8 @@
       "電話",
       "ランドルフ・カーター",
       "ハーリー・ウォーレン"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "fiction-009",
@@ -346,6 +354,9 @@
       "Sarnath",
       "イブ",
       "Ib"
+    ],
+    "titleAliases": [
+      "サルナスの滅亡"
     ]
   },
   {
@@ -381,7 +392,8 @@
       "猫",
       "報復",
       "Ulthar"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "fiction-011",
@@ -424,7 +436,10 @@
       "translator": "大久保 ゆう",
       "provider": "青空文庫",
       "rights": "翻訳者の著作権・公開条件は作品カードに従う。本文は転載せず、公開元へのリンク。"
-    }
+    },
+    "titleAliases": [
+      "ナイアルラトホテップ"
+    ]
   },
   {
     "id": "fiction-012",
@@ -461,6 +476,9 @@
       "戦争",
       "ナコト写本",
       "Pnakotic Manuscripts"
+    ],
+    "titleAliases": [
+      "北極星"
     ]
   },
   {
@@ -492,6 +510,9 @@
       "地下回廊",
       "爬虫類的種族",
       "古代遺跡"
+    ],
+    "titleAliases": [
+      "無名都市"
     ]
   },
   {
@@ -549,6 +570,9 @@
       "Plateau of Leng",
       "アタル",
       "賢者バルザイ"
+    ],
+    "titleAliases": [
+      "蕃神"
     ]
   },
   {
@@ -596,6 +620,9 @@
       "Cultes des Goules",
       "無名祭祀書",
       "Unaussprechlichen Kulten"
+    ],
+    "titleAliases": [
+      "魔犬"
     ]
   },
   {
@@ -667,7 +694,8 @@
       "George Bennett",
       "ウィリアム・トービー",
       "William Tobey"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "fiction-017",
@@ -702,6 +730,9 @@
       "鼠",
       "一族の秘密",
       "エクハム・プライア"
+    ],
+    "titleAliases": [
+      "壁のなかの鼠"
     ]
   },
   {
@@ -737,6 +768,9 @@
       "古い信仰",
       "ニューイングランド",
       "キングスポート"
+    ],
+    "titleAliases": [
+      "魔宴"
     ]
   },
   {
@@ -772,6 +806,9 @@
       "想像力",
       "怪異",
       "ジョエル・マントン"
+    ],
+    "titleAliases": [
+      "名状しがたいもの"
     ]
   },
   {
@@ -809,7 +846,8 @@
       "第一次世界大戦",
       "カール・ハインリヒ伯爵",
       "Count Karl Heinrich"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "fiction-021",
@@ -844,6 +882,9 @@
       "義足",
       "閉所恐怖",
       "ジョージ・バーチ"
+    ],
+    "titleAliases": [
+      "死体安置所にて"
     ]
   },
   {
@@ -881,7 +922,8 @@
       "疎外",
       "食屍鬼",
       "Ghouls"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "fiction-023",
@@ -914,6 +956,9 @@
       "月夜",
       "土地伝承",
       "開発"
+    ],
+    "titleAliases": [
+      "月の湿原"
     ]
   },
   {
@@ -951,7 +996,8 @@
       "地下儀式",
       "トーマス・F・マローン",
       "ロバート・サイダム"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "fiction-025",
@@ -1004,7 +1050,8 @@
       "translator": "枯葉",
       "provider": "青空文庫",
       "rights": "翻訳者の著作権・公開条件は作品カードに従う。本文は転載せず、公開元へのリンク。"
-    }
+    },
+    "titleAliases": []
   },
   {
     "id": "fiction-026",
@@ -1079,7 +1126,8 @@
       "Castro"
     ],
     "inUniverseSort": 19250323,
-    "inUniverseDate": "1925年3月23日〜4月2日"
+    "inUniverseDate": "1925年3月23日〜4月2日",
+    "titleAliases": []
   },
   {
     "id": "fiction-027",
@@ -1112,7 +1160,8 @@
       "冷却装置",
       "低温",
       "生命維持"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "fiction-028",
@@ -1185,7 +1234,8 @@
       "Carrington Harris",
       "マーシー・デクスター",
       "Mercy Dexter"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "fiction-029",
@@ -1302,7 +1352,10 @@
       "Curtis Whateley"
     ],
     "inUniverseSort": 19280801,
-    "inUniverseDate": "1928年8月"
+    "inUniverseDate": "1928年8月",
+    "titleAliases": [
+      "ダニッチの怪"
+    ]
   },
   {
     "id": "fiction-030",
@@ -1391,7 +1444,8 @@
       "Noyes",
       "デクスター教授",
       "Professor Dexter"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "fiction-031",
@@ -1508,7 +1562,8 @@
       "translator": "The Creative CAT",
       "provider": "青空文庫",
       "rights": "翻訳者の著作権・公開条件は作品カードに従う。本文は転載せず、公開元へのリンク。"
-    }
+    },
+    "titleAliases": []
   },
   {
     "id": "fiction-032",
@@ -1589,7 +1644,10 @@
       "Robert Olmstead"
     ],
     "inUniverseSort": 19270706,
-    "inUniverseDate": "1927年7月6日（物語上の出来事）"
+    "inUniverseDate": "1927年7月6日（物語上の出来事）",
+    "titleAliases": [
+      "インスマウスの影"
+    ]
   },
   {
     "id": "fiction-033",
@@ -1723,7 +1781,8 @@
       "rights": "翻訳者の著作権・公開条件は作品カードに従う。本文は転載せず、公開元へのリンク。"
     },
     "inUniverseSort": 19350603,
-    "inUniverseDate": "1935年6月3日（発掘開始）"
+    "inUniverseDate": "1935年6月3日（発掘開始）",
+    "titleAliases": []
   },
   {
     "id": "fiction-034",
@@ -1782,7 +1841,10 @@
       "translator": "The Creative CAT",
       "provider": "青空文庫",
       "rights": "翻訳者の著作権・公開条件は作品カードに従う。本文は転載せず、公開元へのリンク。"
-    }
+    },
+    "titleAliases": [
+      "闇に蠢くもの"
+    ]
   },
   {
     "id": "added-035",
@@ -1806,7 +1868,8 @@
     "namedEntities": [
       "エーリッヒ・ツァン",
       "Erich Zann"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "added-036",
@@ -1914,7 +1977,8 @@
       "Dr. Bowen",
       "ルーク・フェナー",
       "Luke Fenner"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "added-037",
@@ -1932,7 +1996,8 @@
     "synopsis": "第3巻。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
     "keywords": [
       "第3巻"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "added-038",
@@ -1968,7 +2033,8 @@
       "Ephraim Waite",
       "ダニエル・アップトン",
       "Daniel Upton"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "added-039",
@@ -2004,7 +2070,8 @@
       "Richard Upton Pickman",
       "ピックマンの地下通路",
       "Pickman’s Tunnel"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "added-040",
@@ -2022,7 +2089,8 @@
     "synopsis": "第4巻。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
     "keywords": [
       "第4巻"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "added-041",
@@ -2040,7 +2108,8 @@
     "synopsis": "第4巻。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
     "keywords": [
       "第4巻"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "added-042",
@@ -2058,7 +2127,8 @@
     "synopsis": "第5巻。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
     "keywords": [
       "第5巻"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "added-043",
@@ -2150,7 +2220,8 @@
       "Desrochers",
       "アナスタシア・ヴォレイコ",
       "Anastasia Wolejko"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "added-044",
@@ -2182,7 +2253,8 @@
       "Celephaïs",
       "クラネス王",
       "King Kuranes"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "added-045",
@@ -2210,7 +2282,8 @@
       "Randolph Carter",
       "銀の鍵",
       "Silver Key"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "added-046",
@@ -2238,7 +2311,8 @@
       "Randolph Carter",
       "銀の鍵",
       "Silver Key"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "added-047",
@@ -2346,7 +2420,8 @@
       "Atal",
       "賢者バルザイ",
       "Barzai the Wise"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "added-048",
@@ -2364,7 +2439,8 @@
     "synopsis": "第7巻。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
     "keywords": [
       "第7巻"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "added-049",
@@ -2382,7 +2458,8 @@
     "synopsis": "第7巻。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
     "keywords": [
       "第7巻"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "added-050",
@@ -2400,7 +2477,8 @@
     "synopsis": "第7巻・Winifred V. Jacksonとの共作。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
     "keywords": [
       "第7巻・Winifred V. Jacksonとの共作"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "added-051",
@@ -2418,7 +2496,8 @@
     "synopsis": "第7巻。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
     "keywords": [
       "第7巻"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "added-052",
@@ -2436,7 +2515,8 @@
     "synopsis": "第7巻。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
     "keywords": [
       "第7巻"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "added-053",
@@ -2454,7 +2534,8 @@
     "synopsis": "第7巻。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
     "keywords": [
       "第7巻"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "added-054",
@@ -2472,7 +2553,8 @@
     "synopsis": "第7巻・Harry Houdini名義。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
     "keywords": [
       "第7巻・Harry Houdini名義"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "added-055",
@@ -2500,7 +2582,8 @@
       "Kingsport",
       "霧の高みの家",
       "Strange High House"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "added-056",
@@ -2518,7 +2601,8 @@
     "synopsis": "別巻上・Winifred V. Jackson。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
     "keywords": [
       "別巻上・Winifred V. Jackson"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "added-057",
@@ -2536,7 +2620,8 @@
     "synopsis": "別巻上・S. H. Green。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
     "keywords": [
       "別巻上・S. H. Green"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "added-058",
@@ -2554,7 +2639,8 @@
     "synopsis": "別巻上・C. M. Eddy Jr.。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
     "keywords": [
       "別巻上・C. M. Eddy Jr."
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "added-059",
@@ -2572,7 +2658,8 @@
     "synopsis": "別巻上・C. M. Eddy Jr.。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
     "keywords": [
       "別巻上・C. M. Eddy Jr."
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "added-060",
@@ -2590,7 +2677,8 @@
     "synopsis": "別巻上・C. M. Eddy Jr.。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
     "keywords": [
       "別巻上・C. M. Eddy Jr."
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "added-061",
@@ -2608,7 +2696,8 @@
     "synopsis": "別巻上・C. M. Eddy Jr.。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
     "keywords": [
       "別巻上・C. M. Eddy Jr."
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "added-062",
@@ -2626,7 +2715,8 @@
     "synopsis": "別巻上・W. B. Talman。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
     "keywords": [
       "別巻上・W. B. Talman"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "added-063",
@@ -2644,7 +2734,8 @@
     "synopsis": "別巻上・A. de Castro。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
     "keywords": [
       "別巻上・A. de Castro"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "added-064",
@@ -2676,7 +2767,8 @@
       "Asaph Sawyer",
       "黒い石",
       "Black Stone"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "added-065",
@@ -2694,7 +2786,8 @@
     "synopsis": "別巻上・A. de Castro。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
     "keywords": [
       "別巻上・A. de Castro"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "added-066",
@@ -2712,7 +2805,8 @@
     "synopsis": "別巻上・Zealia Bishop。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
     "keywords": [
       "別巻上・Zealia Bishop"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "added-067",
@@ -2730,7 +2824,8 @@
     "synopsis": "別巻上・H. S. Whitehead。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
     "keywords": [
       "別巻上・H. S. Whitehead"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "added-068",
@@ -2748,7 +2843,8 @@
     "synopsis": "別巻下・Hazel Heald。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
     "keywords": [
       "別巻下・Hazel Heald"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "added-069",
@@ -2766,7 +2862,8 @@
     "synopsis": "別巻下・Hazel Heald。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
     "keywords": [
       "別巻下・Hazel Heald"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "added-070",
@@ -2784,7 +2881,8 @@
     "synopsis": "別巻下・Hazel Heald。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
     "keywords": [
       "別巻下・Hazel Heald"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "added-071",
@@ -2808,7 +2906,8 @@
     "namedEntities": [
       "ガタノソア",
       "Ghatanothoa"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "added-072",
@@ -2826,7 +2925,8 @@
     "synopsis": "別巻下・Hazel Heald。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
     "keywords": [
       "別巻下・Hazel Heald"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "added-073",
@@ -2844,7 +2944,8 @@
     "synopsis": "別巻下・Duane W. Rimel。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
     "keywords": [
       "別巻下・Duane W. Rimel"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "added-074",
@@ -2862,6 +2963,9 @@
     "synopsis": "別巻下・R. H. Barlow。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
     "keywords": [
       "別巻下・R. H. Barlow"
+    ],
+    "titleAliases": [
+      "夜の海"
     ]
   },
   {
@@ -2880,7 +2984,8 @@
     "synopsis": "別巻下・Duane W. Rimel。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
     "keywords": [
       "別巻下・Duane W. Rimel"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "added-076",
@@ -2898,7 +3003,8 @@
     "synopsis": "別巻下・William Lumley。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
     "keywords": [
       "別巻下・William Lumley"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "added-077",
@@ -2916,7 +3022,8 @@
     "synopsis": "別巻下・Kenneth Sterling。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
     "keywords": [
       "別巻下・Kenneth Sterling"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "added-078",
@@ -2934,7 +3041,8 @@
     "synopsis": "初期作品。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
     "keywords": [
       "初期作品"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "added-079",
@@ -2952,7 +3060,8 @@
     "synopsis": "補完。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
     "keywords": [
       "補完"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "added-080",
@@ -2970,7 +3079,8 @@
     "synopsis": "補完。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
     "keywords": [
       "補完"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "added-081",
@@ -2988,7 +3098,8 @@
     "synopsis": "補完。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
     "keywords": [
       "補完"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "added-082",
@@ -3006,7 +3117,8 @@
     "synopsis": "補完。詳細な作品内容は、原文および校訂版と照合したうえで追記予定。",
     "keywords": [
       "補完"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "added-083",
@@ -3042,7 +3154,8 @@
       "Azathoth",
       "アザトースの宮廷",
       "Court of Azathoth"
-    ]
+    ],
+    "titleAliases": []
   },
   {
     "id": "essay-001",
@@ -3066,6 +3179,101 @@
       "translator": "The Creative CAT",
       "provider": "青空文庫",
       "rights": "翻訳者の著作権・公開条件は作品カードに従う。本文は転載せず、公開元へのリンク。"
-    }
+    },
+    "titleAliases": []
+  },
+  {
+    "id": "added-086",
+    "category": "小説・物語",
+    "title": "恐ろしい老人",
+    "originalTitle": "The Terrible Old Man",
+    "composition": "1920年1月28日",
+    "firstPublication": "1921年7月",
+    "venue": "The Tryout, vol. 7, no. 4",
+    "form": "短編",
+    "summary": "ニューイングランドの港町キングスポートに暮らす、名も知られぬ老船長。彼の屋敷には奇妙な石や小瓶があり、住民たちは老人を恐れて近づこうとしない。財産を狙った三人の強盗は、その噂を迷信と考えて屋敷に押し入る。短い物語のなかに、海の記憶と土地に根付いた不穏な伝承が凝縮されている。",
+    "synopsis": "ニューイングランドの港町キングスポートに暮らす、名も知られぬ老船長。彼の屋敷には奇妙な石や小瓶があり、住民たちは老人を恐れて近づこうとしない。財産を狙った三人の強盗は、その噂を迷信と考えて屋敷に押し入る。短い物語のなかに、海の記憶と土地に根付いた不穏な伝承が凝縮されている。",
+    "verification": "H. P. Lovecraft Archiveの作品ページで作品名・初出を確認。",
+    "source": "H. P. Lovecraft Archive — The Terrible Old Man",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/tom.aspx",
+    "keywords": [
+      "恐ろしい老人",
+      "The Terrible Old Man",
+      "キングスポート",
+      "Angelo Ricci",
+      "Joe Czanek",
+      "Manuel Silva"
+    ],
+    "namedEntities": [
+      "恐ろしい老人",
+      "The Terrible Old Man",
+      "キングスポート",
+      "Angelo Ricci",
+      "Joe Czanek",
+      "Manuel Silva"
+    ],
+    "summaryType": "原作内容に基づく作品紹介",
+    "keywordType": "人物・地名・存在・物品・主題の索引語",
+    "titleAliases": []
+  },
+  {
+    "id": "added-087",
+    "category": "小説・物語",
+    "title": "フアン・ロメロの変容",
+    "originalTitle": "The Transition of Juan Romero",
+    "composition": "1919年9月16日",
+    "firstPublication": "1944年",
+    "venue": "Marginalia",
+    "form": "短編",
+    "summary": "鉱山で働く語り手は、同僚フアン・ロメロの奇妙な行動と、地中から響く異様な音に遭遇する。夢と現実の境界が崩れる初期の怪奇譚。",
+    "synopsis": "鉱山で働く語り手は、同僚フアン・ロメロの奇妙な行動と、地中から響く異様な音に遭遇する。夢と現実の境界が崩れる初期の怪奇譚。",
+    "verification": "作品目録を起点に収録。詳細書誌・共作関係は要個別照合。",
+    "source": "H. P. Lovecraft Archive — Fiction catalogue",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/default.aspx",
+    "keywords": [],
+    "namedEntities": [],
+    "summaryType": "概要紹介",
+    "keywordType": "人物・地名・存在・物品・主題の索引語",
+    "titleAliases": []
+  },
+  {
+    "id": "added-088",
+    "category": "小説・物語",
+    "title": "通り",
+    "originalTitle": "The Street",
+    "composition": "1919年頃",
+    "firstPublication": "1920年12月",
+    "venue": "Wolverine",
+    "form": "短編",
+    "summary": "ある通りの歴史を、植民地時代から近代まで遡って描く寓意的な物語。街路そのものが記憶と意志を持つかのように描かれ、社会の変化と暴力が怪異として表現される。",
+    "synopsis": "ある通りの歴史を、植民地時代から近代まで遡って描く寓意的な物語。街路そのものが記憶と意志を持つかのように描かれ、社会の変化と暴力が怪異として表現される。",
+    "verification": "作品目録を起点に収録。詳細書誌・共作関係は要個別照合。",
+    "source": "H. P. Lovecraft Archive — Fiction catalogue",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/default.aspx",
+    "keywords": [],
+    "namedEntities": [],
+    "summaryType": "概要紹介",
+    "keywordType": "人物・地名・存在・物品・主題の索引語",
+    "titleAliases": []
+  },
+  {
+    "id": "added-089",
+    "category": "小説・物語",
+    "title": "詩と神々",
+    "originalTitle": "Poetry and the Gods",
+    "composition": "1919年頃",
+    "firstPublication": "1920年9月",
+    "venue": "United Amateur",
+    "form": "共同作",
+    "summary": "夢のなかで詩と神々の世界に導かれる女性を描く散文作品。アンナ・ヘレン・クロフツとの共作として扱い、ラヴクラフト単独作と区別する。",
+    "synopsis": "夢のなかで詩と神々の世界に導かれる女性を描く散文作品。アンナ・ヘレン・クロフツとの共作として扱い、ラヴクラフト単独作と区別する。",
+    "verification": "作品目録を起点に収録。詳細書誌・共作関係は要個別照合。",
+    "source": "H. P. Lovecraft Archive — Fiction catalogue",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/default.aspx",
+    "keywords": [],
+    "namedEntities": [],
+    "summaryType": "概要紹介",
+    "keywordType": "人物・地名・存在・物品・主題の索引語",
+    "titleAliases": []
   }
 ]

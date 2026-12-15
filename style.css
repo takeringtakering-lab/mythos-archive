@@ -465,3 +465,136 @@ body.has-global-back:before{content:"";position:fixed;z-index:59;top:0;left:0;ri
 :root[data-mood="eldritch"] a{ text-decoration-color:rgba(180,91,110,.55);text-underline-offset:3px }
 /* preserve readable text and touch targets in every mood */
 :root[data-mood="gothic"] button,:root[data-mood="eldritch"] button{letter-spacing:inherit}
+
+/* v2.26: contrast-first light theme across every decorative mood */
+:root[data-theme="light"]{
+ --bg:#f6f3ec;--panel:#fffdf8;--panel2:#eee9df;--paper:#24221e;--ink:#292722;
+ --muted:#5e594f;--line:#c9c1b3;--gold:#65491f;--red:#8a3437;
+ color-scheme:light;
+}
+:root[data-theme="light"] body,
+:root[data-theme="light"] .record-card,
+:root[data-theme="light"] .record-row,
+:root[data-theme="light"] .detail-card,
+:root[data-theme="light"] .prose,
+:root[data-theme="light"] .book-card,
+:root[data-theme="light"] .entity-card,
+:root[data-theme="light"] .timeline-event,
+:root[data-theme="light"] .gallery-item,
+:root[data-theme="light"] .reading-section,
+:root[data-theme="light"] .settings-panel,
+:root[data-theme="light"] .settings-fab,
+:root[data-theme="light"] .global-back{color:var(--ink)}
+:root[data-theme="light"] .hero h1,
+:root[data-theme="light"] .section-head h2,
+:root[data-theme="light"] .record-card h3,
+:root[data-theme="light"] .record-row h3,
+:root[data-theme="light"] .detail-card h2,
+:root[data-theme="light"] .detail-card h3,
+:root[data-theme="light"] .prose h3,
+:root[data-theme="light"] .book-card h3,
+:root[data-theme="light"] .book-card h4,
+:root[data-theme="light"] .entity-card h3,
+:root[data-theme="light"] .timeline-event h4,
+:root[data-theme="light"] .home-welcome h2,
+:root[data-theme="light"] .home-category-title,
+:root[data-theme="light"] .gallery-item figcaption b,
+:root[data-theme="light"] .reading-section h3{color:#24221e!important}
+:root[data-theme="light"] .hero p,
+:root[data-theme="light"] .intro,
+:root[data-theme="light"] .muted,
+:root[data-theme="light"] .record-card p,
+:root[data-theme="light"] .record-row p,
+:root[data-theme="light"] .detail-card p,
+:root[data-theme="light"] .prose p,
+:root[data-theme="light"] .book-meta,
+:root[data-theme="light"] .book-appendices,
+:root[data-theme="light"] .entity-card p,
+:root[data-theme="light"] .timeline-event p,
+:root[data-theme="light"] .gallery-item figcaption span,
+:root[data-theme="light"] .reading-meta,
+:root[data-theme="light"] .reading-source,
+:root[data-theme="light"] .settings-note{color:#514c43!important}
+:root[data-theme="light"] .original,
+:root[data-theme="light"] .tag,
+:root[data-theme="light"] .keyword,
+:root[data-theme="light"] .book-work-link,
+:root[data-theme="light"] .book-card-foot a,
+:root[data-theme="light"] .gallery-item figcaption a,
+:root[data-theme="light"] .gallery-source a,
+:root[data-theme="light"] .detail-card a,
+:root[data-theme="light"] .prose a{color:#60451f!important}
+:root[data-theme="light"] .tag,
+:root[data-theme="light"] .keyword,
+:root[data-theme="light"] .mini-keywords span,
+:root[data-theme="light"] .book-work-link,
+:root[data-theme="light"] .book-volume-mark{border-color:#8b744f}
+:root[data-theme="light"] input,
+:root[data-theme="light"] select,
+:root[data-theme="light"] textarea{background:#fffdf8;color:#292722;border-color:#aaa08e}
+:root[data-theme="light"] input::placeholder{color:#696257}
+:root[data-theme="light"] .choice-row button.selected{background:#70542b!important;color:#fff!important;border-color:#70542b!important}
+:root[data-theme="light"] .read-button{background:#70542b;color:#fff!important}
+:root[data-theme="light"] .feature{background:linear-gradient(145deg,#fffdf8,#eee9df);color:#292722}
+:root[data-theme="light"] .feature small,:root[data-theme="light"] .home-category small{color:#514c43}
+:root[data-theme="light"] .sidebar{background:#eee9df;border-color:#c9c1b3}
+:root[data-theme="light"] .nav{color:#514c43}
+:root[data-theme="light"] .nav.active,:root[data-theme="light"] .nav:hover{background:#e1d9ca;color:#24221e}
+:root[data-theme="light"] .settings-panel .settings-title{background:#fffdf8;color:#24221e}
+:root[data-theme="light"] .settings-fab,:root[data-theme="light"] .global-back{background:#fffdf8;color:#513b1c;border-color:#8b744f}
+
+/* Keep Gothic identity while making the parchment variant genuinely light. */
+:root[data-theme="light"][data-mood="gothic"]{
+ --bg:#f2ecdd;--panel:#fffaf0;--panel2:#e9dfca;--paper:#241f18;--ink:#29231b;
+ --muted:#5b5142;--line:#9d8966;--gold:#674719;--serif:"Palatino Linotype","Book Antiqua","Yu Mincho",serif;
+}
+:root[data-theme="light"][data-mood="gothic"] body{background-color:var(--bg);background-image:radial-gradient(ellipse at 50% 0%,rgba(132,94,39,.10),transparent 55%),repeating-linear-gradient(90deg,transparent 0 79px,rgba(100,72,31,.035) 80px)}
+:root[data-theme="light"][data-mood="gothic"] .topbar,
+:root[data-theme="light"][data-mood="gothic"] .sidebar{background:#e9dfca;border-color:#8b744f}
+:root[data-theme="light"][data-mood="gothic"] .record-card,
+:root[data-theme="light"][data-mood="gothic"] .record-row,
+:root[data-theme="light"][data-mood="gothic"] .detail-card,
+:root[data-theme="light"][data-mood="gothic"] .prose,
+:root[data-theme="light"][data-mood="gothic"] .feature,
+:root[data-theme="light"][data-mood="gothic"] .stats,
+:root[data-theme="light"][data-mood="gothic"] .home-essay,
+:root[data-theme="light"][data-mood="gothic"] .home-share-install,
+:root[data-theme="light"][data-mood="gothic"] .book-card,
+:root[data-theme="light"][data-mood="gothic"] .entity-card{background-color:#fffaf0!important;background-image:linear-gradient(145deg,rgba(142,112,64,.055),transparent 55%);border-color:#806744!important;color:#29231b}
+:root[data-theme="light"][data-mood="gothic"] .hero:before,:root[data-theme="light"][data-mood="gothic"] .hero:after{background:var(--bg)}
+:root[data-theme="light"][data-mood="gothic"] .settings-panel,:root[data-theme="light"][data-mood="gothic"] .settings-fab,:root[data-theme="light"][data-mood="gothic"] .global-back{background:#fffaf0!important;color:#29231b;border-color:#806744!important}
+
+/* Eldritch uses an abyssal palette in dark mode and an ink-on-parchment palette in light mode. */
+:root[data-theme="light"][data-mood="eldritch"]{
+ --bg:#eee9e3;--panel:#fffaf6;--panel2:#e9dedb;--paper:#241d20;--ink:#2b2225;
+ --muted:#5d4e52;--line:#b99da3;--gold:#713344;--red:#852d43;
+ --serif:Georgia,"Yu Mincho",serif;
+}
+:root[data-theme="light"][data-mood="eldritch"] body{background-color:var(--bg);background-image:radial-gradient(ellipse at 50% 12%,rgba(124,39,62,.08),transparent 58%),radial-gradient(ellipse at 5% 80%,rgba(20,72,75,.06),transparent 38%),repeating-linear-gradient(0deg,transparent 0 5px,rgba(100,35,55,.018) 6px)}
+:root[data-theme="light"][data-mood="eldritch"] .topbar,:root[data-theme="light"][data-mood="eldritch"] .sidebar{background:#e9dedb;border-color:#a77e89}
+:root[data-theme="light"][data-mood="eldritch"] .record-card,
+:root[data-theme="light"][data-mood="eldritch"] .record-row,
+:root[data-theme="light"][data-mood="eldritch"] .detail-card,
+:root[data-theme="light"][data-mood="eldritch"] .prose,
+:root[data-theme="light"][data-mood="eldritch"] .feature,
+:root[data-theme="light"][data-mood="eldritch"] .stats,
+:root[data-theme="light"][data-mood="eldritch"] .home-essay,
+:root[data-theme="light"][data-mood="eldritch"] .home-share-install,
+:root[data-theme="light"][data-mood="eldritch"] .book-card,
+:root[data-theme="light"][data-mood="eldritch"] .entity-card,
+:root[data-theme="light"][data-mood="eldritch"] .timeline-event{background:linear-gradient(135deg,#fffaf6,#f0e5e3 75%)!important;border-color:#a56d7b!important;border-left-color:#87384d!important;box-shadow:inset 0 0 22px rgba(111,30,51,.045)!important;color:#2b2225}
+:root[data-theme="light"][data-mood="eldritch"] .hero h1,:root[data-theme="light"][data-mood="eldritch"] .home-welcome h2,:root[data-theme="light"][data-mood="eldritch"] .section-head h2,:root[data-theme="light"][data-mood="eldritch"] .detail-card h2{color:#352027!important;text-shadow:0 1px 0 #fff,0 0 8px rgba(153,43,65,.10)}
+:root[data-theme="light"][data-mood="eldritch"] .tag,:root[data-theme="light"][data-mood="eldritch"] .keyword,:root[data-theme="light"][data-mood="eldritch"] .mini-keywords span{color:#713344!important;border-color:#a56d7b;background:rgba(125,40,65,.06)}
+:root[data-theme="light"][data-mood="eldritch"] .settings-panel,:root[data-theme="light"][data-mood="eldritch"] .settings-fab,:root[data-theme="light"][data-mood="eldritch"] .global-back{background:#fffaf6!important;color:#352027;border-color:#a56d7b!important}
+:root[data-theme="light"][data-mood="eldritch"] .hero:after{color:#713344;text-shadow:none}
+
+.book-work-unlinked{color:var(--muted)}
+.book-work-link{font-weight:600;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.book-work-link:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:2px}
+.book-contents li,.book-appendices li{line-height:1.8}
+
+/* 作品タイトルの別題・異表記：読みやすさを保った補助表示 */
+.title-aliases{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 9px;margin:8px 0 16px;padding:10px 12px;border-left:2px solid var(--gold);background:var(--panel2);color:var(--muted);font-size:12px;line-height:1.8}
+.title-aliases b{color:var(--ink);font-weight:700}
+.title-aliases span{color:var(--ink);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+:root[data-theme="light"] .title-aliases{color:var(--ink);background:var(--panel2)}

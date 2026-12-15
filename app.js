@@ -20,7 +20,8 @@ function updateGlobalBack(){
  const b=$("#globalBack");if(!b)return;
  const sub=["entityDetail","reader","detail"].includes(view);
  const hasSearch=Boolean(String(query||"").trim());
- b.hidden=!(hasSearch||(sub&&viewHistory.length));
+ const fromBookContents=view==="works" && viewHistory.length>0 && viewHistory[viewHistory.length-1].view==="books" && Boolean(openWorkId);
+ b.hidden=!(hasSearch||(sub&&viewHistory.length)||fromBookContents);
  document.body.classList.toggle("has-global-back",!b.hidden);
  b.textContent="← 一覧へ戻る";
  b.setAttribute("aria-label",b.textContent);
@@ -70,8 +71,8 @@ function render(){let featured=works.filter(w=>["The Call of Cthulhu","The Dunwi
 function filter(){
  const q=normalizeName(query);
  const matchedEntities=query?entities.filter(x=>entityNames(x).some(n=>normalizeName(n).includes(q))||normalizeName([x.desc,...(x.works||[])].join(" ")).includes(q)):[];
- const directWorks=works.filter(w=>(formFilter==="all"||w.form===formFilter)&&normalizeName([w.title,w.originalTitle,w.composition,w.firstPublication,w.venue,w.summary,...(w.keywords||[])].join(" ")).includes(q));
- const relatedWorks=matchedEntities.flatMap(x=>(x.works||[]).map(t=>works.find(w=>w.originalTitle===t||w.title===t)).filter(Boolean));
+ const directWorks=works.filter(w=>(formFilter==="all"||w.form===formFilter)&&normalizeName([w.title,w.originalTitle,...(w.titleAliases||[]),w.composition,w.firstPublication,w.venue,w.summary,...(w.keywords||[])].join(" ")).includes(q));
+ const relatedWorks=matchedEntities.flatMap(x=>(x.works||[]).map(t=>resolveBookWork(t)).filter(Boolean));
  const list=[...new Map([...directWorks,...relatedWorks].filter(w=>formFilter==="all"||w.form===formFilter).map(w=>[w.id,w])).values()];
  $("#count").textContent=`${list.length} / ${works.length} 件`;
  const er=$("#globalEntityResults");
@@ -94,17 +95,57 @@ function linkifyText(value){
  while((m=re.exec(raw))!==null){out+=esc(raw.slice(last,m.index));const hit=unique.find(x=>x.name.toLocaleLowerCase()===m[0].toLocaleLowerCase());out+=hit?`<button type="button" class="inline-keyword" data-entity="${esc(hit.id)}" title="${esc(hit.title)}の辞典項目を開く">${esc(m[0])}</button>`:esc(m[0]);last=m.index+m[0].length;}
  return out+esc(raw.slice(last));
 }
-function workDetailMarkup(w){return `<div class="detail-heading"><span class="tag">${esc(w.form)}</span><h2>${esc(w.title)}</h2><div class="original large">${esc(w.originalTitle)}</div></div>${w.inUniverseDate?`<div class="in-universe-date"><b>作中時間：</b>${esc(w.inUniverseDate)}</div>`:""}<section class="synopsis"><h3>あらすじ・作品概要</h3><p>${linkifyText(w.summary)}</p>${readings[w.id]?`<button class="read-button archive-reading-button" data-read-id="${esc(w.id)}">全文を読む →</button>`:""}${w.freeReading?`<a class="read-button synopsis-reading" href="${esc(w.freeReading.url)}" target="_blank" rel="noopener">全文を読む →</a><span class="reading-meta">青空文庫 ／ 翻訳：${esc(w.freeReading.translator)}　<a href="${esc(w.freeReading.catalog)}" target="_blank" rel="noopener">書誌情報 ↗</a></span>`:""}</section>${bookBadgesForWork(w)}${(w.keywords||[]).length?`<section class="keyword-section"><h3>関連する人物・固有名詞</h3><div class="keyword-list">${(w.keywords||[]).map(keywordMarkup).join("")}</div></section>`:""}<div class="detail-meta compact-detail-meta"><div><span>執筆時期</span><b>${esc(w.composition)}</b></div><div><span>初出</span><b>${esc(w.firstPublication)}</b></div><div><span>掲載誌・刊行物</span><b>${esc(w.venue)}</b></div><div><span>形式</span><b>${esc(w.form)}</b></div></div>`;}
+function workDetailMarkup(w){return `<div class="detail-heading"><span class="tag">${esc(w.form)}</span><h2>${esc(w.title)}</h2><div class="original large">${esc(w.originalTitle)}</div></div>${(w.titleAliases||[]).length?`<div class="title-aliases"><b>別題・異表記：</b>${(w.titleAliases||[]).map(a=>`<span>${esc(a)}</span>`).join("、")}</div>`:""}${w.inUniverseDate?`<div class="in-universe-date"><b>作中時間：</b>${esc(w.inUniverseDate)}</div>`:""}<section class="synopsis"><h3>あらすじ・作品概要</h3><p>${linkifyText(w.summary)}</p>${readings[w.id]?`<button class="read-button archive-reading-button" data-read-id="${esc(w.id)}">全文を読む →</button>`:""}${w.freeReading?`<a class="read-button synopsis-reading" href="${esc(w.freeReading.url)}" target="_blank" rel="noopener">全文を読む →</a><span class="reading-meta">青空文庫 ／ 翻訳：${esc(w.freeReading.translator)}　<a href="${esc(w.freeReading.catalog)}" target="_blank" rel="noopener">書誌情報 ↗</a></span>`:""}</section>${bookBadgesForWork(w)}${(w.keywords||[]).length?`<section class="keyword-section"><h3>関連する人物・固有名詞</h3><div class="keyword-list">${(w.keywords||[]).map(keywordMarkup).join("")}</div></section>`:""}<div class="detail-meta compact-detail-meta"><div><span>執筆時期</span><b>${esc(w.composition)}</b></div><div><span>初出</span><b>${esc(w.firstPublication)}</b></div><div><span>掲載誌・刊行物</span><b>${esc(w.venue)}</b></div><div><span>形式</span><b>${esc(w.form)}</b></div></div>`;}
 function detail(id){if(view!=="works")show("works");if(openWorkId===id){openWorkId=null;}else{openWorkId=id;}filter();/* 展開時にスクロール位置を動かさず、＋／−ボタンを含む一覧位置を保つ */}
 function openReading(id){const r=readings[id];if(!r)return;if(view!=="reader")viewHistory.push(captureView());activeReadingId=id;lastView=view;document.querySelectorAll(".view").forEach(x=>x.hidden=true);$("#readerView").hidden=false;document.querySelectorAll(".nav").forEach(x=>x.classList.remove("active"));$("#readerContent").innerHTML=`<header class="reader-heading"><span class="tag">${esc(r.status)}</span><h1>${esc(r.title)}</h1><div class="original large">${esc(r.originalTitle)}</div><p class="reader-credit">翻訳：${esc(r.translator)}</p></header><div class="reader-body">${r.paragraphs.map(p=>`<p>${linkifyText(p)}</p>`).join("")}</div>${r.notes?.length?`<aside class="reader-notes"><h2>訳注</h2><ol>${r.notes.map(n=>`<li>${esc(n)}</li>`).join("")}</ol></aside>`:""}<footer class="reader-source">底本：<a href="${esc(r.sourceUrl)}" target="_blank" rel="noopener">${esc(r.source)} ↗</a><br>本訳は原文からの独自試訳です。既刊翻訳は使用していません。</footer>`;window.scrollTo(0,0);view="reader";updateGlobalBack();}
+const bookTitleAliases={
+ "インスマウスの影":"インスマスの影",
+ "壁のなかの鼠":"壁の中の鼠",
+ "死体安置所にて":"地下納骨所にて",
+ "闇に蠢くもの":"闇をさまようもの",
+ "無名都市":"名状しがたき都",
+ "ナイアルラトホテップ":"ナイアーラトテップ",
+ "魔犬":"猟犬",
+ "魔宴":"祝祭",
+ "ダニッチの怪":"ダンウィッチの怪",
+ "蕃神":"他の神々",
+ "名状しがたいもの":"名状しがたきもの",
+ "サルナスの滅亡":"サーナスの滅亡",
+ "北極星":"極星",
+ "月の湿原":"月の沼",
+ "夜の海":"すべての海が"
+};
+function workTitleNames(w){return [w.title,w.originalTitle,...(w.titleAliases||[])].filter(Boolean);}
+function resolveBookWork(title){
+ const needle=normalizeName(title);
+ return works.find(w=>workTitleNames(w).some(name=>normalizeName(name)===needle)) ||
+        works.find(w=>workTitleNames(w).some(name=>normalizeName(name).includes(needle)||needle.includes(normalizeName(name)))) || null;
+}
+function openWorkFromBook(id){
+ const w=works.find(item=>item.id===id);if(!w)return;
+ viewHistory.push(captureView());
+ query="";if($("#search"))$("#search").value="";
+ formFilter="all";if($("#form"))$("#form").value="all";
+ openWorkId=w.id;
+ show("works",{skipHistory:true});
+ filter();updateGlobalBack();
+ requestAnimationFrame(()=>requestAnimationFrame(()=>{
+  const target=[...document.querySelectorAll("#catalogue [data-id]")].find(el=>el.dataset.id===w.id);
+  if(target){target.scrollIntoView({behavior:"smooth",block:"start"});target.focus?.({preventScroll:true});}
+ }));
+}
+function bookContentItem(title){
+ const w=resolveBookWork(title);
+ return `<li>${w?`<button type="button" class="book-work-link" data-book-work-id="${esc(w.id)}" aria-label="${esc(title)}の作品詳細を開く">${esc(title)} ↗</button>`:`<span class="book-work-unlinked" title="作品書誌に対応する詳細データがありません">${esc(title)}</span>`}</li>`;
+}
 function renderBooks(){
  const q=normalizeName($("#bookSearch")?.value||"");
- const list=books.filter(b=>normalizeName([b.volume,b.translator,b.isbn,...b.contents,...(b.appendices||[])].join(" ")).includes(q));
+ const list=books.filter(b=>normalizeName([b.volume,b.translator,b.isbn,...b.contents,...b.contents.map(t=>{const w=resolveBookWork(t);return w?workTitleNames(w):[]}).flat(),...(b.appendices||[])].join(" ")).includes(q));
  $("#bookCount").textContent=`${list.length} / ${books.length}冊`;
- $("#bookList").innerHTML=list.map(b=>isCompact("books")?`<button class="book-card compact-book" data-book-volume="${esc(b.volume)}"><h3>${esc(b.series)} ${esc(b.volume)}</h3></button>`:`<article class="book-card"><div class="book-card-head"><div><span class="tag">${esc(b.imprint)}</span><h3>${esc(b.series)} ${esc(b.volume)}</h3><div class="original">${esc(b.translator)} 訳</div></div><span class="book-volume-mark">${esc(b.label)}</span></div><div class="book-meta">ISBN ${esc(b.isbn)}　／　初版 ${esc(b.firstPublication)}</div><h4>収録作品</h4><ol class="book-contents">${b.contents.map(t=>{const w=works.find(w=>w.title===t);return `<li>${w?`<button class="book-work-link" data-id="${esc(w.id)}">${esc(t)} ↗</button>`:esc(t)}</li>`}).join("")}</ol>${b.appendices?.length?`<div class="book-appendices"><b>資料・付録</b><ul>${b.appendices.map(t=>`<li>${esc(t)}</li>`).join("")}</ul></div>`:""}<div class="book-card-foot"><span>${esc(b.status)}</span><a href="${esc(b.url)}" target="_blank" rel="noopener">出版社の書籍情報 ↗</a></div></article>`).join("")||"<p class='muted'>該当する巻はありません。</p>";
+ $("#bookList").innerHTML=list.map(b=>isCompact("books")?`<button class="book-card compact-book" data-book-volume="${esc(b.volume)}"><h3>${esc(b.series)} ${esc(b.volume)}</h3></button>`:`<article class="book-card"><div class="book-card-head"><div><span class="tag">${esc(b.imprint)}</span><h3>${esc(b.series)} ${esc(b.volume)}</h3><div class="original">${esc(b.translator)} 訳</div></div><span class="book-volume-mark">${esc(b.label)}</span></div><div class="book-meta">ISBN ${esc(b.isbn)}　／　初版 ${esc(b.firstPublication)}</div><h4>収録作品</h4><ol class="book-contents">${b.contents.map(bookContentItem).join("")}</ol>${b.appendices?.length?`<div class="book-appendices"><b>資料・付録</b><ul>${b.appendices.map(t=>{const m=t.match(/^初期作品（(.+)）$/);if(m){return m[1].split(/[／/]/).map(x=>x.trim()).map(bookContentItem).join("");}return `<li>${esc(t)}</li>`}).join("")}</ul></div>`:""}<div class="book-card-foot"><span>${esc(b.status)}</span><a href="${esc(b.url)}" target="_blank" rel="noopener">出版社の書籍情報 ↗</a></div></article>`).join("")||"<p class='muted'>該当する巻はありません。</p>";
 }
 $("#bookSearch")?.addEventListener("input",renderBooks);
-function bookBadgesForWork(w){const matches=books.filter(b=>b.contents.some(t=>t===w.title));if(!matches.length)return "";return `<section class="work-volume-links"><h3>創元推理文庫での収録</h3>${matches.map(b=>`<button class="keyword keyword-link" data-go="books">${esc(b.series)} ${esc(b.volume)} ↗</button>`).join(" ")}</section>`;}
+function bookBadgesForWork(w){const matches=books.filter(b=>b.contents.some(t=>resolveBookWork(t)?.id===w.id));if(!matches.length)return "";return `<section class="work-volume-links"><h3>創元推理文庫での収録</h3>${matches.map(b=>`<button class="keyword keyword-link" data-go="books">${esc(b.series)} ${esc(b.volume)} ↗</button>`).join(" ")}</section>`;}
 function populateTimelinePeriods(){
  const sel=$("#timelinePeriod");if(!sel)return;
  const decades=[...new Set(timelineEvents.map(e=>Math.floor((Number(e.year)||0)/10)*10).filter(Boolean))].sort((a,b)=>a-b);
@@ -159,7 +200,7 @@ function openWorkFromEntity(id){
 
 function entityDetail(id){
  const x=entities.find(e=>e.id===id);if(!x)return;
- $("#entityDetail").innerHTML=`<span class="tag">${esc(x.category)} / ${esc(x.type)}</span><span class="tag provenance-tag">由来：${esc(x.origin||"要確認")}</span><h2>${esc(x.name)}</h2>${x.originNote?`<p class="entity-note">創案・継承の区分：${esc(x.originNote)}</p>`:""}<div class="original large">${esc(x.original)}</div><section class="alias-section"><h3>表記・読み方</h3><div class="alias-primary"><b>標準表記</b><span>${esc(x.canonicalName||x.name)}</span></div>${(x.aliasDetails||[]).length?`<div class="alias-list">${x.aliasDetails.map(a=>`<div class="alias-item"><b>${esc(a.value)}</b><span>${esc(a.kind||"別表記")}</span><small>${esc(a.source||"出典未登録")} — ${esc(a.note||"")}</small></div>`).join("")}</div>`:`<p class="entity-note">現在、確認済みの別表記データはありません。別表記は今後、文献・版情報とともに追加します。</p>`}<p class="entity-note">別表記で検索しても、この項目にたどり着けます。出典未照合の表記は確定情報ではありません。</p></section>${x.image?`<figure class="entity-visual"><img src="${esc(x.image)}" alt="${esc(x.name)}の参考ビジュアル" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>${esc(x.imageCredit||"参考画像")} ${x.source?`<a href="${esc(x.source)}" target="_blank" rel="noopener">画像・出典情報 ↗</a>`:""}</figcaption></figure>`:""}<section class="synopsis"><h3>概要</h3><p>${linkifyText(x.desc)}</p></section><h3>登場する作品</h3><div class="entity-work-list">${(x.works||[]).map(t=>{const w=works.find(w=>w.originalTitle===t||w.title===t);return w?`<button class="entity-work-link" type="button" data-work-id="${esc(w.id)}"><span class="entity-work-title">${esc(w.title)}</span><span class="entity-work-original">${esc(w.originalTitle)}</span><span class="entity-work-action">この作品を開く ↗</span></button>`:`<span class="keyword">${esc(t)}</span>`}).join("")}</div><p class="entity-note">※ここに記載した作品名はラヴクラフト本人の作品を対象にしています。図像は原作本文の公式デザインではなく、現代の解釈図を含みます。</p><p><a href="${esc(x.source)}" target="_blank" rel="noopener">参考資料・画像の出典を開く ↗</a></p>`;
+ $("#entityDetail").innerHTML=`<span class="tag">${esc(x.category)} / ${esc(x.type)}</span><span class="tag provenance-tag">由来：${esc(x.origin||"要確認")}</span><h2>${esc(x.name)}</h2>${x.originNote?`<p class="entity-note">創案・継承の区分：${esc(x.originNote)}</p>`:""}<div class="original large">${esc(x.original)}</div><section class="alias-section"><h3>表記・読み方</h3><div class="alias-primary"><b>標準表記</b><span>${esc(x.canonicalName||x.name)}</span></div>${(x.aliasDetails||[]).length?`<div class="alias-list">${x.aliasDetails.map(a=>`<div class="alias-item"><b>${esc(a.value)}</b><span>${esc(a.kind||"別表記")}</span><small>${esc(a.source||"出典未登録")} — ${esc(a.note||"")}</small></div>`).join("")}</div>`:`<p class="entity-note">現在、確認済みの別表記データはありません。別表記は今後、文献・版情報とともに追加します。</p>`}<p class="entity-note">別表記で検索しても、この項目にたどり着けます。出典未照合の表記は確定情報ではありません。</p></section>${x.image?`<figure class="entity-visual"><img src="${esc(x.image)}" alt="${esc(x.name)}の参考ビジュアル" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>${esc(x.imageCredit||"参考画像")} ${x.source?`<a href="${esc(x.source)}" target="_blank" rel="noopener">画像・出典情報 ↗</a>`:""}</figcaption></figure>`:""}<section class="synopsis"><h3>概要</h3><p>${linkifyText(x.desc)}</p></section><h3>登場する作品</h3><div class="entity-work-list">${(x.works||[]).map(t=>{const w=resolveBookWork(t);return w?`<button class="entity-work-link" type="button" data-work-id="${esc(w.id)}"><span class="entity-work-title">${esc(w.title)}</span><span class="entity-work-original">${esc(w.originalTitle)}</span><span class="entity-work-action">この作品を開く ↗</span></button>`:`<span class="keyword">${esc(t)}</span>`}).join("")}</div><p class="entity-note">※ここに記載した作品名はラヴクラフト本人の作品を対象にしています。図像は原作本文の公式デザインではなく、現代の解釈図を含みます。</p><p><a href="${esc(x.source)}" target="_blank" rel="noopener">参考資料・画像の出典を開く ↗</a></p>`;
  show("entityDetail");
 }
 $("#entitySearch").addEventListener("input",renderEntities);
@@ -227,6 +268,7 @@ applySettings();
 function isCompact(key){return localStorage.getItem("ma-display-"+key)==="compact";}
 function updateDisplayButtons(){document.querySelectorAll("[data-display]").forEach(b=>{const compact=isCompact(b.dataset.display);const selected=b.dataset.displayMode?b.dataset.displayMode===(compact?"compact":"detail"):compact;b.classList.toggle("selected",selected);b.setAttribute("aria-pressed",String(selected));});}
 document.addEventListener("click",e=>{const b=e.target.closest("[data-display]");if(!b)return;const key=b.dataset.display;localStorage.setItem("ma-display-"+key,b.dataset.displayMode||(isCompact(key)?"detail":"compact"));if(key==="works")filter();if(key==="timeline")renderTimeline();if(key==="books")renderBooks();if(key==="entities")renderEntities();updateDisplayButtons();});
+document.addEventListener("click",e=>{const b=e.target.closest("[data-book-work-id]");if(!b)return;openWorkFromBook(b.dataset.bookWorkId);});
 document.addEventListener("click",e=>{const b=e.target.closest("[data-book-volume]");if(!b)return;const volume=b.dataset.bookVolume;const item=books.find(x=>x.volume===volume);if(item){localStorage.setItem("ma-display-books","detail");renderBooks();}});
 updateDisplayButtons();
 document.body.classList.add("home-active");
