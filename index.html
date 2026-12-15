@@ -16,7 +16,7 @@
 </section>
 <button id="globalBack" class="global-back" type="button" hidden>← 一覧に戻る</button>
 <button id="settingsToggle" class="settings-fab" aria-label="表示設定" aria-expanded="false">⚙ 表示設定</button>
-<div class="shell"><aside class="sidebar"><div class="side-label">ARCHIVE MENU</div><button class="nav active" data-view="home">⌂ <span>ホーム</span></button><button class="nav" data-view="works">▤ <span>作品書誌</span></button><button class="nav" data-view="timeline">⌛ <span>年表</span></button><button class="nav" data-view="books">▣ <span>収録巻検索</span></button><button class="nav" data-view="entities">◇ <span>固有名詞辞典</span></button><div class="side-note">収録方針<br>ラヴクラフト本人の著作を中心に記録。共同作・改稿・代作は区別し、後世の神話設定は混在させません。</div><div class="side-foot">PRIVATE RESEARCH ARCHIVE<br>VERSION 2.16</div></aside>
+<div class="shell"><aside class="sidebar"><div class="side-label">ARCHIVE MENU</div><button class="nav active" data-view="home">⌂ <span>ホーム</span></button><button class="nav" data-view="works">▤ <span>作品書誌</span></button><button class="nav" data-view="timeline">⌛ <span>年表</span></button><button class="nav" data-view="books">▣ <span>収録巻検索</span></button><button class="nav" data-view="entities">◇ <span>固有名詞辞典</span></button><div class="side-note">収録方針<br>ラヴクラフト本人の著作を中心に記録。共同作・改稿・代作は区別し、後世の神話設定は混在させません。</div><div class="side-foot">PRIVATE RESEARCH ARCHIVE<br>VERSION 2.18</div></aside>
 <main><section class="hero"><div class="eyebrow">A BIBLIOGRAPHY OF H. P. LOVECRAFT</div><h1>ラヴクラフト総合アーカイブ</h1><p>作品・人物・神話・文献・歴史をつなぎ、知りたい情報へすぐにアクセスする。</p><form id="archiveSearchForm" class="search-wrap"><span>⌕</span><input id="search" type="search" placeholder="作品名・原題・固有名詞・別表記で検索…"><button type="submit" class="search-submit">検索</button></form></section>
 <section id="homeView" class="view">
 <section class="home-share-install home-quick-actions" aria-label="共有とアプリ登録"><div class="home-action-copy"><div class="eyebrow">ACCESS & INSTALL</div><h3>アーカイブを共有・アプリに登録</h3><p>URLを共有したり、ホーム画面に追加してアプリのように利用できます。</p><div class="home-url-row"><input id="shareUrl" type="url" readonly value="https://takeringtakering-lab.github.io/mythos-archive/" aria-label="共有用URL"><button id="copyShareUrl" type="button">URLをコピー</button></div><div class="home-action-buttons"><button id="shareArchive" type="button">共有する</button><button id="installArchive" type="button" class="primary-action">アプリとして登録</button></div><p id="homeActionStatus" class="home-action-status" aria-live="polite"></p></div></section>
@@ -41,6 +41,40 @@
 <figure><a href="https://commons.wikimedia.org/wiki/File:H._P._Lovecraft_Portrait,_June_1934.png" target="_blank" rel="noopener"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/H._P._Lovecraft_Portrait,_June_1934.png" alt="1934年6月のラヴクラフト｜同時期のポートレート" loading="lazy"></a><figcaption><b>1934年6月</b><span>同時期のポートレート</span></figcaption></figure>
 <figure><a href="https://commons.wikimedia.org/wiki/File:H.P._Lovecraft_standing_in_the_doorway_of_his_house.jpg" target="_blank" rel="noopener"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/H.P._Lovecraft_standing_in_the_doorway_of_his_house.jpg" alt="1935年頃のラヴクラフト｜自宅の戸口に立つラヴクラフト" loading="lazy"></a><figcaption><b>1935年頃</b><span>自宅の戸口に立つラヴクラフト</span></figcaption></figure>
 </div><p class="gallery-source">写真資料：<a href="https://commons.wikimedia.org/wiki/Category:Portraits_of_H._P._Lovecraft" target="_blank" rel="noopener">Wikimedia Commons 写真一覧</a> ／ <a href="https://www.hplovecraft.com/life/gallery.aspx" target="_blank" rel="noopener">H. P. Lovecraft Archive 写真ギャラリー</a></p></section>
+<section class="home-notes-section" aria-labelledby="lovecraftNotesHeading">
+  <details class="lovecraft-notes-accordion">
+    <summary><span class="notes-summary-copy"><span class="eyebrow">FROM THE NOTEBOOKS</span><strong id="lovecraftNotesHeading">ラヴクラフトが実際に残したメモ</strong><small>創作の断片、夢の記録、怪奇小説の構想・執筆論</small></span><span class="notes-toggle-mark" aria-hidden="true"></span></summary>
+    <div class="lovecraft-notes-content">
+      <p class="notes-intro">以下は、ラヴクラフトの手帳をもとに死後1938年に刊行された『The Notes &amp; Commonplace Book』などに記録されたメモの一部です。完成した短編ではなく、物語の種やイメージを書き留めた断片も含まれます。日本語は内容を紹介するための要約訳です。</p>
+      <div class="notes-period"><h3>1919年｜初期の着想</h3><ul>
+        <li><b>日光を恐れるデモフォン</b><p>太陽が差すと震え上がるデモフォン――「闇を愛する者」を無知になぞらえた着想。</p></li>
+        <li><b>カノープスの下に暮らす人々</b><p>星カノープスが毎夜昇る土地の住人は、いつも陽気で悲しみを知らない。</p></li>
+        <li><b>高所から落ちる夢</b><p>墜落する夢を見た男が、目覚めると高所から落ちたかのような姿で床に倒れている怪奇譚。</p></li>
+        <li><b>彫刻された手</b><p>彫像、あるいは人工の手が、その創造主の首を絞める。</p></li>
+        <li><b>空を飛び都市を見下ろす夢</b><p>都市の上空を飛ぶ夢の記録。後に『セレファイス』へ結びつく着想として注記されている。</p></li>
+      </ul></div>
+      <div class="notes-period"><h3>1920〜1921年｜怪奇譚の種</h3><ul>
+        <li><b>時計が三時を打つまでの時間</b><p>最初の音が鳴ってから時計が時を告げるまでの、わずかな間に起こる出来事を扱う構想。</p></li>
+        <li><b>暗闇に響くおぞましい音</b><p>姿の見えない何かを、音だけで感じさせる短い着想。</p></li>
+        <li><b>死者の身体が約束を果たす</b><p>宿敵との約束を交わした男は死ぬ。しかし、その身体は約束の場所へやって来る。</p></li>
+        <li><b>壁紙に浮かぶ不吉な形</b><p>壁紙のひび割れが不吉な形を作り、それを見た男が恐怖に取りつかれる構想。『壁の中の鼠』への関連が注記されている。</p></li>
+      </ul></div>
+      <div class="notes-period"><h3>1924〜1934年｜後年の構想</h3><ul>
+        <li><b>過去へ届く思念</b><p>百五十年前の不可解な事件が、現代の人物の強烈な郷愁によって物理的に引き起こされるという時間をめぐる構想。</p></li>
+        <li><b>夢が別の次元に世界を作る</b><p>一人の夢想家の夢が、物質性を帯びた奇妙な異界を生み、別の夢想家がそこへ迷い込む。</p></li>
+        <li><b>窓の外に広がる死んだ都市</b><p>窓の外を見ると、都市も世界も暗く死に絶えている、あるいは見慣れぬ姿に変わっている。</p></li>
+        <li><b>見えない物質でできた惑星</b><p>目に見えない物質から成る惑星という、宇宙的な着想。</p></li>
+      </ul></div>
+      <div class="notes-period"><h3>メモから見える創作方法</h3><ul>
+        <li><b>物語は出来事の順序で設計する</b><p>語られる順ではなく、実際に起こる順に筋書きを組み立て、必要に応じて語りの順序を別に設計する。</p></li>
+        <li><b>奇怪な着想を捨てずに記録する</b><p>夢やイメージがすぐに物語にならなくても書き留め、時間をかけて筋書きへ育てる。</p></li>
+        <li><b>怪奇小説を構成する五要素</b><p>根底にある恐怖、恐怖がもたらす影響、その現れ方、恐怖への反応、特定の状況における具体的な結果。</p></li>
+      </ul></div>
+      <p class="notes-caveat">※掲載内容は原資料の一部を選んだ紹介です。メモの年代は原資料に記載された区分に従い、個々の日付が確認できないものは年単位で示しています。</p>
+      <div class="notes-source-links"><a href="https://en.wikisource.org/wiki/The_Notes_%26_Commonplace_Book" target="_blank" rel="noopener">原資料の全文（Wikisource）</a><a href="https://commons.wikimedia.org/wiki/File:Notes_and_Commonplace_Book.pdf" target="_blank" rel="noopener">1938年版のスキャン（Wikimedia Commons）</a><a href="https://www.hplovecraft.com/writings/texts/essays/nwwf.aspx" target="_blank" rel="noopener">「怪奇小説を書くための覚書」本文</a></div>
+    </div>
+  </details>
+</section>
 <div class="home-essay-grid">
 <article class="home-essay"><div class="eyebrow">BIOGRAPHY</div><h3>プロヴィデンスに生きた作家</h3><p>1890年、ロードアイランド州プロヴィデンスに生まれる。幼少期から古典文学や天文学に親しみ、若くして自作の物語や詩を書き始めた。生涯の大半をニューイングランドで過ごし、故郷の街並み・古い家屋・土地の歴史を創作の重要な源泉とした。</p><p>1924年にソニア・グリーンと結婚しニューヨークで暮らすが、生活は長く続かず、1926年にプロヴィデンスへ戻る。晩年の作品群は、この帰郷後の時期に多く生み出された。</p></article>
 <article class="home-essay"><div class="eyebrow">COSMICISM</div><h3>宇宙的恐怖という思想</h3><p>人間を宇宙の中心とみなさず、人類の価値や理解力が、広大で無関心な宇宙の前では取るに足らないものかもしれない、という感覚が作品の核にある。恐怖の源は、怪物そのものだけでなく、人間の尺度や常識が通用しない事実を知ることにある。</p><p>神話的存在は、善悪を裁く神というより、人間の理解を超えた自然・宇宙の力として描かれることが多い。</p></article>

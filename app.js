@@ -16,7 +16,14 @@ async function init(){
  try{renderBooks();}catch(e){$("#bookList").innerHTML="<p class='load-error'>収録巻一覧の表示に失敗しました。</p>";console.error(e);}
 }
 function captureView(){return {view,scrollY:window.scrollY,query,formFilter,openWorkId,entitySearch:$("#entitySearch")?.value||"",entityCategory:$("#entityCategory")?.value||"all",entityGroup,sort:$("#sort")?.value||"publication"};}
-function updateGlobalBack(){const b=$("#globalBack");if(!b)return;const sub=["entityDetail","reader","detail"].includes(view);b.hidden=!(sub&&viewHistory.length);}
+function updateGlobalBack(){
+ const b=$("#globalBack");if(!b)return;
+ const sub=["entityDetail","reader","detail"].includes(view);
+ const hasSearch=Boolean(String(query||"").trim());
+ b.hidden=!(hasSearch||(sub&&viewHistory.length));
+ b.textContent=hasSearch?"← 検索を解除して一覧に戻る":"← 一覧に戻る";
+ b.setAttribute("aria-label",b.textContent);
+}
 function show(v,opts={}){
  if(v!==view&&!opts.skipHistory&&!restoringView)viewHistory.push(captureView());
  view=v;document.body.classList.toggle("home-active",v==="home");
@@ -38,6 +45,17 @@ function backToPrevious(){
  show(state.view,{skipHistory:true});
  requestAnimationFrame(()=>window.scrollTo(0,state.scrollY||0));
  restoringView=false;updateGlobalBack();
+}
+function returnToSearchBase(){
+ // 検索から詳細へ進んでいる場合は、まず検索結果の一覧状態へ戻す。
+ if(["entityDetail","reader","detail"].includes(view)&&viewHistory.length)backToPrevious();
+ // その後、検索語を解除して元のタブの全一覧を表示する。
+ query="";if($("#search"))$("#search").value="";
+ openWorkId=null;
+ if(view!=="works")show("works",{skipHistory:true});
+ filter();
+ requestAnimationFrame(()=>window.scrollTo({top:0,left:0,behavior:"smooth"}));
+ updateGlobalBack();
 }
 function esc(s=""){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
 function card(w){return `<button class="record-card" data-id="${w.id}"><span class="tag">${esc(w.form)}</span><h3>${esc(w.title)}${(readings[w.id]||w.freeReading)?` <span class="fulltext-badge">全文読書可</span>`:""}</h3><div class="original">${esc(w.originalTitle)}</div><p>${linkifyText(w.summary)}</p><span class="meta">執筆 ${esc(w.composition)}　/　初出 ${esc(w.firstPublication)}</span></button>`;}
@@ -166,7 +184,7 @@ function applySettings(){
  applySiteTextScale();
  filter();
 }
-$("#globalBack").onclick=backToPrevious;
+$("#globalBack").onclick=()=>{if(String(query||"").trim())returnToSearchBase();else backToPrevious();};
 $("#settingsToggle").onclick=()=>{const panel=$("#settingsPanel");panel.hidden=!panel.hidden;$("#settingsToggle").setAttribute("aria-expanded",String(!panel.hidden));};
 $("#settingsClose").onclick=()=>{$("#settingsPanel").hidden=true;$("#settingsToggle").setAttribute("aria-expanded","false");};
 function bindChoiceGroup(id,selector,key){
