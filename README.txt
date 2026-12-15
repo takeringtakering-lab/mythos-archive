@@ -55,3 +55,10 @@ v2.4 更新内容
 
 【v2.5 情報拡充】
 固有名詞辞典に神格・種族・人物・宗教組織・地名・建造物・禁書・言語などを追加。各項目に「ラヴクラフト創案」「既存伝承の再構成」「他作家から継承」「共同創作・改稿」「後代の体系化」等の由来区分を追加。年表には作品の執筆・初出記録を追加し、作品書誌フィルターを追加。由来区分は個別の作品本文・書誌に基づく暫定整理で、曖昧なものは要確認と表示。
+
+
+Version 2.6 update (2026-12-15)
+- Removed duplicate timeline entries and merged repeated descriptions.
+- Removed one unrelated historical entry and merged the Wall Street Crash / Great Depression entry.
+- Sorted timeline records by chronological sort key and reordered decade filters from oldest to newest.
+- Timeline entries now use a deterministic chronological order when dates match.

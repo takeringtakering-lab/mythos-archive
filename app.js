@@ -12,7 +12,7 @@ async function init(){
  $("#total").textContent=works.length;$("#entityTotal").textContent=entities.length;$("#timelineTotal").textContent=timelineEvents.length;
  try{render();}catch(e){$("#catalogue").innerHTML="<p class='load-error'>作品一覧の表示に失敗しました。ページを再読み込みしてください。</p>";console.error(e);}
  try{renderEntities();}catch(e){$("#entityList").innerHTML="<p class='load-error'>固有名詞一覧の表示に失敗しました。</p>";console.error(e);}
- try{renderTimeline();}catch(e){$("#timelineList").innerHTML="<p class='load-error'>年表の表示に失敗しました。</p>";console.error(e);}
+ try{populateTimelinePeriods();renderTimeline();}catch(e){$("#timelineList").innerHTML="<p class='load-error'>年表の表示に失敗しました。</p>";console.error(e);}
  try{renderBooks();}catch(e){$("#bookList").innerHTML="<p class='load-error'>収録巻一覧の表示に失敗しました。</p>";console.error(e);}
 }
 function show(v){
@@ -59,11 +59,18 @@ function renderBooks(){
 }
 $("#bookSearch")?.addEventListener("input",renderBooks);
 function bookBadgesForWork(w){const matches=books.filter(b=>b.contents.some(t=>t===w.title));if(!matches.length)return "";return `<section class="work-volume-links"><h3>創元推理文庫での収録</h3>${matches.map(b=>`<button class="keyword keyword-link" data-go="books">${esc(b.series)} ${esc(b.volume)} ↗</button>`).join(" ")}</section>`;}
+function populateTimelinePeriods(){
+ const sel=$("#timelinePeriod");if(!sel)return;
+ const decades=[...new Set(timelineEvents.map(e=>Math.floor((Number(e.year)||0)/10)*10).filter(Boolean))].sort((a,b)=>a-b);
+ const current=sel.value||"all";
+ sel.innerHTML='<option value="all">すべての年代</option>'+decades.map(d=>`<option value="${d}">${d}年代</option>`).join("");
+ sel.value=decades.includes(Number(current))?current:"all";
+}
 function renderTimeline(){
  const track=$("#timelineTrack")?.value||"all";const period=$("#timelinePeriod")?.value||"all";
- const list=timelineEvents.filter(e=>(track==="all"||e.track===track)&&(period==="all"||String(Math.floor(Number(e.year)/10)*10)===period)).sort((a,b)=>a.sort-b.sort);
+ const list=timelineEvents.filter(e=>(track==="all"||e.track===track)&&(period==="all"||String(Math.floor(Number(e.year)/10)*10)===period)).sort((a,b)=>(Number(a.sort)||99999999)-(Number(b.sort)||99999999)||String(a.date||"").localeCompare(String(b.date||""),"ja")||String(a.title||"").localeCompare(String(b.title||""),"ja"));
  $("#timelineCount").textContent=`${list.length}件`;
- const groups=[...new Set(list.map(e=>e.year))];
+ const groups=[...new Set(list.map(e=>e.year))].sort((a,b)=>Number(a)-Number(b));
  $("#timelineList").innerHTML=groups.map(y=>`<section class="timeline-year"><div class="timeline-year-label">${esc(y)}</div><div class="timeline-events">${list.filter(e=>e.year===y).map(e=>{const w=e.work?works.find(w=>w.originalTitle===e.work):null;return isCompact("timeline")?`<article class="timeline-event compact-event ${e.track}"><time>${esc(e.date)}</time><h4>${esc(e.title)}</h4></article>`:`<article class="timeline-event ${e.track}"><div class="timeline-event-head"><span class="timeline-kind">${e.track==="fiction"?"作品内時間":e.track==="people"?"人物の生涯":e.track==="literary"?"作品書誌":"現実の歴史"}</span><time>${esc(e.date)}</time></div><h4>${esc(e.title)}</h4>${e.description?`<p>${esc(e.description)}</p>`:""}<div class="timeline-event-foot"><span>${esc(e.precision||"")}</span>${w?`<button class="keyword keyword-link" data-id="${esc(w.id)}">関連作品：${esc(w.title)} ↗</button>`:""}<a href="${esc(e.source)}" target="_blank" rel="noopener">出典 ↗</a></div></article>`}).join("")}</div></section>`).join("")||"<p class='muted'>該当する出来事はありません。</p>";
 }
 $("#timelineTrack").addEventListener("change",renderTimeline);$("#timelinePeriod").addEventListener("change",renderTimeline);
