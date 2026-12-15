@@ -1,11 +1,11 @@
-let works=[];let entities=[];let timelineEvents=[];let books=[];let readings={};let activeReadingId=null;let view="home",lastView="works",query="",formFilter="all",openWorkId=null;let viewHistory=[];let restoringView=false;
+let works=[];let entities=[];let timelineEvents=[];let books=[];let readings={};let maps=[];let activeReadingId=null;let view="home",lastView="works",query="",formFilter="all",openWorkId=null;let viewHistory=[];let restoringView=false;
 const $=s=>document.querySelector(s);
 async function init(){
  const status=document.createElement("p");status.className="load-state";status.textContent="アーカイブの資料を読み込んでいます…";document.querySelector("main").prepend(status);
  try{
-  const files=["works.json","entities.json","timeline.json","books.json","readings.json"];
+  const files=["works.json","entities.json","timeline.json","books.json","readings.json","maps.json"];
   const responses=await Promise.all(files.map(f=>fetch("./"+f,{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(f+" の読み込みに失敗");return r.json();})));
-  [works,entities,timelineEvents,books,readings]=responses;
+  [works,entities,timelineEvents,books,readings,maps]=responses;
   if(!Array.isArray(works)||!Array.isArray(entities)||!Array.isArray(timelineEvents)||!Array.isArray(books))throw new Error("データ形式が正しくありません");
   status.remove();
  }catch(e){status.className="load-error";status.textContent="資料を読み込めませんでした。通信状態を確認し、ページを再読み込みしてください。";console.error(e);return;}
@@ -70,15 +70,44 @@ function sortData(a){let mode=$("#sort").value;return [...a].sort((x,y)=>mode===
 function render(){let featured=works.filter(w=>["The Call of Cthulhu","The Dunwich Horror","At the Mountains of Madness","The Shadow over Innsmouth"].includes(w.originalTitle));$("#featured").innerHTML=featured.map(card).join("");filter();}
 function filter(){
  const q=normalizeName(query);
- const matchedEntities=query?entities.filter(x=>entityNames(x).some(n=>normalizeName(n).includes(q))||normalizeName([x.desc,...(x.works||[])].join(" ")).includes(q)):[];
- const directWorks=works.filter(w=>(formFilter==="all"||w.form===formFilter)&&normalizeName([w.title,w.originalTitle,...(w.titleAliases||[]),w.composition,w.firstPublication,w.venue,w.summary,...(w.keywords||[])].join(" ")).includes(q));
+ const matchedEntities=query?entities.filter(x=>entityMatchScore(x,q)>0).sort((a,b)=>entityMatchScore(b,q)-entityMatchScore(a,q)||String(a.name).localeCompare(String(b.name),"ja")):[];
+ const directWorks=works.filter(w=>(formFilter==="all"||w.form===formFilter)&&(!q||workMatchScore(w,q)>0));
  const relatedWorks=matchedEntities.flatMap(x=>(x.works||[]).map(t=>resolveBookWork(t)).filter(Boolean));
- const list=[...new Map([...directWorks,...relatedWorks].filter(w=>formFilter==="all"||w.form===formFilter).map(w=>[w.id,w])).values()];
+ const byId=new Map();
+ for(const w of [...directWorks,...relatedWorks]){if(formFilter!=="all"&&w.form!==formFilter)continue;const prev=byId.get(w.id);const score=workMatchScore(w,q);if(!prev||score>prev.score)byId.set(w.id,{w,score});}
+ const list=q?[...byId.values()].sort((a,b)=>b.score-a.score||String(a.w.firstPublication).localeCompare(String(b.w.firstPublication))).map(x=>x.w):sortData([...byId.values()].map(x=>x.w));
  $("#count").textContent=`${list.length} / ${works.length} 件`;
  const er=$("#globalEntityResults");
  er.hidden=!matchedEntities.length;
- er.innerHTML=matchedEntities.length?`<div class="global-entity-heading">固有名詞の検索結果 <span>${matchedEntities.length}件</span></div>`+matchedEntities.map(x=>`<button class="entity-card" data-entity="${esc(x.id)}"><span class="tag">${esc(x.category)}</span><h3>${esc(x.canonicalName||x.name)}</h3><div class="original">${esc(x.original)}</div><p>検索語「${esc(query)}」に一致する別表記・関連語があります</p><span class="meta">固有名詞の詳細を開く ↗</span></button>`).join(""):"";
- $("#catalogue").innerHTML=sortData(list).map(row).join("")||"<p class='empty-state'>該当する作品はありません。形式や検索語を変えてください。</p>";
+ er.innerHTML=matchedEntities.length?`<div class="global-entity-heading">固有名詞の検索結果 <span>${matchedEntities.length}件</span></div>`+matchedEntities.map(x=>`<button class="entity-card" data-entity="${esc(x.id)}"><span class="tag">${esc(x.category)}</span><h3>${esc(x.canonicalName||x.name)}</h3><div class="original">${esc(x.original)}</div><p>${entityMatchLabel(x,q)}</p><span class="meta">固有名詞の詳細を開く ↗</span></button>`).join(""):"";
+ $("#catalogue").innerHTML=list.map(row).join("")||"<p class='empty-state'>該当する作品はありません。形式や検索語を変えてください。</p>";
+}
+function matchScore(names,q){
+ if(!q)return 0;
+ const vals=(names||[]).filter(Boolean).map(normalizeName);
+ if(vals.some(v=>v===q))return 1000;
+ if(vals.some(v=>v.startsWith(q)))return 700;
+ if(vals.some(v=>v.includes(q)))return 500;
+ return 0;
+}
+function entityMatchScore(x,q){
+ const names=entityNames(x);
+ const nameScore=matchScore(names,q);
+ if(nameScore)return nameScore;
+ const detail=normalizeName([x.type,x.desc,...(x.works||[])].join(" "));
+ return detail.includes(q)?100:0;
+}
+function entityMatchLabel(x,q){const score=matchScore(entityNames(x),q);return score===1000?`検索語「${esc(query)}」と名称が完全一致しています`:score>=700?`検索語「${esc(query)}」で始まる名称です`:score>=500?`別名・表記の一部が一致しています`:`説明・関連作品に検索語が含まれています`;}
+function workMatchScore(w,q){
+ if(!q)return 0;
+ const titleScore=matchScore([w.title],q);
+ if(titleScore)return titleScore+100;
+ const aliasScore=matchScore(w.titleAliases||[],q);
+ if(aliasScore)return aliasScore+70;
+ const originalScore=matchScore([w.originalTitle],q);
+ if(originalScore)return originalScore+50;
+ const other=normalizeName([w.composition,w.firstPublication,w.venue,w.summary,...(w.keywords||[])].join(" "));
+ return other.includes(q)?80:0;
 }
 function normalizeName(s){return String(s||"").normalize("NFKC").toLocaleLowerCase().replace(/[\s・･＝=‐‑‒–—ー’'"「」『』]/g,"");}
 function entityNames(x){return [x.name,x.canonicalName,x.original,...(x.aliases||[]),...(x.aliasDetails||[]).map(a=>a.value)].filter(Boolean);}
@@ -177,7 +206,8 @@ function openEntityGroup(group){entityGroup=group||"all";$("#entitySearch").valu
 function renderEntities(){
  const q=normalizeName($("#entitySearch")?.value||"");
  const cat=$("#entityCategory")?.value||"all";
- const list=entities.filter(x=>(cat==="all"||String(x.category||"")===cat)&&inEntityGroup(x,entityGroup)&&normalizeName([...entityNames(x),x.type,x.desc,...(x.works||[])].join(" ")).includes(q));
+ const list=entities.filter(x=>(cat==="all"||String(x.category||"")===cat)&&inEntityGroup(x,entityGroup)&&(!q||entityMatchScore(x,q)>0));
+ if(q)list.sort((a,b)=>entityMatchScore(b,q)-entityMatchScore(a,q)||String(a.name).localeCompare(String(b.name),"ja"));
  $("#entityCount").textContent=`${list.length} 件${entityGroup!=="all"?"（カテゴリー絞り込み）":" / "+entities.length+" 件"}`;
  $("#entityList").innerHTML=list.map(x=>isCompact("entities")?`<button class="entity-card compact-entity" data-entity="${esc(x.id)}"><h3>${esc(x.name)}</h3></button>`:`<button class="entity-card" data-entity="${esc(x.id)}"><span class="tag">${esc(x.category)}</span><span class="tag provenance-tag">${esc(x.origin||"由来要確認")}</span><h3>${esc(x.name)}</h3><div class="original">${esc(x.original)}</div><p>${esc(x.desc.slice(0,92))}…</p><span class="meta">関連作品 ${(x.works||[]).length}件</span></button>`).join("")||"<p class='empty-state'>該当する項目はありません。検索語や分類を変えてください。</p>";
 }
@@ -200,9 +230,39 @@ function openWorkFromEntity(id){
 
 function entityDetail(id){
  const x=entities.find(e=>e.id===id);if(!x)return;
- $("#entityDetail").innerHTML=`<span class="tag">${esc(x.category)} / ${esc(x.type)}</span><span class="tag provenance-tag">由来：${esc(x.origin||"要確認")}</span><h2>${esc(x.name)}</h2>${x.originNote?`<p class="entity-note">創案・継承の区分：${esc(x.originNote)}</p>`:""}<div class="original large">${esc(x.original)}</div><section class="alias-section"><h3>表記・読み方</h3><div class="alias-primary"><b>標準表記</b><span>${esc(x.canonicalName||x.name)}</span></div>${(x.aliasDetails||[]).length?`<div class="alias-list">${x.aliasDetails.map(a=>`<div class="alias-item"><b>${esc(a.value)}</b><span>${esc(a.kind||"別表記")}</span><small>${esc(a.source||"出典未登録")} — ${esc(a.note||"")}</small></div>`).join("")}</div>`:`<p class="entity-note">現在、確認済みの別表記データはありません。別表記は今後、文献・版情報とともに追加します。</p>`}<p class="entity-note">別表記で検索しても、この項目にたどり着けます。出典未照合の表記は確定情報ではありません。</p></section>${x.image?`<figure class="entity-visual"><img src="${esc(x.image)}" alt="${esc(x.name)}の参考ビジュアル" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>${esc(x.imageCredit||"参考画像")} ${x.source?`<a href="${esc(x.source)}" target="_blank" rel="noopener">画像・出典情報 ↗</a>`:""}</figcaption></figure>`:""}<section class="synopsis"><h3>概要</h3><p>${linkifyText(x.desc)}</p></section><h3>登場する作品</h3><div class="entity-work-list">${(x.works||[]).map(t=>{const w=resolveBookWork(t);return w?`<button class="entity-work-link" type="button" data-work-id="${esc(w.id)}"><span class="entity-work-title">${esc(w.title)}</span><span class="entity-work-original">${esc(w.originalTitle)}</span><span class="entity-work-action">この作品を開く ↗</span></button>`:`<span class="keyword">${esc(t)}</span>`}).join("")}</div><p class="entity-note">※ここに記載した作品名はラヴクラフト本人の作品を対象にしています。図像は原作本文の公式デザインではなく、現代の解釈図を含みます。</p><p><a href="${esc(x.source)}" target="_blank" rel="noopener">参考資料・画像の出典を開く ↗</a></p>`;
+ $("#entityDetail").innerHTML=`<span class="tag">${esc(x.category)} / ${esc(x.type)}</span><span class="tag provenance-tag">由来：${esc(x.origin||"要確認")}</span><h2>${esc(x.name)}</h2>${x.originNote?`<p class="entity-note">創案・継承の区分：${esc(x.originNote)}</p>`:""}<div class="original large">${esc(x.original)}</div><section class="alias-section"><h3>表記・読み方</h3><div class="alias-primary"><b>標準表記</b><span>${esc(x.canonicalName||x.name)}</span></div>${(x.aliasDetails||[]).length?`<div class="alias-list">${x.aliasDetails.map(a=>`<div class="alias-item"><b>${esc(a.value)}</b><span>${esc(a.kind||"別表記")}</span><small>${esc(a.source||"出典未登録")} — ${esc(a.note||"")}</small></div>`).join("")}</div>`:`<p class="entity-note">現在、確認済みの別表記データはありません。別表記は今後、文献・版情報とともに追加します。</p>`}<p class="entity-note">別表記で検索しても、この項目にたどり着けます。出典未照合の表記は確定情報ではありません。</p></section>${maps.some(m=>m.entityId===x.id)?`<section class="map-entry"><h3>地図資料</h3><p class="entity-note">この場所・領域に関する地図を複数収録しています。原資料・研究者による再構成・後世の創作地図を区別して表示します。</p><button type="button" class="map-open-button" data-open-maps="${esc(x.id)}">▧ 地図資料を見る（${maps.filter(m=>m.entityId===x.id).length}件）</button></section>`:""}${x.image?`<figure class="entity-visual"><img src="${esc(x.image)}" alt="${esc(x.name)}の参考ビジュアル" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>${esc(x.imageCredit||"参考画像")} ${x.source?`<a href="${esc(x.source)}" target="_blank" rel="noopener">画像・出典情報 ↗</a>`:""}</figcaption></figure>`:""}<section class="synopsis"><h3>概要</h3><p>${linkifyText(x.desc)}</p></section><h3>登場する作品</h3><div class="entity-work-list">${(x.works||[]).map(t=>{const w=resolveBookWork(t);return w?`<button class="entity-work-link" type="button" data-work-id="${esc(w.id)}"><span class="entity-work-title">${esc(w.title)}</span><span class="entity-work-original">${esc(w.originalTitle)}</span><span class="entity-work-action">この作品を開く ↗</span></button>`:`<span class="keyword">${esc(t)}</span>`}).join("")}</div><p class="entity-note">※ここに記載した作品名はラヴクラフト本人の作品を対象にしています。図像は原作本文の公式デザインではなく、現代の解釈図を含みます。</p><p><a href="${esc(x.source)}" target="_blank" rel="noopener">参考資料・画像の出典を開く ↗</a></p>`;
  show("entityDetail");
 }
+let activeMapEntity=null,activeMapId=null,mapScale=1,mapX=0,mapY=0,mapDrag=null,mapPointers=new Map(),mapPinchDistance=0,mapPinchScale=1;
+function openMapGallery(entityId){
+ const entity=entities.find(e=>e.id===entityId);const list=maps.filter(m=>m.entityId===entityId);if(!entity||!list.length)return;
+ activeMapEntity=entityId;activeMapId=null;
+ const modal=$("#mapModal");modal.hidden=false;document.body.classList.add("map-modal-open");
+ $("#mapModalTitle").textContent=`${entity.name} — 地図資料`;
+ $("#mapGallery").hidden=false;$("#mapViewer").hidden=true;
+ $("#mapGallery").innerHTML=list.map(m=>`<button class="map-card" type="button" data-map-id="${esc(m.id)}"><span class="map-card-kind">${esc(m.kind)}</span><b>${esc(m.title)}</b><small>${esc(m.year||"")}</small><span>${esc(m.note||"")}</span><em>${m.mode==="link"?"公式配布資料を確認 ↗":"地図を開く ↗"}</em></button>`).join("");
+}
+function closeMapGallery(){const modal=$("#mapModal");modal.hidden=true;document.body.classList.remove("map-modal-open");activeMapId=null;}
+function openMap(mapId){const m=maps.find(x=>x.id===mapId);if(!m)return;activeMapId=mapId;mapScale=1;mapX=0;mapY=0;
+ $("#mapGallery").hidden=true;$("#mapViewer").hidden=false;$("#mapViewerTitle").textContent=m.title;$("#mapViewerKind").textContent=m.kind;
+ const stage=$("#mapStage");stage.innerHTML=m.mode==="frame"?`<iframe class="map-frame" src="${esc(m.frame)}" title="${esc(m.title)}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`:m.mode==="link"?`<div class="map-external-notice"><p>${esc(m.externalNote||"公式配布ページで資料を確認できます。")}</p><a class="read-button" href="${esc(m.url)}" target="_blank" rel="noopener">公式配布ページを開く ↗</a></div>`:`<img class="map-zoom-image" src="${esc(m.image)}" alt="${esc(m.title)}" draggable="false">`;
+ $(".map-zoom-tools").hidden=m.mode==="link";
+ $("#mapViewerNote").textContent=m.note||"";$("#mapViewerCredit").textContent=m.credit||"";$("#mapSourceLink").href=m.source;$("#mapSourceLink").hidden=!m.source;
+ updateMapTransform();
+}
+function updateMapTransform(){const img=$("#mapStage .map-zoom-image");if(img)img.style.transform=`translate(${mapX}px,${mapY}px) scale(${mapScale})`;$("#mapZoomValue").textContent=`${Math.round(mapScale*100)}%`;}
+function changeMapZoom(delta){mapScale=Math.max(.5,Math.min(5,mapScale+delta));updateMapTransform();}
+$("#mapClose").addEventListener("click",closeMapGallery);
+$("#mapGalleryBack").addEventListener("click",()=>{activeMapId=null;$("#mapViewer").hidden=true;$("#mapGallery").hidden=false;});
+$("#mapZoomIn").addEventListener("click",()=>changeMapZoom(.25));$("#mapZoomOut").addEventListener("click",()=>changeMapZoom(-.25));
+$("#mapZoomReset").addEventListener("click",()=>{mapScale=1;mapX=0;mapY=0;updateMapTransform();});
+document.addEventListener("click",e=>{const b=e.target.closest("[data-open-maps]");if(b)openMapGallery(b.dataset.openMaps);const m=e.target.closest("[data-map-id]");if(m)openMap(m.dataset.mapId);});
+const mapStage=$("#mapStage");mapStage.addEventListener("wheel",e=>{if(!$("#mapViewer").hidden&&$("#mapStage .map-zoom-image")){e.preventDefault();changeMapZoom(e.deltaY<0?.15:-.15);}},{passive:false});
+mapStage.addEventListener("pointerdown",e=>{if(!e.target.matches(".map-zoom-image"))return;mapPointers.set(e.pointerId,{x:e.clientX,y:e.clientY});mapStage.setPointerCapture(e.pointerId);if(mapPointers.size===1)mapDrag={x:e.clientX-mapX,y:e.clientY-mapY};if(mapPointers.size===2){const pts=[...mapPointers.values()];mapPinchDistance=Math.hypot(pts[0].x-pts[1].x,pts[0].y-pts[1].y);mapPinchScale=mapScale;mapDrag=null;}});
+mapStage.addEventListener("pointermove",e=>{if(!mapPointers.has(e.pointerId))return;mapPointers.set(e.pointerId,{x:e.clientX,y:e.clientY});if(mapPointers.size>=2){const pts=[...mapPointers.values()].slice(0,2);const dist=Math.hypot(pts[0].x-pts[1].x,pts[0].y-pts[1].y);if(mapPinchDistance>0){mapScale=Math.max(.5,Math.min(5,mapPinchScale*dist/mapPinchDistance));updateMapTransform();}}else if(mapDrag){mapX=e.clientX-mapDrag.x;mapY=e.clientY-mapDrag.y;updateMapTransform();}});
+function endMapPointer(e){mapPointers.delete(e.pointerId);if(mapPointers.size<2)mapPinchDistance=0;if(mapPointers.size===1){const p=[...mapPointers.values()][0];mapDrag={x:p.x-mapX,y:p.y-mapY};}else mapDrag=null;}
+mapStage.addEventListener("pointerup",endMapPointer);mapStage.addEventListener("pointercancel",endMapPointer);
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("#mapModal").hidden)closeMapGallery();});
 $("#entitySearch").addEventListener("input",renderEntities);
 $("#entityCategory").addEventListener("change",renderEntities);
 

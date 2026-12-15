@@ -103,4 +103,9 @@
 </section>
 <section id="entityDetailView" class="view" hidden><div id="entityDetail"></div></section>
 <section id="readerView" class="view" hidden><article class="reader-card"><div class="eyebrow">DIGITAL READING ROOM</div><div id="readerContent"></div></article></section>
-<section id="detailView" class="view" hidden><article id="detail" class="detail-card"></article></section></main></div><footer>THE MYTHOS ARCHIVE <span>記録は、検証可能であること。</span></footer><script src="./app.js"></script></body></html>
+<section id="detailView" class="view" hidden><article id="detail" class="detail-card"></article></section></main></div>
+<div id="mapModal" class="map-modal" hidden role="dialog" aria-modal="true" aria-labelledby="mapModalTitle">
+ <div class="map-modal-panel"><header class="map-modal-head"><div><div class="eyebrow">CARTOGRAPHIC ARCHIVE</div><h2 id="mapModalTitle">地図資料</h2></div><button id="mapClose" class="map-close" type="button" aria-label="閉じる">×</button></header>
+ <div id="mapGallery" class="map-gallery"></div>
+ <section id="mapViewer" class="map-viewer" hidden><div class="map-viewer-toolbar"><button id="mapGalleryBack" type="button">← 地図一覧</button><span id="mapViewerKind" class="tag"></span><div class="map-zoom-tools"><button id="mapZoomOut" type="button" aria-label="縮小">−</button><span id="mapZoomValue">100%</span><button id="mapZoomIn" type="button" aria-label="拡大">＋</button><button id="mapZoomReset" type="button">リセット</button></div></div><h3 id="mapViewerTitle"></h3><div id="mapStage" class="map-stage"></div><p id="mapViewerNote" class="map-viewer-note"></p><p id="mapViewerCredit" class="map-viewer-credit"></p><a id="mapSourceLink" class="map-source-link" href="#" target="_blank" rel="noopener">原資料・出典を開く ↗</a></section>
+ </div></div><footer>THE MYTHOS ARCHIVE <span>記録は、検証可能であること。</span></footer><script src="./app.js"></script></body></html>
