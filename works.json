@@ -352,7 +352,14 @@
       "科学装置",
       "群衆",
       "文明崩壊"
-    ]
+    ],
+    "freeReading": {
+      "title": "青空文庫で全文を読む",
+      "url": "https://www.aozora.gr.jp/cards/001699/files/56839_53228.html",
+      "catalog": "https://www.aozora.gr.jp/cards/001699/card56839.html",
+      "translator": "大久保ゆう",
+      "rights": "翻訳はクリエイティブ・コモンズ 表示 2.1 日本。表示条件に従って利用可能。"
+    }
   },
   {
     "id": "fiction-012",
@@ -1084,7 +1091,14 @@
       "Great Race",
       "オーストラリアの砂漠",
       "時間移動"
-    ]
+    ],
+    "freeReading": {
+      "title": "青空文庫で全文を読む",
+      "url": "https://www.aozora.gr.jp/cards/001699/files/57342_57668.html",
+      "catalog": "https://www.aozora.gr.jp/cards/001699/card57342.html",
+      "translator": "The Creative CAT",
+      "rights": "青空文庫では著作権存続表示。閲覧は公開元で可能。本文の転載・再配布はしない。"
+    }
   },
   {
     "id": "fiction-034",
@@ -1117,6 +1131,13 @@
       "Providence",
       "廃教会",
       "闇の存在"
-    ]
+    ],
+    "freeReading": {
+      "title": "青空文庫で全文を読む",
+      "url": "https://www.aozora.gr.jp/cards/001699/files/57255_57670.html",
+      "catalog": "https://www.aozora.gr.jp/cards/001699/card57255.html",
+      "translator": "The Creative CAT",
+      "rights": "翻訳の公開条件は作品ファイル記載のライセンスを参照。"
+    }
   }
 ]

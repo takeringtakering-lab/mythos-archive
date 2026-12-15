@@ -15,16 +15,28 @@ function row(w){
 }
 function sortData(a){let mode=$("#sort").value;return [...a].sort((x,y)=>mode==="title"?x.originalTitle.localeCompare(y.originalTitle):mode==="composition"?x.composition.localeCompare(y.composition):x.firstPublication.localeCompare(y.firstPublication));}
 function render(){let featured=works.filter(w=>["The Call of Cthulhu","The Dunwich Horror","At the Mountains of Madness","The Shadow over Innsmouth"].includes(w.originalTitle));$("#featured").innerHTML=featured.map(card).join("");filter();}
-function filter(){let q=query.toLocaleLowerCase();let list=works.filter(w=>(formFilter==="all"||w.form===formFilter)&&[w.title,w.originalTitle,w.composition,w.firstPublication,w.venue,w.summary,...(w.keywords||[])].join(" ").toLocaleLowerCase().includes(q));$("#count").textContent=`${list.length} / ${works.length} 件`;$("#catalogue").classList.toggle("card-layout",localStorage.getItem("ma-layout")==="cards");$("#catalogue").innerHTML=sortData(list).map(row).join("")||"<p class='muted'>該当する作品はありません。</p>";}
+function filter(){
+ const q=normalizeName(query);
+ const matchedEntities=query?entities.filter(x=>entityNames(x).some(n=>normalizeName(n).includes(q))||normalizeName([x.desc,...(x.works||[])].join(" ")).includes(q)):[];
+ const directWorks=works.filter(w=>(formFilter==="all"||w.form===formFilter)&&normalizeName([w.title,w.originalTitle,w.composition,w.firstPublication,w.venue,w.summary,...(w.keywords||[])].join(" ")).includes(q));
+ const relatedWorks=matchedEntities.flatMap(x=>(x.works||[]).map(t=>works.find(w=>w.originalTitle===t||w.title===t)).filter(Boolean));
+ const list=[...new Map([...directWorks,...relatedWorks].filter(w=>formFilter==="all"||w.form===formFilter).map(w=>[w.id,w])).values()];
+ $("#count").textContent=`${list.length} / ${works.length} 件`;
+ const er=$("#globalEntityResults");
+ er.hidden=!matchedEntities.length;
+ er.innerHTML=matchedEntities.length?`<div class="global-entity-heading">固有名詞の検索結果 <span>${matchedEntities.length}件</span></div>`+matchedEntities.map(x=>`<button class="entity-card" data-entity="${esc(x.id)}"><span class="tag">${esc(x.category)}</span><h3>${esc(x.canonicalName||x.name)}</h3><div class="original">${esc(x.original)}</div><p>検索語「${esc(query)}」に一致する別表記・関連語があります</p><span class="meta">固有名詞の詳細を開く ↗</span></button>`).join(""):"";
+ $("#catalogue").classList.toggle("card-layout",localStorage.getItem("ma-layout")==="cards");
+ $("#catalogue").innerHTML=sortData(list).map(row).join("")||"<p class='muted'>該当する作品はありません。</p>";
+}
 function normalizeName(s){return String(s||"").normalize("NFKC").toLocaleLowerCase().replace(/[\s・･＝=‐‑‒–—ー’'"「」『』]/g,"");}
 function entityNames(x){return [x.name,x.canonicalName,x.original,...(x.aliases||[]),...(x.aliasDetails||[]).map(a=>a.value)].filter(Boolean);}
 function findEntityForKeyword(k){const needle=normalizeName(k);return entities.find(x=>entityNames(x).some(a=>normalizeName(a)===needle));}
 function keywordMarkup(k){const x=findEntityForKeyword(k);return x?`<button class="keyword keyword-link" data-entity="${esc(x.id)}" title="${esc(x.name)}の詳細を開く">${esc(k)} ↗</button>`:`<span class="keyword">${esc(k)}</span>`;}
-function detail(id){let w=works.find(x=>x.id===id);if(!w)return;lastView=view;$("#detail").innerHTML=`<span class="tag">${esc(w.form)}</span><h2>${esc(w.title)}</h2><div class="original large">${esc(w.originalTitle)}</div><section class="synopsis"><h3>あらすじ・作品概要</h3><p>${esc(w.summary)}</p><small>※現在は簡易紹介です。詳細な内容・解釈は資料照合のうえ順次拡充します。</small></section><section class="keyword-section"><h3>人物・固有名詞／キーワード</h3><div class="keyword-list">${(w.keywords||[]).map(keywordMarkup).join("")}</div></section><div class="detail-meta"><div><span>執筆時期</span><b>${esc(w.composition)}</b></div><div><span>初出</span><b>${esc(w.firstPublication)}</b></div><div><span>掲載誌・刊行物</span><b>${esc(w.venue)}</b></div><div><span>形式</span><b>${esc(w.form)}</b></div></div><h3>書誌メモ</h3><p>${esc(w.verification)}</p><h3>出典</h3><p>${esc(w.source)}</p><a href="${esc(w.sourceUrl)}" target="_blank" rel="noopener">出典ページを開く ↗</a>`;show("detail");}
+function detail(id){let w=works.find(x=>x.id===id);if(!w)return;lastView=view;$("#detail").innerHTML=`<span class="tag">${esc(w.form)}</span><h2>${esc(w.title)}</h2><div class="original large">${esc(w.originalTitle)}</div><section class="synopsis"><h3>あらすじ・作品概要</h3><p>${esc(w.summary)}</p><small>※現在は簡易紹介です。詳細な内容・解釈は資料照合のうえ順次拡充します。</small></section><section class="keyword-section"><h3>人物・固有名詞／キーワード</h3><div class="keyword-list">${(w.keywords||[]).map(keywordMarkup).join("")}</div></section>${w.freeReading?`<section class="reading-section"><h3>本文を読む</h3><p>この作品は青空文庫で公開されています。本文は公開元のページで閲覧できます。</p><a class="read-button" href="${esc(w.freeReading.url)}" target="_blank" rel="noopener">${esc(w.freeReading.title)} ↗</a><p class="reading-meta">翻訳：${esc(w.freeReading.translator)}<br>${esc(w.freeReading.rights)}</p><a class="reading-source" href="${esc(w.freeReading.catalog)}" target="_blank" rel="noopener">青空文庫の図書カード・書誌情報 ↗</a></section>`:""}<div class="detail-meta"><div><span>執筆時期</span><b>${esc(w.composition)}</b></div><div><span>初出</span><b>${esc(w.firstPublication)}</b></div><div><span>掲載誌・刊行物</span><b>${esc(w.venue)}</b></div><div><span>形式</span><b>${esc(w.form)}</b></div></div><h3>書誌メモ</h3><p>${esc(w.verification)}</p><h3>出典</h3><p>${esc(w.source)}</p><a href="${esc(w.sourceUrl)}" target="_blank" rel="noopener">出典ページを開く ↗</a>`;show("detail");}
 function renderEntities(){
- const q=($("#entitySearch")?.value||"").toLowerCase();
+ const q=normalizeName($("#entitySearch")?.value||"");
  const cat=$("#entityCategory")?.value||"all";
- const list=entities.filter(x=>(cat==="all"||x.category===cat)&&[...entityNames(x),x.type,x.desc,...x.works].join(" ").toLowerCase().includes(q));
+ const list=entities.filter(x=>(cat==="all"||x.category===cat)&&normalizeName([...entityNames(x),x.type,x.desc,...x.works].join(" ")).includes(q));
  $("#entityCount").textContent=`${list.length} / ${entities.length} 件`;
  $("#entityList").innerHTML=list.map(x=>`<button class="entity-card" data-entity="${esc(x.id)}"><span class="tag">${esc(x.category)}</span><h3>${esc(x.name)}</h3><div class="original">${esc(x.original)}</div><p>${esc(x.desc.slice(0,92))}…</p><span class="meta">関連作品 ${x.works.length}件</span></button>`).join("")||"<p class='muted'>該当する項目はありません。</p>";
 }
