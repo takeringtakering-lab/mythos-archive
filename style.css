@@ -224,3 +224,19 @@ body[data-text-size="4"]{--type-scale:1.20}
 .home-utility span{font-size:10px;color:var(--muted)}
 :root[data-theme="light"] .home-category-timeline{background:linear-gradient(145deg,#eee6d5,#f7f4ed)}
 @media(max-width:760px){.home-category-grid{gap:8px}.home-category{min-height:112px;padding:11px 9px;grid-template-columns:27px minmax(0,1fr);column-gap:7px}.home-category-title{font-size:15px}.home-category small{font-size:9px}.home-category-icon{font-size:21px}.home-stats{gap:6px;margin-bottom:27px}.home-stat{padding:10px 9px}.home-stat strong{font-size:19px}.home-stat span{font-size:9px}.home-utility-grid{grid-template-columns:1fr}.home-welcome h2{font-size:26px}}
+
+
+/* v1.6: simplified home, remove sticky masthead, fixed settings access */
+.topbar{display:none!important}
+.home-welcome{padding-top:8px}
+.home-welcome p{max-width:680px}
+.home-category-grid,.home-section-head,.home-utility-grid{display:none!important}
+.settings-fab{position:fixed;z-index:30;right:16px;bottom:76px;display:flex;align-items:center;gap:7px;padding:11px 14px;border:1px solid var(--gold);border-radius:4px;background:var(--panel2);color:var(--gold);box-shadow:0 5px 20px rgba(0,0,0,.35);font-size:12px;cursor:pointer;touch-action:manipulation}
+.settings-panel{position:fixed!important;z-index:31;right:14px;bottom:132px;left:auto;top:auto;width:min(390px,calc(100vw - 28px));max-height:min(72vh,560px);overflow-y:auto;margin:0!important;padding:18px!important;border:1px solid var(--gold)!important;border-radius:6px;box-shadow:0 12px 36px rgba(0,0,0,.55);background:var(--panel)!important;grid-template-columns:1fr!important}
+.settings-panel .settings-title,.settings-panel .settings-note{grid-column:1}
+.settings-panel .settings-title{position:sticky;top:-18px;background:var(--panel);padding:2px 0 10px;z-index:1}
+@media(max-width:760px){
+ .settings-fab{right:12px;bottom:72px;padding:10px 12px;font-size:11px}
+ .settings-panel{right:10px;bottom:126px;width:calc(100vw - 20px);max-height:68vh;padding:15px!important}
+ .settings-panel .settings-title{top:-15px}
+}

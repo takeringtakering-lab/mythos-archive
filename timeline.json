@@ -1,5 +1,65 @@
 [
   {
+    "id": "p-randolph-born",
+    "date": "1874年ごろ",
+    "sort": 18740000,
+    "year": "1874",
+    "track": "people",
+    "title": "ランドルフ・カーター誕生",
+    "description": "",
+    "precision": "推定・二次年表による",
+    "source": "https://lovecraft.fandom.com/wiki/Events_in_H._P._Lovecraft%27s_fiction",
+    "work": "The Statement of Randolph Carter"
+  },
+  {
+    "id": "p-dyer-born",
+    "date": "1875年",
+    "sort": 18750000,
+    "year": "1875",
+    "track": "people",
+    "title": "ウィリアム・ダイアー誕生",
+    "description": "",
+    "precision": "年単位・二次年表による",
+    "source": "https://lovecraft.fandom.com/wiki/Events_in_H._P._Lovecraft%27s_fiction",
+    "work": "At the Mountains of Madness"
+  },
+  {
+    "id": "p-charles-born",
+    "date": "1902年",
+    "sort": 19020000,
+    "year": "1902",
+    "track": "people",
+    "title": "チャールズ・デクスター・ウォード誕生",
+    "description": "",
+    "precision": "年単位・二次年表による推定",
+    "source": "https://en.wikipedia.org/wiki/List_of_Cthulhu_Mythos_characters",
+    "work": "The Case of Charles Dexter Ward"
+  },
+  {
+    "id": "p-asenath-born",
+    "date": "1905年",
+    "sort": 19050000,
+    "year": "1905",
+    "track": "people",
+    "title": "アセナス・ウェイト誕生",
+    "description": "",
+    "precision": "年単位・二次資料による推定",
+    "source": "https://en.wikipedia.org/wiki/List_of_Cthulhu_Mythos_characters",
+    "work": "The Thing on the Doorstep"
+  },
+  {
+    "id": "p-wilbur-born",
+    "date": "1913年2月2日",
+    "sort": 19130202,
+    "year": "1913",
+    "track": "people",
+    "title": "ウィルバー・ウェイトリー誕生",
+    "description": "",
+    "precision": "原作本文に明記",
+    "source": "https://www.hplovecraft.com/WRITINGS/texts/fiction/dh.aspx",
+    "work": "The Dunwich Horror"
+  },
+  {
     "id": "f-1918-flu",
     "date": "1918",
     "sort": 19180000,
@@ -33,6 +93,172 @@
     "source": "https://www.britannica.com/topic/League-of-Nations"
   },
   {
+    "id": "h-1920-prohibition",
+    "date": "1920年1月17日",
+    "sort": 19200117,
+    "year": "1920",
+    "track": "history",
+    "title": "アメリカ禁酒法（ヴォルステッド法）施行",
+    "description": "",
+    "precision": "日付・年単位",
+    "source": "https://www.britannica.com/event/Prohibition-United-States-history-1920-1933"
+  },
+  {
+    "id": "h-1920-women-vote",
+    "date": "1920年8月18日",
+    "sort": 19200818,
+    "year": "1920",
+    "track": "history",
+    "title": "アメリカ合衆国憲法修正第19条批准（女性参政権）",
+    "description": "",
+    "precision": "日付・年単位",
+    "source": "https://www.archives.gov/milestone-documents/19th-amendment"
+  },
+  {
+    "id": "h-1920-radio",
+    "date": "1920年11月2日",
+    "sort": 19201102,
+    "year": "1920",
+    "track": "history",
+    "title": "米国で商業ラジオ放送の定期放送が始まる（KDKA）",
+    "description": "",
+    "precision": "日付・年単位",
+    "source": "https://www.britannica.com/technology/radio-technology"
+  },
+  {
+    "id": "h-1921-tulsa",
+    "date": "1921年5月31日〜6月1日",
+    "sort": 19210531,
+    "year": "1921",
+    "track": "history",
+    "title": "タルサ人種虐殺",
+    "description": "",
+    "precision": "日付・年単位",
+    "source": "https://www.britannica.com/event/Tulsa-race-massacre-of-1921"
+  },
+  {
+    "id": "h-1921-china",
+    "date": "1921年7月23日",
+    "sort": 19210723,
+    "year": "1921",
+    "track": "history",
+    "title": "中国共産党創立大会",
+    "description": "",
+    "precision": "日付・年単位",
+    "source": "https://www.britannica.com/topic/Chinese-Communist-Party"
+  },
+  {
+    "id": "h-1922-ulysses",
+    "date": "1922年2月",
+    "sort": 19220201,
+    "year": "1922",
+    "track": "history",
+    "title": "ジェイムズ・ジョイス『ユリシーズ』刊行",
+    "description": "",
+    "precision": "日付・年単位",
+    "source": "https://www.britannica.com/topic/Ulysses-novel-by-Joyce"
+  },
+  {
+    "id": "h-1922-bbc",
+    "date": "1922年10月18日",
+    "sort": 19221018,
+    "year": "1922",
+    "track": "history",
+    "title": "英国放送協会（BBC）設立",
+    "description": "",
+    "precision": "日付・年単位",
+    "source": "https://www.britannica.com/topic/BBC"
+  },
+  {
+    "id": "h-1922-tut",
+    "date": "1922年11月4日",
+    "sort": 19221104,
+    "year": "1922",
+    "track": "history",
+    "title": "ツタンカーメン王墓発見",
+    "description": "",
+    "precision": "日付・年単位",
+    "source": "https://www.britannica.com/biography/Howard-Carter"
+  },
+  {
+    "id": "h-1923-time",
+    "date": "1923年3月3日",
+    "sort": 19230303,
+    "year": "1923",
+    "track": "history",
+    "title": "雑誌『タイム』創刊",
+    "description": "",
+    "precision": "日付・年単位",
+    "source": "https://time.com/"
+  },
+  {
+    "id": "m-exham-arrival",
+    "date": "1923年7月16日",
+    "sort": 19230716,
+    "year": "1923",
+    "track": "fiction",
+    "title": "デラポーがエクサム修道院へ移り住む",
+    "description": "",
+    "precision": "日付・研究年表による",
+    "source": "https://www.hplovecraft.com/study/ahcfaq/mythos.aspx",
+    "work": "The Rats in the Walls"
+  },
+  {
+    "id": "h-1923-coolidge",
+    "date": "1923年8月2日",
+    "sort": 19230802,
+    "year": "1923",
+    "track": "history",
+    "title": "カルビン・クーリッジが米大統領に就任",
+    "description": "",
+    "precision": "日付・年単位",
+    "source": "https://www.whitehouse.gov/about-the-white-house/presidents/calvin-coolidge/"
+  },
+  {
+    "id": "h-1923-earthquake",
+    "date": "1923年9月1日",
+    "sort": 19230901,
+    "year": "1923",
+    "track": "history",
+    "title": "関東大震災",
+    "description": "",
+    "precision": "日付・年単位",
+    "source": "https://www.bousai.go.jp/kyoiku/kyokun/kyoukunnokeishou/rep/1923_kanto_daishinsai/"
+  },
+  {
+    "id": "h-1924-lenin",
+    "date": "1924年1月21日",
+    "sort": 19240121,
+    "year": "1924",
+    "track": "history",
+    "title": "ウラジーミル・レーニン死去",
+    "description": "",
+    "precision": "日付・年単位",
+    "source": "https://www.britannica.com/biography/Vladimir-Lenin"
+  },
+  {
+    "id": "h-1924-immigration",
+    "date": "1924年5月26日",
+    "sort": 19240526,
+    "year": "1924",
+    "track": "history",
+    "title": "米国移民法（ジョンソン＝リード法）成立",
+    "description": "",
+    "precision": "日付・年単位",
+    "source": "https://www.britannica.com/topic/Immigration-Act-of-1924"
+  },
+  {
+    "id": "h-1925-jazz",
+    "date": "1925年",
+    "sort": 19250000,
+    "year": "1925",
+    "track": "history",
+    "title": "ジャズ・エイジの隆盛",
+    "description": "",
+    "precision": "日付・年単位",
+    "source": "https://www.britannica.com/art/jazz-age"
+  },
+  {
     "id": "m-cthulhu",
     "date": "1925年3月23日〜4月2日",
     "sort": 19250323,
@@ -45,15 +271,144 @@
     "source": "https://www.hplovecraft.com/study/ahcfaq/mythos.aspx"
   },
   {
-    "id": "f-1927-lindbergh",
-    "date": "1927年5月20〜21日",
-    "sort": 19270520,
+    "id": "m-rlyeh",
+    "date": "1925年3月23日〜4月2日",
+    "sort": 19250323,
+    "year": "1925",
+    "track": "fiction",
+    "title": "ルルイエが海上に浮上",
+    "description": "",
+    "precision": "日付範囲・研究年表による",
+    "source": "https://www.hplovecraft.com/study/ahcfaq/mythos.aspx",
+    "work": "The Call of Cthulhu"
+  },
+  {
+    "id": "h-1925-scopes",
+    "date": "1925年7月",
+    "sort": 19250701,
+    "year": "1925",
+    "track": "history",
+    "title": "スコープス裁判",
+    "description": "",
+    "precision": "日付・年単位",
+    "source": "https://www.britannica.com/event/Scopes-Trial"
+  },
+  {
+    "id": "m-redhook",
+    "date": "1925年8月1〜2日",
+    "sort": 19250801,
+    "year": "1925",
+    "track": "fiction",
+    "title": "レッドフックでの怪事件",
+    "description": "",
+    "precision": "日付・作品年譜による",
+    "source": "https://www.hplovecraft.com/writings/fiction/chrono.aspx",
+    "work": "The Horror at Red Hook"
+  },
+  {
+    "id": "m-he",
+    "date": "1925年8月11日",
+    "sort": 19250811,
+    "year": "1925",
+    "track": "fiction",
+    "title": "「彼」の語り手がニューヨークで怪異に遭遇",
+    "description": "",
+    "precision": "日付・作品年譜による",
+    "source": "https://www.hplovecraft.com/writings/fiction/chrono.aspx",
+    "work": "He"
+  },
+  {
+    "id": "m-pickman",
+    "date": "1926年",
+    "sort": 19260000,
+    "year": "1926",
+    "track": "fiction",
+    "title": "リチャード・アプトン・ピックマン失踪",
+    "description": "",
+    "precision": "年単位・研究年表による",
+    "source": "https://www.hplovecraft.com/study/ahcfaq/mythos.aspx",
+    "work": "Pickman’s Model"
+  },
+  {
+    "id": "m-coolair",
+    "date": "1926年3月",
+    "sort": 19260301,
+    "year": "1926",
+    "track": "fiction",
+    "title": "「冷気」の事件",
+    "description": "",
+    "precision": "月単位・作品年譜による",
+    "source": "https://www.hplovecraft.com/writings/fiction/chrono.aspx",
+    "work": "Cool Air"
+  },
+  {
+    "id": "h-1926-generalstrike",
+    "date": "1926年5月4日",
+    "sort": 19260504,
+    "year": "1926",
+    "track": "history",
+    "title": "英国ゼネラル・ストライキ",
+    "description": "",
+    "precision": "日付・年単位",
+    "source": "https://www.britannica.com/event/General-Strike-British-history-1926"
+  },
+  {
+    "id": "m-call-cthulhu",
+    "date": "1926年夏",
+    "sort": 19260601,
+    "year": "1926",
+    "track": "fiction",
+    "title": "クトゥルフの呼び声に記録された世界的な夢の異変",
+    "description": "",
+    "precision": "季節・作品年譜による",
+    "source": "https://www.hplovecraft.com/writings/fiction/chrono.aspx",
+    "work": "The Call of Cthulhu"
+  },
+  {
+    "id": "p-lavinia-disappear",
+    "date": "1926年10月31日ごろ",
+    "sort": 19261031,
+    "year": "1926",
+    "track": "people",
+    "title": "ラヴィニア・ウェイトリー失踪（推定）",
+    "description": "",
+    "precision": "推定・作中記述の照合が必要",
+    "source": "https://www.hplovecraft.com/WRITINGS/texts/fiction/dh.aspx",
+    "work": "The Dunwich Horror"
+  },
+  {
+    "id": "h-1926-route66",
+    "date": "1926年11月11日",
+    "sort": 19261111,
+    "year": "1926",
+    "track": "history",
+    "title": "国道66号線（U.S. Route 66）制定",
+    "description": "",
+    "precision": "日付・年単位",
+    "source": "https://www.britannica.com/topic/Route-66"
+  },
+  {
+    "id": "h-1927-china",
+    "date": "1927年",
+    "sort": 19270000,
     "year": "1927",
     "track": "history",
-    "title": "リンドバーグの大西洋単独無着陸飛行",
-    "description": "チャールズ・リンドバーグがニューヨークからパリへの単独無着陸飛行を成功させた。",
-    "precision": "日付確定",
-    "source": "https://www.britannica.com/biography/Charles-Lindbergh"
+    "title": "中国国共内戦の本格化（上海クーデター）",
+    "description": "",
+    "precision": "日付・年単位",
+    "source": "https://www.britannica.com/event/Shanghai-Massacre"
+  },
+  {
+    "id": "m-colour",
+    "date": "1927年3月",
+    "sort": 19270301,
+    "year": "1927",
+    "track": "fiction",
+    "title": "アーカム近郊で「宇宙からの色」の事件",
+    "description": "",
+    "precision": "月単位・作品年譜による",
+    "source": "https://www.hplovecraft.com/writings/fiction/chrono.aspx",
+    "work": "The Colour out of Space"
   },
   {
     "id": "m-ward",
@@ -68,6 +423,40 @@
     "source": "https://www.hplovecraft.com/study/ahcfaq/mythos.aspx"
   },
   {
+    "id": "m-ward-revival",
+    "date": "1927年・聖金曜日",
+    "sort": 19270415,
+    "year": "1927",
+    "track": "fiction",
+    "title": "チャールズ・デクスター・ウォードがジョゼフ・カーウィンを蘇生",
+    "description": "",
+    "precision": "日付・研究年表による",
+    "source": "https://www.hplovecraft.com/study/ahcfaq/mythos.aspx",
+    "work": "The Case of Charles Dexter Ward"
+  },
+  {
+    "id": "f-1927-lindbergh",
+    "date": "1927年5月20〜21日",
+    "sort": 19270520,
+    "year": "1927",
+    "track": "history",
+    "title": "リンドバーグの大西洋単独無着陸飛行",
+    "description": "チャールズ・リンドバーグがニューヨークからパリへの単独無着陸飛行を成功させた。",
+    "precision": "日付確定",
+    "source": "https://www.britannica.com/biography/Charles-Lindbergh"
+  },
+  {
+    "id": "h-1927-lindbergh",
+    "date": "1927年5月20〜21日",
+    "sort": 19270520,
+    "year": "1927",
+    "track": "history",
+    "title": "リンドバーグの大西洋単独無着陸飛行",
+    "description": "",
+    "precision": "日付・年単位",
+    "source": "https://www.britannica.com/biography/Charles-Lindbergh"
+  },
+  {
     "id": "m-innsmouth",
     "date": "1927年7月6日",
     "sort": 19270706,
@@ -80,15 +469,39 @@
     "source": "https://www.hplovecraft.com/study/ahcfaq/mythos.aspx"
   },
   {
-    "id": "f-1928-pact",
-    "date": "1928年8月27日",
-    "sort": 19280827,
-    "year": "1928",
+    "id": "m-innsmouth-date",
+    "date": "1927年7月6日",
+    "sort": 19270706,
+    "year": "1927",
+    "track": "fiction",
+    "title": "インスマス事件の発端",
+    "description": "",
+    "precision": "日付・研究年表による",
+    "source": "https://www.hplovecraft.com/study/ahcfaq/mythos.aspx",
+    "work": "The Shadow over Innsmouth"
+  },
+  {
+    "id": "h-1927-jazzsinger",
+    "date": "1927年10月6日",
+    "sort": 19271006,
+    "year": "1927",
     "track": "history",
-    "title": "不戦条約（ケロッグ＝ブリアン協定）調印",
-    "description": "各国が戦争を国家政策の手段として放棄することを掲げた国際条約が調印された。",
-    "precision": "日付確定",
-    "source": "https://www.britannica.com/event/Kellogg-Briand-Pact"
+    "title": "映画『ジャズ・シンガー』公開",
+    "description": "",
+    "precision": "日付・年単位",
+    "source": "https://www.britannica.com/topic/The-Jazz-Singer-film-1927"
+  },
+  {
+    "id": "m-very-old-folk",
+    "date": "1927年11月2日",
+    "sort": 19271102,
+    "year": "1927",
+    "track": "fiction",
+    "title": "「非常に古い民」の儀式",
+    "description": "",
+    "precision": "日付・作品年譜による",
+    "source": "https://www.hplovecraft.com/writings/fiction/chrono.aspx",
+    "work": "The Very Old Folk"
   },
   {
     "id": "m-innsmouth-raid",
@@ -103,6 +516,18 @@
     "source": "https://www.hplovecraft.com/study/ahcfaq/mythos.aspx"
   },
   {
+    "id": "m-innsmouth-raid2",
+    "date": "1928年2月",
+    "sort": 19280201,
+    "year": "1928",
+    "track": "fiction",
+    "title": "連邦当局によるインスマス襲撃",
+    "description": "",
+    "precision": "月単位・研究年表による",
+    "source": "https://www.hplovecraft.com/study/ahcfaq/mythos.aspx",
+    "work": "The Shadow over Innsmouth"
+  },
+  {
     "id": "m-dunwich",
     "date": "1928年8月",
     "sort": 19280801,
@@ -115,6 +540,97 @@
     "source": "https://www.hplovecraft.com/study/ahcfaq/mythos.aspx"
   },
   {
+    "id": "m-dunwich-1928",
+    "date": "1928年8月",
+    "sort": 19280801,
+    "year": "1928",
+    "track": "fiction",
+    "title": "ダンウィッチの怪事件",
+    "description": "",
+    "precision": "月単位・研究年表による",
+    "source": "https://www.hplovecraft.com/study/ahcfaq/mythos.aspx",
+    "work": "The Dunwich Horror"
+  },
+  {
+    "id": "p-wilbur-death",
+    "date": "1928年8月3日",
+    "sort": 19280803,
+    "year": "1928",
+    "track": "people",
+    "title": "ウィルバー・ウェイトリー死亡",
+    "description": "",
+    "precision": "作中経過から特定・要照合",
+    "source": "https://www.hplovecraft.com/WRITINGS/texts/fiction/dh.aspx",
+    "work": "The Dunwich Horror"
+  },
+  {
+    "id": "f-1928-pact",
+    "date": "1928年8月27日",
+    "sort": 19280827,
+    "year": "1928",
+    "track": "history",
+    "title": "不戦条約（ケロッグ＝ブリアン協定）調印",
+    "description": "各国が戦争を国家政策の手段として放棄することを掲げた国際条約が調印された。",
+    "precision": "日付確定",
+    "source": "https://www.britannica.com/event/Kellogg-Briand-Pact"
+  },
+  {
+    "id": "h-1928-pact",
+    "date": "1928年8月27日",
+    "sort": 19280827,
+    "year": "1928",
+    "track": "history",
+    "title": "不戦条約（ケロッグ＝ブリアン協定）調印",
+    "description": "",
+    "precision": "日付・年単位",
+    "source": "https://www.britannica.com/event/Kellogg-Briand-Pact"
+  },
+  {
+    "id": "h-1928-penicillin",
+    "date": "1928年9月",
+    "sort": 19280901,
+    "year": "1928",
+    "track": "history",
+    "title": "アレクサンダー・フレミングがペニシリンを発見",
+    "description": "",
+    "precision": "日付・年単位",
+    "source": "https://www.nobelprize.org/prizes/medicine/1945/fleming/facts/"
+  },
+  {
+    "id": "m-carter-gate",
+    "date": "1928年10月7日",
+    "sort": 19281007,
+    "year": "1928",
+    "track": "fiction",
+    "title": "ランドルフ・カーターが銀の鍵の門を通過",
+    "description": "",
+    "precision": "日付・研究年表による",
+    "source": "https://www.hplovecraft.com/study/ahcfaq/mythos.aspx",
+    "work": "Through the Gates of the Silver Key"
+  },
+  {
+    "id": "h-1928-mickey",
+    "date": "1928年11月18日",
+    "sort": 19281118,
+    "year": "1928",
+    "track": "history",
+    "title": "ミッキーマウス『蒸気船ウィリー』公開",
+    "description": "",
+    "precision": "日付・年単位",
+    "source": "https://www.britannica.com/topic/Steamboat-Willie"
+  },
+  {
+    "id": "h-1929-academy",
+    "date": "1929年5月16日",
+    "sort": 19290516,
+    "year": "1929",
+    "track": "history",
+    "title": "第1回アカデミー賞授賞式",
+    "description": "",
+    "precision": "日付・年単位",
+    "source": "https://www.oscars.org/oscars/ceremonies/1929"
+  },
+  {
     "id": "f-1929-crash",
     "date": "1929年10月",
     "sort": 19291001,
@@ -123,6 +639,17 @@
     "title": "ウォール街大暴落",
     "description": "米国株式市場の急落を契機に世界恐慌へとつながる経済危機が深刻化した。",
     "precision": "月単位",
+    "source": "https://www.britannica.com/event/stock-market-crash-of-1929"
+  },
+  {
+    "id": "h-1929-crash",
+    "date": "1929年10月",
+    "sort": 19291001,
+    "year": "1929",
+    "track": "history",
+    "title": "ウォール街大暴落・世界恐慌の始まり",
+    "description": "",
+    "precision": "日付・年単位",
     "source": "https://www.britannica.com/event/stock-market-crash-of-1929"
   },
   {
@@ -172,17 +699,6 @@
     "source": "https://www.hplovecraft.com/study/ahcfaq/mythos.aspx"
   },
   {
-    "id": "f-1935-ethiopia",
-    "date": "1935年10月",
-    "sort": 19351001,
-    "year": "1935",
-    "track": "history",
-    "title": "イタリアによるエチオピア侵攻",
-    "description": "ファシスト政権下のイタリアがエチオピアへの侵攻を開始し、国際連盟の集団安全保障体制を揺るがした。",
-    "precision": "月単位",
-    "source": "https://www.britannica.com/event/Italo-Ethiopian-War-1935-1936"
-  },
-  {
     "id": "m-shadow-time-night",
     "date": "1935年7月17〜18日夜",
     "sort": 19350717,
@@ -193,6 +709,17 @@
     "precision": "日付範囲・研究年表による",
     "work": "The Shadow out of Time",
     "source": "https://www.hplovecraft.com/study/ahcfaq/mythos.aspx"
+  },
+  {
+    "id": "f-1935-ethiopia",
+    "date": "1935年10月",
+    "sort": 19351001,
+    "year": "1935",
+    "track": "history",
+    "title": "イタリアによるエチオピア侵攻",
+    "description": "ファシスト政権下のイタリアがエチオピアへの侵攻を開始し、国際連盟の集団安全保障体制を揺るがした。",
+    "precision": "月単位",
+    "source": "https://www.britannica.com/event/Italo-Ethiopian-War-1935-1936"
   },
   {
     "id": "f-1936-spain",

@@ -25,3 +25,12 @@ GitHub Pagesへの更新
 ・作品書誌、人物図鑑、神格・怪物・種族、地名・建造物、魔導書・文献、遺物・キーアイテム、組織・宗教、年表へホームから直接移動できます。
 ・固有名詞のカテゴリー入口は既存 entities.json の分類情報を使って絞り込みます。未収録の分類は、今後のデータ追加に備えた入口です。
 ・作品、固有名詞、年表の既存データは引き継いでいます。
+
+
+VERSION 1.6
+- Removed the sticky top brand header.
+- Removed the category tile list from the home page; use the bottom navigation tabs for works, timeline, and entity search.
+- Moved display settings to a fixed floating control and fixed-position panel so they remain in a predictable place while scrolling.
+
+
+v1.7: 年表を拡充。1920年代の作中事件・現実史を追加し、人物の生涯トラックを追加。原作に明記された誕生日と推定・研究年表由来の日付を区別。

@@ -38,7 +38,7 @@ function renderTimeline(){
  const list=timelineEvents.filter(e=>(track==="all"||e.track===track)&&(period==="all"||String(Math.floor(Number(e.year)/10)*10)===period) ).sort((a,b)=>a.sort-b.sort);
  $("#timelineCount").textContent=`${list.length}件`;
  const groups=[...new Set(list.map(e=>e.year))];
- $("#timelineList").innerHTML=groups.map(y=>`<section class="timeline-year"><h3>${esc(y)}年</h3><div class="timeline-events">${list.filter(e=>e.year===y).map(e=>{const w=e.work?works.find(w=>w.originalTitle===e.work):null;return `<article class="timeline-event ${e.track}"><div class="timeline-event-head"><span class="timeline-kind">${e.track==="fiction"?"作品内時間":"現実の歴史"}</span><time>${esc(e.date)}</time></div><h4>${esc(e.title)}</h4><p>${esc(e.description)}</p><div class="timeline-event-foot"><span>${esc(e.precision||"")}</span>${w?`<button class="keyword keyword-link" data-id="${esc(w.id)}">関連作品：${esc(w.title)} ↗</button>`:""}<a href="${esc(e.source)}" target="_blank" rel="noopener">出典 ↗</a></div></article>`}).join("")}</div></section>`).join("")||"<p class='muted'>該当する出来事はありません。</p>";
+ $("#timelineList").innerHTML=groups.map(y=>`<section class="timeline-year"><h3>${esc(y)}年</h3><div class="timeline-events">${list.filter(e=>e.year===y).map(e=>{const w=e.work?works.find(w=>w.originalTitle===e.work):null;return `<article class="timeline-event ${e.track}"><div class="timeline-event-head"><span class="timeline-kind">${e.track==="fiction"?"作品内時間":e.track==="people"?"人物の生涯":"現実の歴史"}</span><time>${esc(e.date)}</time></div><h4>${esc(e.title)}</h4>${e.description?`<p>${esc(e.description)}</p>`:""}<div class="timeline-event-foot"><span>${esc(e.precision||"")}</span>${w?`<button class="keyword keyword-link" data-id="${esc(w.id)}">関連作品：${esc(w.title)} ↗</button>`:""}<a href="${esc(e.source)}" target="_blank" rel="noopener">出典 ↗</a></div></article>`}).join("")}</div></section>`).join("")||"<p class='muted'>該当する出来事はありません。</p>";
 }
 $("#timelineTrack").addEventListener("change",renderTimeline);$("#timelinePeriod").addEventListener("change",renderTimeline);
 let entityGroup="all";
@@ -106,8 +106,8 @@ function applySettings(){
  applySiteTextScale();
  filter();
 }
-$("#settingsToggle").onclick=()=>{$("#settingsPanel").hidden=!$("#settingsPanel").hidden;};
-$("#settingsClose").onclick=()=>$("#settingsPanel").hidden=true;
+$("#settingsToggle").onclick=()=>{const panel=$("#settingsPanel");panel.hidden=!panel.hidden;$("#settingsToggle").setAttribute("aria-expanded",String(!panel.hidden));};
+$("#settingsClose").onclick=()=>{$("#settingsPanel").hidden=true;$("#settingsToggle").setAttribute("aria-expanded","false");};
 function bindChoiceGroup(id,selector,key){
  const group=$(id);
  group.addEventListener("click",e=>{
