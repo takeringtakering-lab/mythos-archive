@@ -341,3 +341,8 @@ input,select,button{letter-spacing:inherit}
 /* Provenance classification */
 .provenance-tag{background:var(--surface-2,rgba(120,130,150,.12));border:1px solid var(--line,rgba(120,130,150,.25));white-space:normal;line-height:1.35}
 .entity-card .provenance-tag{display:inline-block;margin:3px 3px 3px 0;font-size:.72rem}
+
+/* Home share and install actions */
+.home-share-install{margin:18px 0 34px;border:1px solid var(--line);border-left:3px solid var(--gold);background:var(--panel);padding:clamp(16px,3vw,24px);}
+.home-action-copy h3{font:20px var(--serif);color:var(--paper);margin:5px 0 8px}.home-action-copy>p{font-size:12px;color:var(--muted);line-height:1.8;margin:6px 0 12px}.home-url-row{display:flex;gap:8px;max-width:720px}.home-url-row input{flex:1;min-width:0;background:var(--panel2);border:1px solid var(--line);color:var(--paper);padding:10px 12px;font-size:12px}.home-url-row button,.home-action-buttons button{border:1px solid var(--gold);background:transparent;color:var(--gold);padding:9px 14px;font-size:12px;font-weight:700;cursor:pointer}.home-action-buttons{display:flex;gap:8px;margin-top:10px}.home-action-buttons .primary-action{background:var(--gold);color:#191a18}.home-action-status{min-height:1.4em!important;margin:8px 0 0!important;font-size:11px!important;color:var(--gold)!important}
+@media(max-width:520px){.home-url-row{flex-direction:column}.home-url-row button{align-self:flex-start}.home-action-buttons button{flex:1;padding:11px 8px}}

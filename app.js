@@ -161,4 +161,37 @@ document.body.classList.add("home-active");
 // 後から描画される作品カード・詳細欄にも同じ文字倍率を適用
 const textScaleObserver=new MutationObserver(()=>applySiteTextScale());
 textScaleObserver.observe(document.body,{childList:true,subtree:true});
+
+// ホーム画面：共有URLとPWAインストール
+let deferredInstallPrompt=null;
+const installButton=$("#installArchive");
+const actionStatus=$("#homeActionStatus");
+const shareUrl=$("#shareUrl");
+function setHomeActionStatus(message){if(actionStatus)actionStatus.textContent=message;}
+const isInstalledApp=()=>window.matchMedia("(display-mode: standalone)").matches||window.navigator.standalone===true;
+if(isInstalledApp()){setHomeActionStatus("このアプリはホーム画面に登録済みです。");if(installButton){installButton.textContent="登録済み";installButton.disabled=true;}}
+window.addEventListener("beforeinstallprompt",event=>{
+ event.preventDefault();
+ if(isInstalledApp())return;
+ deferredInstallPrompt=event;
+ if(installButton){installButton.disabled=false;installButton.textContent="アプリとして登録";}
+});
+window.addEventListener("appinstalled",()=>{deferredInstallPrompt=null;setHomeActionStatus("アプリとして登録しました。");if(installButton)installButton.textContent="登録済み";});
+if($("#copyShareUrl"))$("#copyShareUrl").addEventListener("click",async()=>{
+ const url=shareUrl?.value||location.href;
+ try{await navigator.clipboard.writeText(url);setHomeActionStatus("共有用URLをコピーしました。");}
+ catch(error){if(shareUrl){shareUrl.focus();shareUrl.select();setHomeActionStatus("URLを選択しました。コピーしてください。");}}
+});
+if($("#shareArchive"))$("#shareArchive").addEventListener("click",async()=>{
+ const url=shareUrl?.value||location.href;
+ if(navigator.share){try{await navigator.share({title:"THE MYTHOS ARCHIVE",text:"ラヴクラフト総合アーカイブ",url});setHomeActionStatus("共有メニューを開きました。");}catch(error){if(error.name!=="AbortError")setHomeActionStatus("共有できませんでした。URLコピーをご利用ください。");}}
+ else{try{await navigator.clipboard.writeText(url);setHomeActionStatus("この端末では共有メニューに対応していないため、URLをコピーしました。");}catch(error){setHomeActionStatus("URLコピーをご利用ください。");}}
+});
+if(installButton)installButton.addEventListener("click",async()=>{
+ if(deferredInstallPrompt){deferredInstallPrompt.prompt();const choice=await deferredInstallPrompt.userChoice;setHomeActionStatus(choice.outcome==="accepted"?"アプリのインストールを開始しました。":"インストールはキャンセルされました。");deferredInstallPrompt=null;return;}
+ if(window.matchMedia("(display-mode: standalone)").matches||window.navigator.standalone){setHomeActionStatus("このアプリはすでにホーム画面に登録されています。");return;}
+ const isIOS=/iphone|ipad|ipod/i.test(navigator.userAgent);
+ setHomeActionStatus(isIOS?"Safariの共有ボタンを押し、「ホーム画面に追加」を選んでください。":"ブラウザのメニューから「アプリをインストール」または「ホーム画面に追加」を選んでください。対応ブラウザで公開ページを開いてください。");
+});
+
 if("serviceWorker"in navigator&&location.protocol.startsWith("http"))window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));init();
