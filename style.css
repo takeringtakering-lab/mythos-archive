@@ -768,3 +768,9 @@ body.map-modal-open{overflow:hidden}
 :root[data-theme="light"] .keyword-category-group .keyword,
 :root[data-theme="light"] .mini-keywords span,
 :root[data-theme="light"] .tag.archive-category {color:#fff!important}
+
+/* v2.37: distinguish original-language full-text availability */
+.original-fulltext-badge{display:inline-block;vertical-align:middle;margin-left:5px;padding:2px 7px;border:1px solid #8b7651;border-radius:2px;color:#d8c49a;font:600 10px/1.6 system-ui,sans-serif;letter-spacing:.03em;white-space:nowrap}
+.original-reading-block{display:flex;flex-direction:column;align-items:flex-start;gap:6px;margin-top:12px}
+.original-reading-button{display:inline-block;padding:10px 18px;background:transparent;border:1px solid var(--gold);color:var(--gold);font-weight:700;text-decoration:none}
+.original-reading-button:hover{background:var(--panel)}
