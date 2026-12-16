@@ -224,8 +224,9 @@ function renderBooks(){
  $("#bookCount").textContent=`${list.length} / ${books.length}冊`;
  $("#bookList").innerHTML=list.map(b=>{
   const heading=`<span class="tag archive-category category-book">${esc(b.imprint)}</span><strong>${esc(b.series)} ${esc(b.volume)}</strong>`;
-  if(compact)return `<article class="book-card compact-book-card"><div class="compact-book-title">${heading}</div></article>`;
-  return `<article class="book-card"><div class="book-card-heading">${heading}</div><div class="book-expanded"><section class="book-primary-contents"><h4>収録作品（${(b.contents||[]).length}作品）</h4><ol class="book-contents">${(b.contents||[]).map(bookContentItem).join("")}</ol></section>${b.appendices?.length?`<div class="book-appendices"><b>資料・付録</b><ul>${b.appendices.map(t=>{const m=t.match(/^初期作品（(.+)）$/);if(m)return m[1].split(/[／/]/).map(x=>x.trim()).map(bookContentItem).join("");return `<li>${esc(t)}</li>`}).join("")}</ul></div>`:""}<section class="book-bibliography-section"><h4>書誌情報・補足情報</h4><dl class="book-bibliography"><div><dt>訳者</dt><dd>${esc(b.translator||"未登録")}</dd></div><div><dt>巻番号</dt><dd>${esc(b.label||b.volume||"")}</dd></div><div><dt>出版社</dt><dd>${esc(b.publisher||b.imprint||"")}</dd></div><div><dt>ISBN</dt><dd>${esc(b.isbn||"未登録")}</dd></div><div><dt>初版</dt><dd>${esc(b.firstPublication||"未登録")}</dd></div><div><dt>シリーズ</dt><dd>${esc(b.series||"")} ${esc(b.volume||"")}</dd></div></dl><div class="book-card-foot"><span>${esc(b.status||"")}</span><a href="${esc(b.url)}" target="_blank" rel="noopener">出版社の書籍情報 ↗</a></div>${b.source?`<p class="book-source-note">${esc(b.source)}</p>`:""}</section></div></article>`;
+  const details=`<div class="book-expanded"><section class="book-primary-contents"><h4>収録作品（${(b.contents||[]).length}作品）</h4><ol class="book-contents">${(b.contents||[]).map(bookContentItem).join("")}</ol></section>${b.appendices?.length?`<div class="book-appendices"><b>資料・付録</b><ul>${b.appendices.map(t=>{const m=t.match(/^初期作品（(.+)）$/);if(m)return m[1].split(/[／/]/).map(x=>x.trim()).map(bookContentItem).join("");return `<li>${esc(t)}</li>`}).join("")}</ul></div>`:""}<section class="book-bibliography-section"><h4>書誌情報・補足情報</h4><dl class="book-bibliography"><div><dt>訳者</dt><dd>${esc(b.translator||"未登録")}</dd></div><div><dt>巻番号</dt><dd>${esc(b.label||b.volume||"")}</dd></div><div><dt>出版社</dt><dd>${esc(b.publisher||b.imprint||"")}</dd></div><div><dt>ISBN</dt><dd>${esc(b.isbn||"未登録")}</dd></div><div><dt>初版</dt><dd>${esc(b.firstPublication||"未登録")}</dd></div><div><dt>シリーズ</dt><dd>${esc(b.series||"")} ${esc(b.volume||"")}</dd></div></dl><div class="book-card-foot"><span>${esc(b.status||"")}</span><a href="${esc(b.url)}" target="_blank" rel="noopener">出版社の書籍情報 ↗</a></div>${b.source?`<p class="book-source-note">${esc(b.source)}</p>`:""}</section></div>`;
+  if(compact)return `<details class="book-card book-accordion compact-book-card"><summary><span>${heading}</span><span class="book-volume-mark" aria-hidden="true"></span></summary>${details}</details>`;
+  return `<article class="book-card"><div class="book-card-heading">${heading}</div>${details}</article>`;
  }).join("")||"<p class='muted'>該当する巻はありません。</p>";
 }
 
@@ -347,10 +348,11 @@ function openEntityImageEditor(id){
  let panel=document.getElementById("entityImageEditor");
  if(!panel){
   panel=document.createElement("section");panel.id="entityImageEditor";panel.className="entity-image-editor";
-  panel.innerHTML=`<div class="entity-image-editor-head"><b>メイン画像の差し替え</b><button type="button" id="entityImageEditorClose">閉じる</button></div><p id="entityImageAuthHint">編集認証が必要です。</p><div id="entityImageLoginRow"><input id="entityImagePin" type="password" autocomplete="current-password" inputmode="numeric" maxlength="32" placeholder="編集用パスワード"><button type="button" id="entityImageLogin">認証</button></div><form id="entityImageForm" hidden><label>画像ファイル<input id="entityImageFile" type="file" accept="image/jpeg,image/png,image/webp,image/gif,image/avif" required></label><button type="submit" id="entityImageSubmit">メイン画像を差し替える</button></form><p id="entityImageStatus" aria-live="polite"></p>`;
-  const host=document.querySelector("#entityDetail .entity-image-section");(host||document.querySelector("#entityDetail")||document.body).appendChild(panel);
-  document.getElementById("entityImageEditorClose").onclick=()=>panel.remove();
-  document.getElementById("entityImageLogin").onclick=async()=>{const pin=document.getElementById("entityImagePin").value;const button=document.getElementById("entityImageLogin");button.disabled=true;try{const d=await entityMediaInvoke("login",{pin});localStorage.setItem("mythos-archive-editor-session",d.token);sessionStorage.setItem("mythos-archive-editor-session",d.token);document.getElementById("entityImageLoginRow").hidden=true;document.getElementById("entityImageForm").hidden=false;document.getElementById("entityImageAuthHint").textContent="認証済みです。画像ファイルを選択してください。";}catch(e){document.getElementById("entityImageStatus").textContent=e.message;}finally{button.disabled=false;}};
+  panel.innerHTML=`<div class="entity-image-editor-head"><b>メイン画像の差し替え</b><button type="button" id="entityImageEditorClose">戻る</button></div><p id="entityImageAuthHint">4桁の編集用パスワードを入力してください。</p><div id="entityImageLoginRow"><label for="entityImagePin">4桁のパスワード</label><input id="entityImagePin" type="password" autocomplete="one-time-code" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" minlength="4" placeholder="0000"><button type="button" id="entityImageLogin">認証して編集する</button></div><form id="entityImageForm" hidden><label>画像ファイル<input id="entityImageFile" type="file" accept="image/jpeg,image/png,image/webp,image/gif,image/avif" required></label><button type="submit" id="entityImageSubmit">メイン画像を差し替える</button></form><p id="entityImageStatus" aria-live="polite"></p>`;
+  document.body.appendChild(panel);
+  document.getElementById("entityImageEditorClose").onclick=()=>{pendingEntityImageId=null;panel.remove();};
+  const pinInput=document.getElementById("entityImagePin");pinInput.addEventListener("input",()=>{pinInput.value=pinInput.value.replace(/\D/g,"").slice(0,4);});
+  document.getElementById("entityImageLogin").onclick=async()=>{const pin=pinInput.value;const button=document.getElementById("entityImageLogin");const status=document.getElementById("entityImageStatus");if(!/^[0-9]{4}$/.test(pin)){status.textContent="4桁の数字を入力してください。";pinInput.focus();return;}button.disabled=true;status.textContent="認証しています…";try{const d=await entityMediaInvoke("login",{pin});localStorage.setItem("mythos-archive-editor-session",d.token);sessionStorage.setItem("mythos-archive-editor-session",d.token);document.getElementById("entityImageLoginRow").hidden=true;document.getElementById("entityImageForm").hidden=false;document.getElementById("entityImageAuthHint").textContent="認証しました。画像を選択して差し替えてください。";status.textContent="";document.getElementById("entityImageFile").focus();}catch(e){status.textContent=e.message||"パスワードが正しくありません。";pinInput.select();}finally{button.disabled=false;}};
   document.getElementById("entityImageForm").onsubmit=async e=>{
    e.preventDefault();const file=document.getElementById("entityImageFile").files[0];const status=document.getElementById("entityImageStatus");const button=document.getElementById("entityImageSubmit");if(!file){status.textContent="画像ファイルを選択してください。";return;}
    if(file.size>25*1024*1024){status.textContent="画像は25MB以下にしてください。";return;}
@@ -364,13 +366,22 @@ function openEntityImageEditor(id){
     await refreshEntityMedia();renderEntities();
     if(view==="entityDetail")entityDetail(pendingEntityImageId);
     if(view==="home"&&query)renderHomeSearchResults(normalizeName(query));
-   }catch(err){status.textContent=err.message||"画像の差し替えに失敗しました。";}
+    status.textContent="メイン画像を差し替えました。";
+   }catch(err){
+    const message=err.message||"画像の差し替えに失敗しました。";
+    if(message.includes("編集セッション")||message.includes("401")){
+     localStorage.removeItem("mythos-archive-editor-session");sessionStorage.removeItem("mythos-archive-editor-session");
+     document.getElementById("entityImageForm").hidden=true;document.getElementById("entityImageLoginRow").hidden=false;
+     document.getElementById("entityImageAuthHint").textContent="セッションが切れました。4桁のパスワードを再入力してください。";
+    }
+    status.textContent=message;
+   }
    finally{button.disabled=false;button.textContent="メイン画像を差し替える";}
   };
  }
- panel.hidden=false;panel.scrollIntoView({behavior:"smooth",block:"center"});
+ panel.hidden=false;
  const token=localStorage.getItem("mythos-archive-editor-session")||sessionStorage.getItem("mythos-archive-editor-session");
- if(token){document.getElementById("entityImageLoginRow").hidden=true;document.getElementById("entityImageForm").hidden=false;document.getElementById("entityImageAuthHint").textContent="認証済みです。画像ファイルを選択してください。";}else{document.getElementById("entityImageLoginRow").hidden=false;document.getElementById("entityImageForm").hidden=true;}
+ if(token){document.getElementById("entityImageLoginRow").hidden=true;document.getElementById("entityImageForm").hidden=false;document.getElementById("entityImageAuthHint").textContent="認証済みです。画像を選択して差し替えてください。";}else{document.getElementById("entityImageLoginRow").hidden=false;document.getElementById("entityImageForm").hidden=true;}
 }
 async function refreshEntityMedia(){try{const r=await fetch(`${ENTITY_MEDIA_CONFIG.url}/rest/v1/archive_media?select=id,title,description,file_name,file_path,mime_type,category,tags,related_type,related_id,is_primary,created_at&order=created_at.desc`,{headers:{apikey:ENTITY_MEDIA_CONFIG.key,Authorization:`Bearer ${ENTITY_MEDIA_CONFIG.key}`}});if(r.ok){globalMediaItems=await r.json();renderEntityMedia();}}catch(e){console.warn(e);}}
 document.addEventListener("click",e=>{const b=e.target.closest("[data-entity-image]");if(b){e.preventDefault();openEntityImageEditor(b.dataset.entityImage);}});

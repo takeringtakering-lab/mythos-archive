@@ -826,3 +826,22 @@ body.map-modal-open{overflow:hidden}
 .entity-image-editor input[type=file]{width:100%;max-width:100%;box-sizing:border-box;padding:10px;background:var(--panel2);border:1px solid var(--line);color:var(--ink)}
 .entity-image-editor button:disabled{opacity:.55;cursor:wait}
 @media(max-width:600px){.book-card-heading{align-items:flex-start;flex-wrap:wrap}.book-expanded{padding:10px}.entity-image-editor{padding:12px}}
+
+/* PC/スマートフォン共通：画像編集ダイアログと認証UI */
+.entity-image-editor{position:fixed!important;left:50%!important;top:50%!important;transform:translate(-50%,-50%);width:min(680px,calc(100vw - 32px))!important;max-height:calc(100vh - 32px);overflow:auto;z-index:10000!important;box-shadow:0 18px 70px rgba(0,0,0,.75)}
+.entity-image-editor[hidden],.entity-image-editor form[hidden],.entity-image-editor #entityImageLoginRow[hidden]{display:none!important}
+.entity-image-editor #entityImageLoginRow{display:grid;grid-template-columns:1fr;gap:10px;margin-top:12px}
+.entity-image-editor #entityImagePin{width:100%;max-width:220px;box-sizing:border-box;font-size:20px;letter-spacing:.35em;padding:12px;background:var(--panel2);color:var(--ink);border:1px solid var(--gold)}
+.entity-image-editor form:not([hidden]){display:grid;gap:12px;margin-top:14px}
+.entity-image-editor input[type=file]{display:block;width:100%;min-height:48px;box-sizing:border-box}
+.entity-image-editor button{min-height:42px;cursor:pointer}
+@media(min-width:761px){.entity-image-editor{padding:24px!important}}
+
+/* タイトルのみ表示では、初期状態はタイトルだけ。必要な巻だけ折りたたみを開いて詳細を確認できる。 */
+.compact-book-card>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;cursor:pointer;list-style:none;padding:13px}
+.compact-book-card>summary::-webkit-details-marker{display:none}
+.compact-book-card>summary>span:first-child{display:flex;align-items:center;gap:10px;min-width:0;flex-wrap:wrap}
+.compact-book-card>summary .book-volume-mark{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;flex:0 0 26px;border:1px solid var(--gold);border-radius:50%;position:relative;color:var(--gold)}
+.compact-book-card>summary .book-volume-mark::after{content:"＋";font-size:17px;line-height:1}
+.compact-book-card[open]>summary .book-volume-mark::after{content:"−"}
+.compact-book-card[open]>.book-expanded{padding:0 14px 14px}
