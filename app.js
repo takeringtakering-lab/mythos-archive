@@ -200,8 +200,7 @@ const bookTitleAliases={
 function workTitleNames(w){return [w.title,w.originalTitle,...(w.titleAliases||[])].filter(Boolean);}
 function resolveBookWork(title){
  const needle=normalizeName(title);
- return works.find(w=>workTitleNames(w).some(name=>normalizeName(name)===needle)) ||
-        works.find(w=>workTitleNames(w).some(name=>normalizeName(name).includes(needle)||needle.includes(normalizeName(name)))) || null;
+ return works.find(w=>workTitleNames(w).some(name=>normalizeName(name)===needle)) || null;
 }
 function openWorkFromBook(id){
  const w=works.find(item=>item.id===id);if(!w)return;
