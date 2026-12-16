@@ -69,3 +69,24 @@
   .sidebar .nav span{font-size:7px!important}
   .sidebar .nav{font-size:15px!important}
 }
+
+
+/* 資料追加・固有名詞辞典分類 */
+.media-toolbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.media-toolbar input[type=search]{flex:1;min-width:180px}
+.media-taxonomy{border:1px solid var(--line);padding:12px;margin:12px 0 16px;min-width:0}
+.media-taxonomy legend{padding:0 6px;color:var(--muted);font-size:12px}
+.media-taxonomy-tags{display:flex;flex-wrap:wrap;gap:8px}
+.media-taxonomy-chip{display:inline-flex!important;flex-direction:row!important;align-items:center;gap:6px;padding:7px 10px;border:1px solid var(--line);border-radius:3px;background:var(--panel2);cursor:pointer;color:var(--ink)!important;font-size:12px!important}
+.media-taxonomy-chip:has(input:checked){border-color:var(--gold);background:#67583e33;color:var(--gold)!important}
+.media-taxonomy-chip input{accent-color:var(--gold);margin:0}
+.media-card-actions button[data-media-edit],.media-card-actions button[data-media-delete]{border:1px solid var(--line);background:transparent;color:var(--ink);padding:6px 10px;cursor:pointer}
+.media-card-actions button[data-media-edit]{border-color:var(--gold);color:var(--gold)}
+#mediaUploadForm h3{font:normal 20px var(--serif);color:var(--paper);margin:0 0 12px}
+#mediaCancelEdit{margin-left:10px}
+@media(max-width:760px){
+ .media-toolbar{display:grid;grid-template-columns:1fr 1fr}
+ .media-toolbar input[type=search]{grid-column:1/-1;width:100%}
+ .media-taxonomy-tags{gap:6px}
+ .media-taxonomy-chip{font-size:11px!important;padding:7px 8px}
+}

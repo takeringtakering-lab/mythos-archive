@@ -75,7 +75,7 @@ function renderGlobalSupplementalResults(q){
  const bookHits=books.filter(b=>globalTextMatch(b,q));
  const timelineHits=timelineEvents.filter(e=>globalTextMatch(e,q));
  const mapHits=maps.filter(m=>globalTextMatch(m,q));
- const mediaHits=globalMediaItems.filter(m=>globalTextMatch({title:m.title,description:m.description,file_name:m.file_name,category:m.category,related_type:m.related_type,related_id:m.related_id},q));
+ const mediaHits=globalMediaItems.filter(m=>globalTextMatch({title:m.title,description:m.description,file_name:m.file_name,category:m.category,related_type:m.related_type,related_id:m.related_id,tags:m.tags},q));
  const section=(title,items,render)=>items.length?`<section class="global-result-section"><div class="global-result-heading">${title}<span>${items.length}件</span></div>${items.map(render).join("")}</section>`:"";
  const html=[
  section("収録巻・出版情報",bookHits,b=>`<button class="global-result-row" data-global-target="books"><b>${esc(b.volume||"収録巻")}</b><span>${esc([b.translator,b.isbn,...(b.contents||[])].filter(Boolean).join(" ／ "))}</span></button>`),
