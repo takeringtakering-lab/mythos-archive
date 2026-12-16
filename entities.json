@@ -29,9 +29,7 @@
     "origin": "既存神話・伝承の再構成",
     "originNote": "既存神話・伝承の再構成",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "『ダゴン』では、語り手が海底の異様な像を目撃し、古代ペリシテ人の「魚神ダゴン」に関する伝承を連想する。",
-      "depiction": "物語中で海底から現れる巨大な生物が「ダゴン本人」と明言されるわけではない点に注意。『インスマスを覆う影』では、オベド・マーシュの信仰と深きものどもの祭儀に「ダゴン」の名が結びつく。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -70,10 +68,7 @@
     "origin": "ラヴクラフト創案",
     "originNote": "ラヴクラフト創案",
     "lore": {
-      "physical": "触手のある頭部、鱗状の巨体、翼を備える。",
-      "role": "夢やカルトを通じて人間界に影響する太古の存在。",
-      "depiction": "航海記録でルルイエから姿を現し、船員たちと遭遇する。",
-      "source": "https://www.hplovecraft.com/writings/texts/fiction/cc.aspx"
+      "physical": "触手のある頭部、鱗状の巨体、翼を備える。"
     }
   },
   {
@@ -119,10 +114,7 @@
     "origin": "ラヴクラフト創案",
     "originNote": "ラヴクラフト創案",
     "lore": {
-      "physical": "人間の空間感覚を狂わせる幾何学的な建築。",
-      "role": "クトゥルフが眠る海底都市。",
-      "depiction": "ヨハンセンの航海記録で浮上し、船員が内部を目撃する。",
-      "source": "https://www.hplovecraft.com/writings/texts/fiction/cc.aspx"
+      "physical": "人間の空間感覚を狂わせる幾何学的な建築。"
     }
   },
   {
@@ -149,9 +141,7 @@
     "origin": "ラヴクラフト創案",
     "originNote": "ラヴクラフト創案",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "架空の禁書。",
-      "depiction": "アラブ人の狂える詩人アブドゥル・アルハザードが著したとされ、異界の存在や人類以前の歴史に関する危険な知識を含む。『ダンウィッチの怪』ではアーミテッジ博士らの調査に重要な役割を果たす。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -176,10 +166,7 @@
     "origin": "ラヴクラフト創案",
     "originNote": "ラヴクラフト創案",
     "lore": {
-      "physical": "魚や両生類を思わせる頭部と鱗、えら、膜のある手足。",
-      "role": "海中に住み、人間と取引や血縁を結ぶ種族。",
-      "depiction": "インスマスの住民の姿や伝承、語り手を追う一団として示される。",
-      "source": "https://www.hplovecraft.com/writings/texts/fiction/soi.aspx"
+      "physical": "魚や両生類を思わせる頭部と鱗、えら、膜のある手足。"
     }
   },
   {
@@ -203,10 +190,7 @@
     "origin": "ラヴクラフト創案",
     "originNote": "ラヴクラフト創案",
     "lore": {
-      "physical": "桃色で甲殻質の体、関節肢、背の膜状の翼、触角の多い頭部。",
-      "role": "地球外を往来し、人間の脳を運搬・保存する知性体。",
-      "depiction": "ヴァーモントの目撃談や手紙、録音を通して正体が明らかになる。",
-      "source": "https://www.hplovecraft.com/writings/texts/fiction/wid.aspx"
+      "physical": "桃色で甲殻質の体、関節肢、背の膜状の翼、触角の多い頭部。"
     }
   },
   {
@@ -230,10 +214,7 @@
     "origin": "ラヴクラフト創案",
     "originNote": "ラヴクラフト創案",
     "lore": {
-      "physical": "不定形の巨大な塊。多数の目や器官を一時的に作る。",
-      "role": "古のものが労働用に作った生物。",
-      "depiction": "南極の遺跡で痕跡が見つかり、探検隊が地下で追われる。",
-      "source": "https://www.hplovecraft.com/writings/texts/fiction/mm.aspx"
+      "physical": "不定形の巨大な塊。多数の目や器官を一時的に作る。"
     }
   },
   {
@@ -258,10 +239,7 @@
     "origin": "ラヴクラフト創案",
     "originNote": "ラヴクラフト創案",
     "lore": {
-      "physical": "樽状の胴に五本の隆起、膜翼と複数の触手を持つ。",
-      "role": "南極に都市を築き、地球生命史に関わった古代種族。",
-      "depiction": "遺骸・壁画・都市の調査から歴史が語られる。",
-      "source": "https://www.hplovecraft.com/writings/texts/fiction/mm.aspx"
+      "physical": "樽状の胴に五本の隆起、膜翼と複数の触手を持つ。"
     }
   },
   {
@@ -314,10 +292,7 @@
     "origin": "ラヴクラフト創案",
     "originNote": "ラヴクラフト創案",
     "lore": {
-      "physical": "短編では浅黒く細身で、ファラオを思わせる人物。",
-      "role": "人々を魅了し、恐怖と社会の崩壊を広げる存在。",
-      "depiction": "エジプトから現れ、科学の見世物を行いながら各地を巡る。",
-      "source": "https://www.hplovecraft.com/writings/texts/fiction/n.aspx"
+      "physical": "短編では浅黒く細身で、ファラオを思わせる人物。"
     }
   },
   {
@@ -356,9 +331,7 @@
     "origin": "ラヴクラフト創案",
     "originNote": "ラヴクラフト創案",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "宇宙の中心に関わる、盲目で無知なる混沌として詩や散文に言及される存在。",
-      "depiction": "ラヴクラフト自身の断片的・詩的言及と、後世の作家が体系化した設定は区別して扱う。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -404,10 +377,7 @@
     "origin": "ラヴクラフト創案",
     "originNote": "ラヴクラフト創案",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "時間・空間を超える存在としてウェイトリー家の儀式に関わる。",
-      "depiction": "姿よりも儀式・血統・禁書の記述を通じて示される。",
-      "source": "https://www.hplovecraft.com/writings/texts/fiction/dh.aspx"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -431,11 +401,10 @@
     "origin": "ラヴクラフト創案",
     "originNote": "ラヴクラフト創案",
     "lore": {
-      "physical": "急速に成長し、成人後は約八フィート。山羊を思わせる異形。",
-      "role": "禁書を求め、ウェイトリー家の儀式を進める青年。",
-      "depiction": "ミスカトニック大学を訪れてネクロノミコンを求める。",
-      "source": "https://www.hplovecraft.com/writings/texts/fiction/dh.aspx"
-    }
+      "physical": "急速に成長し、成人後は約八フィート。山羊を思わせる異形。"
+    },
+    "age": "急速に成長。正確な年齢は不明瞭。",
+    "gender": "男性"
   },
   {
     "id": "armitage",
@@ -458,10 +427,7 @@
     "origin": "ラヴクラフト創案",
     "originNote": "ラヴクラフト創案",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "大学図書館長で、怪異を調査する学者。",
-      "depiction": "ウィルバーの訪問を受け、後にダンウィッチで対抗策を講じる。",
-      "source": "https://www.hplovecraft.com/writings/texts/fiction/dh.aspx"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -499,10 +465,7 @@
     "origin": "ラヴクラフト創案",
     "originNote": "ラヴクラフト創案",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "インスマスの船長・実業家。深きものどもとの取引を始める。",
-      "depiction": "語り手がザドックの証言を聞く中で、過去の人物として語られる。",
-      "source": "https://www.hplovecraft.com/writings/texts/fiction/soi.aspx"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -526,11 +489,10 @@
     "origin": "ラヴクラフト創案",
     "originNote": "ラヴクラフト創案",
     "lore": {
-      "physical": "高齢で、町の人々から酒に酔った老人と見られている。",
-      "role": "インスマスの過去を語る証人。",
-      "depiction": "語り手にマーシュ家と海との契約を長く語る。",
-      "source": "https://www.hplovecraft.com/writings/texts/fiction/soi.aspx"
-    }
+      "physical": "高齢で、町の人々から酒に酔った老人と見られている。"
+    },
+    "age": "高齢。具体的な年齢は不明瞭。",
+    "gender": "男性"
   },
   {
     "id": "thurston",
@@ -553,9 +515,7 @@
     "origin": "ラヴクラフト創案",
     "originNote": "ラヴクラフト創案",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "『クトゥルフの呼び声』の調査を進める語り手。",
-      "depiction": "大叔父エインジェル教授の遺稿を読み解き、彫刻家の夢、カルトの記録、船乗りの証言を結びつける。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -579,10 +539,7 @@
     "origin": "ラヴクラフト創案",
     "originNote": "ラヴクラフト創案",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "奇怪な夢を彫刻にする若い芸術家。",
-      "depiction": "粘土の浅浮彫を作った人物として調査記録に現れる。",
-      "source": "https://www.hplovecraft.com/writings/texts/fiction/cc.aspx"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -606,10 +563,7 @@
     "origin": "ラヴクラフト創案",
     "originNote": "ラヴクラフト創案",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ルルイエでの遭遇を記録したノルウェー人船員。",
-      "depiction": "航海記録を残し、クトゥルフとの遭遇を伝える。",
-      "source": "https://www.hplovecraft.com/writings/texts/fiction/cc.aspx"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -636,9 +590,7 @@
     "origin": "ラヴクラフト創案",
     "originNote": "ラヴクラフト創案",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "夢の国を旅する人物で、ラヴクラフト作品の複数作に登場する。",
-      "depiction": "『ランドルフ・カーターの陳述』では墓地の地下で起きた出来事を証言し、後の夢の国作品では探求者として描かれる。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -665,9 +617,7 @@
     "origin": "ラヴクラフト創案",
     "originNote": "ラヴクラフト創案",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "マサチューセッツ州にある架空の古い町。",
-      "depiction": "ミスカトニック大学を擁し、ニューイングランドの歴史や怪異を結びつける中心的な舞台の一つ。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -691,10 +641,7 @@
     "origin": "ラヴクラフト創案",
     "originNote": "ラヴクラフト創案",
     "lore": {
-      "physical": "港の悪臭、荒廃した建物、住民の異様な顔つきが目立つ。",
-      "role": "深きものどもとの取引で衰退した港町。",
-      "depiction": "旅行中の語り手が立ち寄り、夜に逃げる舞台となる。",
-      "source": "https://www.hplovecraft.com/writings/texts/fiction/soi.aspx"
+      "physical": "港の悪臭、荒廃した建物、住民の異様な顔つきが目立つ。"
     }
   },
   {
@@ -732,10 +679,7 @@
     "origin": "ラヴクラフト創案",
     "originNote": "ラヴクラフト創案",
     "lore": {
-      "physical": "荒れた農家、丘陵、古い橋と教会がある村。",
-      "role": "ウェイトリー家と怪異の中心となる舞台。",
-      "depiction": "伝承や住民の証言から異変の全容が明らかになる。",
-      "source": "https://www.hplovecraft.com/writings/texts/fiction/dh.aspx"
+      "physical": "荒れた農家、丘陵、古い橋と教会がある村。"
     }
   },
   {
@@ -761,9 +705,7 @@
     "origin": "ラヴクラフト創案",
     "originNote": "ラヴクラフト創案",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "架空の町アーカムにある大学。",
-      "depiction": "図書館や学術探検隊を通じて、禁書や人類以前の遺跡の調査に関わる。ラヴクラフト作品群をつなぐ架空の学術機関。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -788,9 +730,7 @@
     "origin": "ラヴクラフト創案",
     "originNote": "ラヴクラフト創案",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "イングランドのデラポーア家が修復する古い祖先の城館。",
-      "depiction": "地下に広大な空洞と一族の忌まわしい歴史を隠している。屋敷の壁の中から聞こえる鼠の音が調査の発端となる。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -814,9 +754,7 @@
     "origin": "ラヴクラフト創案",
     "originNote": "ラヴクラフト創案",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "プロヴィデンスのベネフィット・ストリートにある古い家。",
-      "depiction": "住人が病や衰弱に襲われてきた歴史があり、地下に潜む異常な存在が調査の対象となる。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -840,9 +778,7 @@
     "origin": "ラヴクラフト創案",
     "originNote": "ラヴクラフト創案",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "暗い教会に保管されていた多面体の遺物。",
-      "depiction": "内部に異様な光景を見せ、闇に関わる存在との接触を可能にする。ロバート・ブレイクが教会の秘密を調べるきっかけとなる。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -867,9 +803,7 @@
     "origin": "ラヴクラフト創案",
     "originNote": "ラヴクラフト創案",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ランドルフ・カーターの夢と記憶、失われた幼年期への回帰に関係する不思議な鍵。",
-      "depiction": "現実世界と夢の領域の境界を越える象徴的な役割を担う。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -916,9 +850,7 @@
     "origin": "ラヴクラフト創案",
     "originNote": "ラヴクラフト創案",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "人類以前の時代に由来するとされる古文書群。",
-      "depiction": "ラヴクラフトの夢の国関連作品などで言及され、太古の種族や失われた歴史に関する知識を伝える文献として扱われる。作中で全内容が提示されるわけではなく、断片的な言及から性格を読み取る必要がある。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -956,9 +888,7 @@
     "origin": "他作家から継承（クラーク・アシュトン・スミス）",
     "originNote": "他作家から継承（クラーク・アシュトン・スミス）",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "クラーク・アシュトン・スミスが創作した架空の魔導書。",
-      "depiction": "ラヴクラフトも自作に取り入れ、禁断の知識を記す書物として言及した。ラヴクラフト自身が最初に創作した書物ではないため、他作家由来の設定として区別する。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -984,9 +914,7 @@
     "origin": "ラヴクラフト創案",
     "originNote": "ラヴクラフト創案",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "夢の国に関係する文献としてラヴクラフト作品に登場する書物。",
-      "depiction": "題名の異表記・日本語訳が複数あり得るため、原題を基準に管理する。作中で内容の全貌が説明されるわけではない。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -1010,9 +938,7 @@
     "origin": "共同創作・改稿関係",
     "originNote": "共同創作・改稿関係",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "古代の記録を刻んだ陶片として言及される文献資料。",
-      "depiction": "『時間からの影』の古代文明・大いなる種族をめぐる知識の一部を構成する。通常の書物というより、考古学的な断片資料として扱うのが適切。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -1036,9 +962,7 @@
     "origin": "他作家から継承（ロバート・ブロック）",
     "originNote": "他作家から継承（ロバート・ブロック）",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "フランス語題の架空の禁書。",
-      "depiction": "『魔犬』で言及される。後世のクトゥルフ神話作品でも扱われるが、このアーカイブではラヴクラフト作品内で確認できる言及と、後世の追加設定を分けて記録する。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -1062,9 +986,7 @@
     "origin": "他作家から継承（ロバート・E・ハワード）",
     "originNote": "他作家から継承（ロバート・E・ハワード）",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ロバート・E・ハワードが創作した架空の書物。",
-      "depiction": "ラヴクラフトの『魔犬』にも題名が登場する。原作者はラヴクラフトではなく、友人作家の創作を共有・引用した例として収録する。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -1089,9 +1011,7 @@
     "origin": "実在人物",
     "originNote": "実在人物",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "アメリカの怪奇小説作家（1890–1937）。",
-      "depiction": "宇宙的恐怖を描く作品群で知られ、クトゥルフ神話の基礎となる多くの存在・土地・文献を創作した。本アーカイブでは、本人の生涯・著作・文通関係・共同制作／改稿作品を、作中の架空人物とは区別して扱う。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -1115,9 +1035,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "「千匹の仔を孕みし森の黒山羊」と呼ばれる存在。",
-      "depiction": "ラヴクラフトの作品・書簡に現れるが、姿や体系は断片的で、後代の神話体系で大きく定型化された。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -1139,9 +1057,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "蛇を司る存在。",
-      "depiction": "ゼリア・ビショップの着想・原稿をラヴクラフトが大幅に改稿した「The Curse of Yig」に登場するため、単純な単独創案とは区別する。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -1163,9 +1079,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "アンブローズ・ビアスの作品に先行例があり、ロバート・W・チェンバースが「黄衣の王」で展開した名称。",
-      "depiction": "ラヴクラフトは「The Whisperer in Darkness」で言及するが、後代の設定と同一視しない。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -1187,9 +1101,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "クラーク・アシュトン・スミスが創造した存在。",
-      "depiction": "ラヴクラフトは「The Mound」などで言及・共有し、作家間の神話的交流を示す。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -1211,9 +1123,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "「Out of the Aeons」に登場する古代の存在。",
-      "depiction": "ヘイゼル・ヒールドの原案をラヴクラフトが改稿した作品に属する。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -1235,9 +1145,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ラヴクラフト自身の作品で確立された対抗神族ではなく、主にオーガスト・ダーレス以降の神話整理で定着した概念。",
-      "depiction": "ラヴクラフトの記述と後代設定を分けて扱う。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -1260,9 +1168,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ドリームランドに現れる、顔のない黒い翼ある存在。",
-      "depiction": "夢の世界の住人として複数作品に登場する。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -1285,9 +1191,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "中東伝承や英文学に先行する食屍鬼像を、地下世界・夢の世界に住む種族として再構成したもの。",
-      "depiction": "不明瞭。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -1309,9 +1213,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ドリームランドの地下に住む巨大な生物。",
-      "depiction": "『未知なるカダスを夢に求めて』に登場する。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -1333,9 +1235,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "夢の世界の森に住む小型の知的生物。",
-      "depiction": "猫と関係する描写がある。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -1357,9 +1257,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ドリームランドの月に関係する異形の種族。",
-      "depiction": "夢の世界の航路や奴隷交易に関わる。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -1381,9 +1279,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "極北の荒野に棲むとされる怪物。",
-      "depiction": "『狂気の山脈にて』などで言及される。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -1405,9 +1301,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "古代に地球へ到来し、巨大な都市を築いたとされる非人間的存在。",
-      "depiction": "時間移動する大いなる種族と敵対した。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -1430,9 +1324,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "精神を時空を越えて交換する能力を持つ種族。",
-      "depiction": "『時間からの影』の中心的存在。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -1454,9 +1346,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ユゴス（冥王星と同定されることがある）を拠点とする菌類的・節足動物的存在。",
-      "depiction": "地球で鉱物資源の採掘や脳の保存実験を行う。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -1478,9 +1368,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "人間と深きものどもの血を引く者。",
-      "depiction": "年齢とともに身体的特徴が変化し、海へ帰る運命をたどるという。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -1502,9 +1390,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ダンウィッチの有力な農家。",
-      "depiction": "オールド・ウェイトリー、ラヴィニア、ウィルバーらを中心に異形の存在との関係が描かれる。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -1526,9 +1412,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ダンウィッチのウェイトリー家の娘。",
-      "depiction": "ヨグ＝ソトースとの関係を持つとされ、ウィルバーと双子の存在を産む。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -1550,9 +1434,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ダンウィッチのウェイトリー家の家長。",
-      "depiction": "禁断の知識と儀式に通じ、家系の秘密を守る。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -1574,9 +1456,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "18世紀のプロヴィデンスに実在したかのように記述される魔術師。",
-      "depiction": "死者の蘇生と古代知識の研究を行った。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -1598,9 +1478,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "プロヴィデンスの青年。",
-      "depiction": "祖先ジョセフ・カーウィンの調査を通じて危険な復活術に没頭する。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -1622,9 +1500,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "チャールズ・デクスター・ウォードの主治医であり、事件の調査に関わる医師。",
-      "depiction": "不明瞭。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -1646,10 +1522,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "南極探検隊の大学院生。",
-      "depiction": "ダイアーと古代都市を調査し、帰還後に精神的打撃を受ける。",
-      "source": "https://www.hplovecraft.com/writings/texts/fiction/mm.aspx"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -1669,10 +1542,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "南極探検隊の生物学者。",
-      "depiction": "山脈で未知の遺骸を見つけるが、調査中の野営地が襲われる。",
-      "source": "https://www.hplovecraft.com/writings/texts/fiction/mm.aspx"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -1692,9 +1562,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "南極探検隊の技術者。",
-      "depiction": "探検隊の装備・輸送に関わる。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -1716,9 +1584,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "『インスマスを覆う影』に登場する人物名として言及される。",
-      "depiction": "個別の役割は本文上限定的。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -1741,9 +1607,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "怪異を写実的に描く画家。",
-      "depiction": "地下世界の食屍鬼と接触したことが示唆される。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -1765,11 +1629,10 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "老いた、無口なヴィオラ奏者。",
-      "role": "異様な音楽を奏でる音楽家。",
-      "depiction": "屋根裏部屋で演奏し、窓の外の異常なものに抗う。",
-      "source": "https://www.hplovecraft.com/writings/texts/fiction/m.aspx"
-    }
+      "physical": "老いた、無口なヴィオラ奏者。"
+    },
+    "age": "高齢。具体的な年齢は不明瞭。",
+    "gender": "男性"
   },
   {
     "id": "asaph-sawyer",
@@ -1790,9 +1653,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "『The Curse of Yig』に関係する人物。",
-      "depiction": "ゼリア・ビショップの原案をラヴクラフトが改稿した作品に登場。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -1814,9 +1675,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "インスマスでオベド・マーシュが広めた秘密教団。",
-      "depiction": "深きものどもとの協定と海神への崇拝を行う。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -1838,9 +1697,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "プロヴィデンスに存在したとされる宗教団体。",
-      "depiction": "輝くトラペゾヘドロンを用いた儀式と結びつく。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -1862,9 +1719,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "世界各地に散在するクトゥルフ崇拝者のネットワーク。",
-      "depiction": "『クトゥルフの呼び声』で調査対象となる。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -1887,9 +1742,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "マサチューセッツ州の架空の川。",
-      "depiction": "アーカムやダンウィッチ周辺の地理を形作る。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -1911,9 +1764,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "インスマス沖に位置する危険な岩礁。",
-      "depiction": "深きものどもや海底の遺跡と関係する。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -1936,9 +1787,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "アーカム、ダンウィッチなどの架空の町を含むニューイングランドの地域。",
-      "depiction": "不明瞭。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -1961,9 +1810,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "マサチューセッツ州沿岸にある架空の古い港町。",
-      "depiction": "『霧の高みの不思議な家』などに登場する。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -1985,9 +1832,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ダンウィッチ周辺の丘陵地帯。",
-      "depiction": "古い農家や異様な儀式の舞台となる。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -2009,9 +1854,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ダンウィッチを見下ろす丘。",
-      "depiction": "ウェイトリー家の儀式や怪異と結びつく。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -2033,9 +1876,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "南極大陸に残された古代都市。",
-      "depiction": "巨大な建築群や壁画から地球史以前の文明が描かれる。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -2057,9 +1898,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "アーカムのセーラム街にある古い家。",
-      "depiction": "非ユークリッド幾何学的な空間と異次元への通路が現れる。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -2081,9 +1920,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ボストン地下の通路網。",
-      "depiction": "ピックマンの絵画と食屍鬼の世界をつなぐ。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -2105,9 +1942,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "『The Curse of Yig』に関係する黒い石。",
-      "depiction": "蛇神信仰や古い儀式の痕跡として描かれる。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -2129,9 +1964,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ロバート・W・チェンバース『黄衣の王』に先行する関連概念がある。",
-      "depiction": "ラヴクラフト自身の作品では直接的な中心要素としては扱われず、後代の神話体系で結びつきが強まった。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -2153,9 +1986,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ロバート・W・チェンバースの連作短編集に由来する存在・戯曲のモチーフ。",
-      "depiction": "ラヴクラフトはその影響圏にある名称を参照する。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -2177,9 +2008,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "『魔女の家の夢』などに関連して言及される書物名。",
-      "depiction": "作中での詳細な内容は限定的。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -2201,9 +2030,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "『ダンウィッチの怪』に登場する禁断の文献。",
-      "depiction": "ネクロノミコンの写本・異本の一つとして言及される。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -2225,9 +2052,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ロバート・ブロックが創作した架空の魔術書。",
-      "depiction": "ラヴクラフト作品に登場し、作家間の共有設定となった。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -2249,9 +2074,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "クトゥルフ教団の詠唱として示される架空言語。",
-      "depiction": "短い定型句が知られるが、体系的な文法は原作で確立されていない。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -2274,9 +2097,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ラヴクラフトの作品に見られる異星・異次元の存在をまとめる呼称。",
-      "depiction": "後代作家・批評家による体系化の影響を受けるため、作品ごとの用法を優先する。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -2300,9 +2121,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "夢を通じて到達する異世界。",
-      "depiction": "都市、海、山岳、地下世界など複数の地域を持つ。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -2325,9 +2144,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "チベットや中央アジアの神秘地理を思わせる架空の高原。",
-      "depiction": "ラヴクラフトの夢の物語に登場し、先行する怪奇文学の影響も受ける。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -2349,9 +2166,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ドリームランドの北方にあるとされる未知の山。",
-      "depiction": "神々の住処を求める旅の目的地。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -2374,9 +2189,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "猫を殺すことが禁じられている町。",
-      "depiction": "猫と住民の関係をめぐる伝説が描かれる。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -2399,9 +2212,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "夢の世界にある美しい都市。",
-      "depiction": "クラネスが現実世界から夢の世界へ移り住む物語の舞台。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -2423,9 +2234,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ムナールの地に栄え、古代都市イブを滅ぼした都市。",
-      "depiction": "後に神罰を受ける。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -2447,9 +2256,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ムナールの地に存在した古代都市。",
-      "depiction": "奇妙な住民が暮らし、サーナスによって滅ぼされる。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -2471,9 +2278,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "レン高原にあるとされる不気味な修道院。",
-      "depiction": "ドリームランドの異形の住人と関係する。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -2495,9 +2300,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "キングスポートの断崖上に建つ奇妙な家。",
-      "depiction": "霧と海、異界への接触を象徴する。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -2519,9 +2322,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "イースの大いなる種族が知識を蓄えた古代の図書館。",
-      "depiction": "地球史を記録した膨大な資料を保管する。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -2543,9 +2344,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "シュブ＝ニグラスを指す異名の一つ。",
-      "depiction": "原作中の表現を後代の固定的な姿・設定と混同しない。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -2567,9 +2366,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "宇宙の中心にあると描かれる混沌の領域。",
-      "depiction": "後代の体系ではアザトースの宮廷として整理される。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -2592,9 +2389,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "太陽系外縁にあるとされた惑星。",
-      "depiction": "冥王星発見後に冥王星と同定されることがあるが、原作の設定と後世の解釈を区別する。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -2616,9 +2411,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "南極探検隊が発見する古代の巨大都市。",
-      "depiction": "古のものの文明とショゴスの歴史を示す。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -2640,9 +2433,7 @@
     "source": "https://www.hplovecraft.com/writings/",
     "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ニューイングランドの魔女伝承やセイラムの歴史的記憶を、異次元・宇宙的恐怖と結びつけて再構成したモチーフ。",
-      "depiction": "不明瞭。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -2663,9 +2454,7 @@
     "origin": "ラヴクラフト創作",
     "originNote": "作品内の架空地名",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "キャッツキル山地の奥にある高地。",
-      "depiction": "夏に激しい雷雨が頻発することから、この名で呼ばれる。『潜み棲む恐怖』では、マーテンス邸と一連の怪異の舞台となる。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -2686,9 +2475,7 @@
     "origin": "実在の地名",
     "originNote": "ニューヨーク州の山地",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ニューヨーク州南東部に位置する山地。",
-      "depiction": "『潜み棲む恐怖』の舞台となる山間地域として言及される。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -2711,9 +2498,7 @@
     "origin": "ラヴクラフト創作",
     "originNote": "作品内の架空の一族",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "テンペスト山の屋敷に暮らしていたオランダ系の一族。",
-      "depiction": "代々の閉鎖的な生活と血縁関係、奇妙な遺伝的特徴が、物語の怪異の背景として語られる。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -2734,9 +2519,7 @@
     "origin": "ラヴクラフト創作",
     "originNote": "作品内の架空の建造物",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "テンペスト山の高台に建つ、マーテンス家の古い石造りの屋敷。",
-      "depiction": "長く無人となり、周辺の住民から忌避されている。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -2756,9 +2539,7 @@
     "origin": "ラヴクラフト創作",
     "originNote": "作品内の架空人物",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "マーテンス家の一員。",
-      "depiction": "植民地軍に加わって外の世界を知り、帰郷後は一族と対立する。1762年に死亡したと伝えられ、その死をめぐる伝承が物語の調査の鍵となる。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -2778,9 +2559,7 @@
     "origin": "ラヴクラフト創作",
     "originNote": "作品内の架空地名",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "テンペスト山に最も近い村として登場する架空の地名。",
-      "depiction": "語り手が滞在し、調査の拠点とする。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -2804,10 +2583,7 @@
     "origin": "ラヴクラフト創案・作中言及",
     "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "大学教授で、記憶の空白を調べる語り手。",
-      "depiction": "人格を失った期間と回復後の記録を一人称で語る。",
-      "source": "https://www.hplovecraft.com/writings/texts/fiction/sot.aspx"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -2830,9 +2606,7 @@
     "origin": "ラヴクラフト創案・作中言及",
     "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ネイサニエル・ピースリーの息子。",
-      "depiction": "父の異変の後も彼を見捨てず、回復後も支え続ける。父がオーストラリア遠征から帰る際に記録を託そうとする、物語の重要人物。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -2855,9 +2629,7 @@
     "origin": "ラヴクラフト創案・作中言及",
     "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ネイサニエル・ピースリーの妻。",
-      "depiction": "1896年に結婚したが、夫の人格の変化を受け入れられず、後に離婚する。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -2877,9 +2649,7 @@
     "origin": "ラヴクラフト創案・作中言及",
     "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ネイサニエルとアリスの長男。",
-      "depiction": "父の異変後、父との関係を断つ家族の一人として言及される。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -2899,9 +2669,7 @@
     "origin": "ラヴクラフト創案・作中言及",
     "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ネイサニエルとアリスの娘。",
-      "depiction": "父の異変後、父との関係を断つ家族の一人として言及される。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -2921,9 +2689,7 @@
     "origin": "ラヴクラフト創案・作中言及",
     "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ネイサニエル・ピースリーの父。",
-      "depiction": "マサチューセッツ州ヘイヴァヒルの出身で、ネイサニエルの家系と生い立ちを説明する箇所に登場する。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -2945,9 +2711,7 @@
     "origin": "ラヴクラフト創案・作中言及",
     "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ネイサニエル・ピースリーの母。",
-      "depiction": "ジョナサンとともに、彼の出自を説明する場面で言及される。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -2970,10 +2734,7 @@
     "origin": "ラヴクラフト創案・作中言及",
     "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ミスカトニック大学の地質学者・探検隊員。",
-      "depiction": "南極探検の記録者として、遺跡と発見を報告する。",
-      "source": "https://www.hplovecraft.com/writings/texts/fiction/mm.aspx"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -2995,9 +2756,7 @@
     "origin": "ラヴクラフト創案・作中言及",
     "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "大いなる種族が精神を交換した相手としてネイサニエルが回想する人物。",
-      "depiction": "スッラの時代のローマ人で、財務官を務めたとされる。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -3019,9 +2778,7 @@
     "origin": "ラヴクラフト創案・作中言及",
     "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "大いなる種族による精神交換の相手として挙げられる、12世紀フィレンツェの修道士。",
-      "depiction": "不明瞭。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -3043,9 +2800,7 @@
     "origin": "ラヴクラフト創案・作中言及",
     "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "精神交換の相手として語られる、約一万五千年前のキンメリア人の族長。",
-      "depiction": "ロバート・E・ハワードの創作世界を連想させる名でもある。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -3067,9 +2822,7 @@
     "origin": "ラヴクラフト創案・作中言及",
     "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "大いなる種族が接触した古代エジプト人。",
-      "depiction": "ネイサニエルの回想では、ニャルラトホテプに関する恐るべき秘密を語った人物として紹介される。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -3092,9 +2845,7 @@
     "origin": "ラヴクラフト創案・作中言及",
     "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "未来のオーストラリアに生きる物理学者。",
-      "depiction": "大いなる種族の精神交換の相手として名が挙がり、2518年に死ぬ人物とされる。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -3118,9 +2869,7 @@
     "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/sot.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ルイ13世時代のフランス人。",
-      "depiction": "『時間からの影』で、イースの大いなる種族に精神を移された人物の一人として言及される。原文の綴りは Pierre-Louis Montmagny。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -3142,9 +2891,7 @@
     "origin": "ラヴクラフト創案・作中言及",
     "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "16,000年の未来における「暗黒の征服者たち」に属する魔術師。",
-      "depiction": "大いなる種族の精神交換の相手として登場する。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -3167,9 +2914,7 @@
     "origin": "ラヴクラフト創案・作中言及",
     "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "南極の「星頭の植物食肉種族」に属する存在として、精神交換の相手の一人に挙げられる。",
-      "depiction": "人間ではない知性体の例。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -3191,9 +2936,7 @@
     "origin": "ラヴクラフト創案・作中言及",
     "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "紀元前200年頃のグレコ・バクトリア王国の官吏。",
-      "depiction": "大いなる種族による精神交換の相手として名前が挙げられる。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -3215,9 +2958,7 @@
     "origin": "ラヴクラフト創案・作中言及",
     "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "クロムウェル時代のサフォーク出身の紳士。",
-      "depiction": "大いなる種族の精神交換の相手であり、太古の地下都市でネイサニエルと出会う。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -3240,9 +2981,7 @@
     "origin": "ラヴクラフト創案・作中言及",
     "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "西暦5000年に存在するとされるツァン＝チャン帝国の哲学者。",
-      "depiction": "大いなる種族の精神交換の相手として登場する。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -3264,9 +3003,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/bws.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "精神病院に収容されていた山間部出身の男。",
-      "depiction": "夢の中で宇宙的な知性と結びつく。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -3289,9 +3026,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cc.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "フランシス・ウェイランド・サーストンの大叔父で、ブラウン大学のセム語教授。",
-      "depiction": "クトゥルフ教団に関する資料を調査した。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -3313,9 +3048,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cc.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ニューオーリンズ警察の警部。",
-      "depiction": "沼地の教団摘発で得た像と証言を学会に持ち込む。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -3337,9 +3070,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cc.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "プリンストン大学の人類学者。",
-      "depiction": "グリーンランドでクトゥルフ像に似た彫刻と奇妙な祭儀に接したと語る。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -3359,9 +3090,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cc.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "レグラスが摘発した教団の囚人の一人。",
-      "depiction": "クトゥルフ教団の伝承を語る。原文では姓のみで記される。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -3383,9 +3112,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/hd.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "プロヴィデンスに住む若い作家。",
-      "depiction": "星の智慧派の教会と輝くトラペゾヘドロンを調査する。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -3407,9 +3134,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/hd.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "星の智慧派の教会に関係する過去の人物。",
-      "depiction": "1893年に教会内で消息を絶った記録が残る。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -3431,9 +3156,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/lf.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ルフェーツ・コーナーズで主人公が協力者に選んだ新聞記者。",
-      "depiction": "マーテンス家の調査に同行する。原文では Munroe と綴られる。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -3456,9 +3179,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/lf.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "1670年にマーテンス邸を建てたニューアムステルダムの裕福な商人。",
-      "depiction": "ジャン・マーテンスの先祖。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -3480,9 +3201,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/lf.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "『潜み棲む恐怖』第1部で主人公とともにマーテンス邸を調査する同行者。",
-      "depiction": "ウィリアム・トービーとともに消息を絶つ。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -3504,9 +3223,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/lf.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "『潜み棲む恐怖』第1部で主人公とともに行動する同行者。",
-      "depiction": "ジョージ・ベネットとともに消息を絶つ。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -3529,9 +3246,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cs.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ガードナー農場の異変を知る近隣住民。",
-      "depiction": "事件の記憶を保ち、後年の語り手に体験を伝える。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -3554,9 +3269,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cs.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "隕石が落下した農場の所有者。",
-      "depiction": "家族とともに「色」の影響を受ける。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -3579,9 +3292,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/wid.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ミスカトニック大学の文学講師で民俗学研究者。",
-      "depiction": "ヘンリー・エイカリーとの書簡を通じ、ヴァーモントの怪異に巻き込まれる。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -3603,9 +3314,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/wid.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ヴァーモント州に住む民俗学者。",
-      "depiction": "ミ＝ゴに関する証拠をウィルマースへ送る。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -3627,9 +3336,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/wid.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "1839年以前にヴァーモントの古老から採集した伝承をまとめた希少な民俗学書の著者。",
-      "depiction": "不明瞭。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -3651,9 +3358,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/wid.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "エイカリーの書簡で言及される半放浪者。",
-      "depiction": "ヴァーモント地方で消息を絶った人物の一人。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -3676,9 +3381,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dwh.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ミスカトニック大学で数学を学ぶ学生。",
-      "depiction": "非ユークリッド幾何学と魔術の関係を研究し、魔女の家で異様な夢を見る。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -3701,9 +3404,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dwh.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "1692年にセイラムの牢獄から脱走したと伝えられる魔女。",
-      "depiction": "空間の幾何学と異界への通路を知る。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -3725,9 +3426,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dwh.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ケザイア・メイソンに付き従う、毛に覆われた小さな怪異。",
-      "depiction": "人間のような顔と鋭い歯を持つ。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -3749,9 +3448,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dwh.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ギルマンと同じ下宿に住む学生。",
-      "depiction": "ギルマンの異常な睡眠行動を目撃する。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -3774,9 +3471,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dwh.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "下宿の一階に住む織機修理工。",
-      "depiction": "ケザイア・メイソンやブラウン・ジェンキンの伝承を語り、祈りと十字架に頼る。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -3799,9 +3494,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dwh.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "聖スタニスワフ教会の司祭。",
-      "depiction": "ジョー・マズレヴィッチに銀の十字架を授けた。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -3824,9 +3517,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dwh.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ミスカトニック大学でギルマンの数学的才能を評価する教授。",
-      "depiction": "不明瞭。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -3848,9 +3539,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dwh.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ギルマンが住む下宿の家主。",
-      "depiction": "下宿人たちとともに屋敷の異変を目撃する。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -3873,9 +3562,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dwh.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ギルマンと同じ下宿に住む人物。",
-      "depiction": "屋根裏から漏れる光などの異変を目撃する。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -3897,9 +3584,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dwh.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ギルマンの下宿に出入りする人物。",
-      "depiction": "夜中の物音について証言する。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -3922,9 +3607,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dwh.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "洗濯婦として働く女性。",
-      "depiction": "二歳の子どもが失踪した事件で言及される。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -3947,9 +3630,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/td.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ダニエル・アップトンの親友で詩人。",
-      "depiction": "アセナス・ウェイトとの結婚を機に異常な変化を見せる。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -3972,9 +3653,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/td.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "エドワード・ダービーの妻。",
-      "depiction": "ウェイト家に伝わる精神交換の知識と関係する。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -3997,9 +3676,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/td.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "アセナスの父。",
-      "depiction": "精神交換の秘密に深く関わる人物。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -4021,9 +3698,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/td.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "物語の語り手。",
-      "depiction": "エドワード・ダービーの親友であり、事件の証言を残す。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -4045,9 +3720,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dh.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ミスカトニック大学の教授。",
-      "depiction": "アーミテッジ、モーガンとともにダンウィッチへ赴く。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -4069,9 +3742,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dh.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ミスカトニック大学の医師。",
-      "depiction": "アーミテッジ、ライスとともに怪物を追跡する。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -4094,9 +3765,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dh.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ダンウィッチの住民。",
-      "depiction": "怪異の痕跡を追うアーミテッジらに道順を教える。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -4119,9 +3788,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dh.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ダンウィッチの住民。",
-      "depiction": "アーミテッジらが道を誤った際に正しい道を案内する。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -4143,9 +3810,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dh.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ウェイトリー家の「腐敗しない枝」に属する人物。",
-      "depiction": "望遠鏡で山上の追跡を見守る群衆の一人。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -4167,9 +3832,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dq.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "目覚めの世界の門に近い炎の洞窟にいる髭の祭司。",
-      "depiction": "カマン＝ターとともにカーターに警告する。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -4192,9 +3855,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dq.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ナシュトとともに炎の洞窟に仕える祭司。",
-      "depiction": "ランドルフ・カーターの旅立ちを諫める。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -4217,9 +3878,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dq.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ドリームランドのオオス＝ナルガイとセレファイスを治める王。",
-      "depiction": "覚醒世界ではランドルフ・カーターの知人だった。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -4240,9 +3899,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dq.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ウルタールの長老祭司。",
-      "depiction": "ハテグ＝クラに登った経験を持ち、カーターに神々について語る。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -4265,9 +3922,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dq.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "神々が月明かりの下で踊る姿を見ようとしてハテグ＝クラに登り、空へ連れ去られた賢者。",
-      "depiction": "不明瞭。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -4289,9 +3944,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/al.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "アントワーヌの家系に呪いをもたらした錬金術師。",
-      "depiction": "息子シャルルとともに黒魔術と錬金術を研究したと伝えられる。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -4313,9 +3966,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/al.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "『錬金術師』の語り手。",
-      "depiction": "コンテ・ド・C家の最後の末裔で、物語の出来事を回想する。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -4338,9 +3989,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/rdsj.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "18世紀イングランドの文人・辞書編纂者。",
-      "depiction": "ラヴクラフトの擬古的な回想作品の中心人物。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -4362,9 +4011,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/rdsj.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "サミュエル・ジョンソンの伝記作者。",
-      "depiction": "回想作品で言及される。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -4387,9 +4034,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/iv.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "葬儀屋・墓掘り人。",
-      "depiction": "棺と納骨所をめぐる怪異に遭遇する。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -4412,9 +4057,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/u.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "語り手の友人で、超自然現象に懐疑的な学校長。",
-      "depiction": "不明瞭。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -4437,9 +4080,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/t.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ドイツ潜水艦U-29の艦長。",
-      "depiction": "海底で異様な神殿と遭遇する。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -4462,9 +4103,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/rh.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ニューヨーク市警の刑事。",
-      "depiction": "レッド・フックの秘密結社を捜査する。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -4487,9 +4126,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/rh.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ブルックリンの裕福な老人。",
-      "depiction": "レッド・フックの地下儀式と関係する。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -4512,9 +4149,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/ws.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "灯台守であり、白い帆船に導かれて夢の国を旅する語り手。",
-      "depiction": "不明瞭。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -4536,9 +4171,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/src.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ランドルフ・カーターの友人で、禁断の墓所を調査する人物。",
-      "depiction": "不明瞭。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -4561,9 +4194,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/a.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ミシェル・モーヴェの息子。",
-      "depiction": "魔術に通じ、「魔術師」を意味するル・ソルシエの名で呼ばれた。コンテ家に呪いをかける。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -4585,9 +4216,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/a.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "アントワーヌの養育と教育を担った老召使い。",
-      "depiction": "不明瞭。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -4609,9 +4238,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/a.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "コンテ家の幼い子。",
-      "depiction": "失踪事件がミシェル・モーヴェの死とシャルルの呪いにつながる。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -4633,9 +4260,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/a.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ゴドフリーの父で、コンテ家の当主。",
-      "depiction": "息子の失踪をめぐりミシェル・モーヴェを殺害する。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -4659,9 +4284,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/sh.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "語り手の叔父で医師・古物研究家。",
-      "depiction": "忌み嫌われる家の記録を調べ、甥とともに怪異の調査に乗り出す。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -4683,9 +4306,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/sh.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "忌み嫌われる家で働いた召使い。",
-      "depiction": "地下室に吸血鬼が潜むという伝承を語る。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -4707,9 +4328,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/sh.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "忌み嫌われる家を去った召使い。",
-      "depiction": "夜ごと何かに息を吸われたと証言した。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -4732,9 +4351,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/sh.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "1804年の発熱患者の死亡診断書に名を残す医師。",
-      "depiction": "患者の異常な失血を記録した。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -4756,9 +4373,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/sh.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "1845年に忌み嫌われる家で異様な症状を示して死亡した中年の教師。",
-      "depiction": "不明瞭。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -4780,9 +4395,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/sh.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "忌み嫌われる家の土地に住んだルーレ家の人物。",
-      "depiction": "家系にまつわる異様な伝承に関係する。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -4804,9 +4417,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/sh.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ルーレ家の人物。",
-      "depiction": "忌み嫌われる家の土地に伝わるフランス系一族の歴史に登場する。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -4828,9 +4439,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/sh.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "忌み嫌われる家に関係するハリス家の女性。",
-      "depiction": "異常な体験と錯乱の記録が残る。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -4852,9 +4461,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/sh.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "忌み嫌われる家の所有者。",
-      "depiction": "語り手に調査の許可を与える。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -4876,9 +4483,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/sh.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ハリス家の資料に残る人物。",
-      "depiction": "忌み嫌われる家の怪異をめぐる描写に登場する。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -4901,9 +4506,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/soi.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "『インスマスの影』の語り手。",
-      "depiction": "ニューイングランド旅行中にインスマスを訪れ、自らの血統の秘密に近づく。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -4923,9 +4526,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/mm.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ミスカトニック南極探検隊の物理学者兼気象学者。",
-      "depiction": "隊の主要メンバーの一人。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -4945,9 +4546,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/mm.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ミスカトニック大学の探検隊に参加した工学者。",
-      "depiction": "掘削装置の設計を担当した。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -4967,9 +4566,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/mm.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "南極探検隊の大学院生。",
-      "depiction": "レイク隊の作業に参加し、探検隊の悲劇の中心となる。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -4989,9 +4586,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/mm.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "南極探検隊の隊員。",
-      "depiction": "パボディとゲドニーによるナンセン山登頂に参加する。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -5011,9 +4606,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/mm.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "南極探検隊の無線通信・操縦に関わる隊員。",
-      "depiction": "通信文の受信や航空機の運用を担う。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -5033,9 +4626,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/mm.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "南極探検隊の隊員。",
-      "depiction": "航空機の操縦・整備に関わる。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -5055,9 +4646,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/mm.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "南極探検隊の隊員。",
-      "depiction": "マクマード湾の補給基地や航空機運用に関わる。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -5079,9 +4668,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/mm.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "探検隊の船アーカム号の船長。",
-      "depiction": "南極基地との無線連絡に登場する。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -5101,9 +4688,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/mm.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "南極探検隊の操縦士。",
-      "depiction": "マクタイから操縦を交代する。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -5123,9 +4708,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/mm.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "南極探検隊の隊員。",
-      "depiction": "基地で航空機の修理に携わる。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -5147,9 +4730,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/wid.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "エイカリーのもとへウィルマースを迎えに来る男。",
-      "depiction": "正体と立場に疑念が残る。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -5172,9 +4753,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/wid.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ウィルマースが同僚として言及するミスカトニック大学の教授。",
-      "depiction": "エイカリーの研究について相談する候補だった。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -5197,9 +4776,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "チャールズ・ウォードの精神状態について見解を述べるボストンの専門医。",
-      "depiction": "不明瞭。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -5221,9 +4798,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "チャールズ・ウォードが収容されていた病院の医師。",
-      "depiction": "不明瞭。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -5246,9 +4821,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ジョセフ・カーウィンの農場を監視し、住民たちの襲撃計画に協力した船乗り。",
-      "depiction": "不明瞭。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -5270,9 +4843,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ウィードンの不在時にカーウィン農場の監視を引き継いだ酒場仲間。",
-      "depiction": "遠征の記録を日記に残した。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -5294,9 +4865,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ジョセフ・カーウィンの親しい友人で、セイラムに住んだ魔術研究者。",
-      "depiction": "後にジェデダイア・オーンとして現れる。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -5318,9 +4887,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "サイモン・オーンの「息子」としてセイラムに現れた人物。",
-      "depiction": "サイモンと同一人物であることが示唆される。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -5342,9 +4909,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ジョセフ・カーウィンの親しい友人。",
-      "depiction": "セイラム村に住み、奇怪な蔵書と暗号文書を残した。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -5366,9 +4931,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "カーウィン時代の長身の鍛冶屋。",
-      "depiction": "墓が空であったことから、死体蘇生の謎に関係する。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -5390,9 +4953,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "ダニエル・グリーンの曾孫。",
-      "depiction": "カーウィンに雇われた船荷監督として言及される。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -5414,9 +4975,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "カーウィン農場襲撃に参加した船乗りたちの指揮官。",
-      "depiction": "不明瞭。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -5438,9 +4997,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "カーウィン農場襲撃に参加した船長。",
-      "depiction": "不明瞭。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -5462,9 +5019,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "カーウィン農場襲撃に参加した市民。",
-      "depiction": "ランドルフ・カーターとは別人。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -5486,9 +5041,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "カーウィン農場襲撃に参加した当時の大学学長。",
-      "depiction": "不明瞭。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -5510,9 +5063,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "カーウィン農場襲撃に参加し、石造建物への部隊を率いた船長。",
-      "depiction": "不明瞭。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -5534,9 +5085,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "奇怪な死体の検死を行い、異常な身体的特徴を発見した医師。",
-      "depiction": "不明瞭。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -5558,9 +5107,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "カーウィン農場近くのフェナー家の書簡に名を残す人物。",
-      "depiction": "襲撃時の異様な音を記録した。"
+      "physical": "不明瞭。"
     }
   },
   {
@@ -5582,9 +5129,7 @@
     "source": "H. P. Lovecraft Archive — 原文",
     "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/ws.aspx",
     "lore": {
-      "physical": "不明瞭。",
-      "role": "カトゥリアを治めると語られる偉大な君主。",
-      "depiction": "バシル・エルトンの想像の中で語られる。"
+      "physical": "不明瞭。"
     }
   }
 ]
