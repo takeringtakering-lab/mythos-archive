@@ -845,3 +845,5 @@ body.map-modal-open{overflow:hidden}
 .compact-book-card>summary .book-volume-mark::after{content:"＋";font-size:17px;line-height:1}
 .compact-book-card[open]>summary .book-volume-mark::after{content:"−"}
 .compact-book-card[open]>.book-expanded{padding:0 14px 14px}
+
+.entity-lore{margin:8px 0 12px;border:1px solid var(--line);background:var(--panel2)}.entity-lore>summary{padding:7px 10px;color:var(--gold);font-size:12px;cursor:pointer}.entity-lore[open]>summary{border-bottom:1px solid var(--line)}.entity-lore-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:5px;margin:8px;padding:0}.entity-lore-list>div{min-width:0}.entity-lore-list dt{font-size:10px;color:var(--gold)}.entity-lore-list dd{margin:2px 0 0;font-size:12px;overflow-wrap:anywhere}.entity-lore-source{margin:0 8px 8px;font-size:11px}
