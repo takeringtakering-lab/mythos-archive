@@ -41,7 +41,8 @@
     "type": "神格・存在",
     "category": "神格・存在",
     "works": [
-      "The Call of Cthulhu"
+      "The Call of Cthulhu",
+      "History of the Necronomicon"
     ],
     "desc": "太古に地球へ到来し、海底都市ルルイエで眠りについているとされる巨大な存在。夢を通じて人間に影響を及ぼし、世界各地のカルトがその到来を待つ。物語は複数の証言・記録をつなぐ調査譚として、その存在を間接的に描く。",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cthulhu.jpg",
@@ -262,7 +263,8 @@
     "category": "神格・存在",
     "works": [
       "Nyarlathotep",
-      "The Dream-Quest of Unknown Kadath"
+      "The Dream-Quest of Unknown Kadath",
+      "Fungi from Yuggoth"
     ],
     "desc": "『ナイアーラトテップ』ではエジプトから現れた人物の姿で都市を巡り、科学的な見世物を通じて人々を不安と崩壊へ導く。後の作品では夢の国にも関係する。作品ごとの姿や役割の違いを分けて読む必要がある。",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nyarlathotep.jpg",
@@ -317,7 +319,8 @@
     "category": "神格・存在",
     "works": [
       "Azathoth",
-      "The Dream-Quest of Unknown Kadath"
+      "The Dream-Quest of Unknown Kadath",
+      "Fungi from Yuggoth"
     ],
     "desc": "宇宙の中心に関わる、盲目で無知なる混沌として詩や散文に言及される存在。ラヴクラフト自身の断片的・詩的言及と、後世の作家が体系化した設定は区別して扱う。",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Azathoth.jpg",
@@ -358,7 +361,8 @@
     "category": "神格・存在",
     "works": [
       "The Dunwich Horror",
-      "The Case of Charles Dexter Ward"
+      "The Case of Charles Dexter Ward",
+      "History of the Necronomicon"
     ],
     "desc": "時間・空間の境界を超えた存在として描かれる。『ダンウィッチの怪』ではウェイトリー家の儀式と血統に関係し、物語の怪異の核心に位置する。",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Yog-Sothoth.jpg",
@@ -1081,7 +1085,8 @@
     "origin": "共同創作・改稿",
     "originNote": "共同創作・改稿",
     "works": [
-      "The Curse of Yig"
+      "The Curse of Yig",
+      "The Mound"
     ],
     "desc": "蛇を司る存在。ゼリア・ビショップの着想・原稿をラヴクラフトが大幅に改稿した「The Curse of Yig」に登場するため、単純な単独創案とは区別する。",
     "aliases": [
@@ -1202,7 +1207,8 @@
     "originNote": "ラヴクラフト創案",
     "works": [
       "The Dream-Quest of Unknown Kadath",
-      "The Other Gods"
+      "The Other Gods",
+      "Fungi from Yuggoth"
     ],
     "desc": "ドリームランドに現れる、顔のない黒い翼ある存在。夢の世界の住人として複数作品に登場する。",
     "aliases": [
@@ -1680,7 +1686,8 @@
     "originNote": "ラヴクラフト創案",
     "works": [
       "Pickman’s Model",
-      "The Dream-Quest of Unknown Kadath"
+      "The Dream-Quest of Unknown Kadath",
+      "History of the Necronomicon"
     ],
     "desc": "怪異を写実的に描く画家。地下世界の食屍鬼と接触したことが示唆される。",
     "aliases": [
