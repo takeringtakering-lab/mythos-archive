@@ -812,3 +812,17 @@ body.map-modal-open{overflow:hidden}
 .book-bibliography dt{font-size:10px;color:var(--gold)}
 .book-bibliography dd{margin:0;font-size:12px;overflow-wrap:anywhere}
 .book-source-note{font-size:10px;line-height:1.7;color:var(--muted);margin:12px 0 0}
+
+/* 収録巻：詳細表示では開閉UIを使わず、収録作品と書誌情報を常時表示 */
+.book-card-heading{display:flex;align-items:center;gap:10px;padding:13px;border-bottom:1px solid var(--line)}
+.book-card-heading strong{display:inline-block;margin-left:0}
+.book-card:has(.book-card-heading){padding:0}
+.book-card-heading .category-book{flex:0 0 auto}
+.book-expanded{padding:12px 14px 14px}
+.book-bibliography-section{margin-top:14px;padding-top:10px;border-top:1px solid var(--line)}
+.book-bibliography-section>h4{margin-top:0}
+.entity-image-editor{box-sizing:border-box;width:100%}
+.entity-image-editor form label{display:block;font-size:12px;color:var(--muted)}
+.entity-image-editor input[type=file]{width:100%;max-width:100%;box-sizing:border-box;padding:10px;background:var(--panel2);border:1px solid var(--line);color:var(--ink)}
+.entity-image-editor button:disabled{opacity:.55;cursor:wait}
+@media(max-width:600px){.book-card-heading{align-items:flex-start;flex-wrap:wrap}.book-expanded{padding:10px}.entity-image-editor{padding:12px}}
