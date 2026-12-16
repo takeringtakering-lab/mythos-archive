@@ -149,7 +149,7 @@
     try {
       const {data,error}=await supabaseClient.from("archive_media").select("*").order("created_at",{ascending:false});
       if(error) throw error;
-      items=data||[]; render();
+      items=data||[]; render(); window.dispatchEvent(new CustomEvent("mythos-media-index-updated",{detail:items.map(({id,title,description,file_name,category,related_type,related_id,created_at})=>({id,title,description,file_name,category,related_type,related_id,created_at}))}));
     } catch(e) { $("#mediaCount").textContent="資料を読み込めませんでした。"; }
   }
   function publicUrl(path) {
