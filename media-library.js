@@ -56,6 +56,7 @@
           <label>資料名<input id="mediaTitle" type="text" maxlength="160" placeholder="資料の名前" required></label>
           <fieldset class="media-taxonomy"><legend>固有名詞辞典の分類（複数選択可）</legend><div id="mediaTaxonomyTags" class="media-taxonomy-tags"></div></fieldset>
           <label>説明文<textarea id="mediaDescription" rows="4" maxlength="3000" placeholder="資料の内容・出典・補足説明"></textarea></label>
+          <div class="media-form-grid"><label>体格・外見<input id="mediaPhysicalDescription" type="text" maxlength="500" placeholder="空欄の場合は不明瞭。"></label><label>年齢<input id="mediaAge" type="text" maxlength="120" placeholder="空欄の場合は不明瞭。"></label><label>性別<input id="mediaGender" type="text" maxlength="120" placeholder="空欄の場合は不明瞭。"></label></div>
           <button type="submit" id="mediaUploadButton">資料をアップロード</button>
           <button type="button" id="mediaCancelEdit" class="media-text-button" hidden>編集をキャンセル</button>
           <p id="mediaUploadStatus" class="media-status" aria-live="polite"></p>
@@ -162,10 +163,12 @@
     const wrap=$("#mediaTaxonomyTags");
     if(!wrap)return;
     const known=(window.__MYTHOS_MEDIA_ENTITIES||[]).map(x=>x.category).filter(Boolean);
-    taxonomyCategories=[...new Set(known)].sort((a,b)=>a.localeCompare(b,"ja"));
+    taxonomyCategories=[...new Set([...known,"オリジナル"])].sort((a,b)=>a==="オリジナル"?-1:b==="オリジナル"?1:a.localeCompare(b,"ja"));
     wrap.innerHTML=taxonomyCategories.map(cat=>`<label class="media-taxonomy-chip"><input type="checkbox" value="${esc(cat)}" ${selected.includes(cat)?"checked":""}><span>${esc(cat)}</span></label>`).join("");
   }
-  function selectedTags(){return [...$("#mediaTaxonomyTags").querySelectorAll("input:checked")].map(x=>x.value);}
+  function selectedTags(){const tags=[...$("#mediaTaxonomyTags").querySelectorAll("input:checked")].map(x=>x.value);return [...tags.filter(x=>x==="オリジナル"),...tags.filter(x=>x!=="オリジナル")];}
+  function classificationBadges(tags){return [...new Set(tags)].sort((a,b)=>a==="オリジナル"?-1:b==="オリジナル"?1:a.localeCompare(b,"ja")).map(tag=>`<span class="tag archive-category ${tag==="オリジナル"?"category-original":"category-neutral"}">${esc(tag)}</span>`).join("");}
+  function visualStatusMarkup(item){return `<dl class="entity-visual-status media-visual-status"><div><dt>体格・外見</dt><dd>${esc(item.physical_description||"不明瞭。")}</dd></div><div><dt>年齢</dt><dd>${esc(item.age||"不明瞭。")}</dd></div><div><dt>性別</dt><dd>${esc(item.gender||"不明瞭。")}</dd></div></dl>`;}
   function startNewItem(){
     editingId=null;$("#mediaUploadForm").reset();buildTaxonomyTags();
     $("#mediaFormHeading").textContent="資料を追加";
@@ -178,6 +181,7 @@
     editingId=id;$("#mediaUploadForm").reset();
     $("#mediaTitle").value=item.title||"";
     $("#mediaDescription").value=item.description||"";
+    $("#mediaPhysicalDescription").value=item.physical_description||"不明瞭。";$("#mediaAge").value=item.age||"不明瞭。";$("#mediaGender").value=item.gender||"不明瞭。";
     buildTaxonomyTags(item.tags||[]);
     $("#mediaFile").required=false;
     $("#mediaFormHeading").textContent="資料を編集";
@@ -192,7 +196,7 @@
     try {
       const {data,error}=await supabaseClient.from("archive_media").select("*").order("created_at",{ascending:false});
       if(error) throw error;
-      items=data||[]; render(); window.dispatchEvent(new CustomEvent("mythos-media-index-updated",{detail:items.map(({id,title,description,file_name,file_path,mime_type,category,tags,related_type,related_id,is_primary,created_at})=>({id,title,description,file_name,file_path,mime_type,category,tags,related_type,related_id,is_primary,created_at}))}));
+      items=data||[]; render(); window.dispatchEvent(new CustomEvent("mythos-media-index-updated",{detail:items.map(({id,title,description,physical_description,age,gender,file_name,file_path,mime_type,category,tags,related_type,related_id,is_primary,created_at})=>({id,title,description,physical_description,age,gender,file_name,file_path,mime_type,category,tags,related_type,related_id,is_primary,created_at}))}));
     } catch(e) { $("#mediaCount").textContent="資料を読み込めませんでした。"; }
   }
   function publicUrl(path) {
@@ -207,7 +211,7 @@
       const url=publicUrl(x.file_path), image=x.mime_type.startsWith("image/");
       const preview=image?`<img src="${esc(url)}" alt="${esc(x.title)}" loading="lazy">`:`<div class="media-pdf">PDF</div>`;
       const rel=x.related_type?`<span class="media-related">${x.related_type==="work"?"作品":"固有名詞"}と関連付け</span>`:"";
-      return `<article class="media-card">${preview}<div class="media-card-body"><span class="media-added-label">追加資料</span><span class="media-category">${esc((x.tags||[]).join(" ・ ")||"分類未設定")}</span><h3>${esc(x.title)}</h3><p>${esc(x.description)}</p>${rel}<div class="media-card-actions"><a href="${esc(url)}" target="_blank" rel="noopener">資料を開く ↗</a>${active?`<button type="button" data-media-edit="${esc(x.id)}">編集</button><button type="button" data-media-delete="${esc(x.id)}">削除</button>`:""}</div></div></article>`;
+      return `<article class="media-card">${preview}<div class="media-card-body"><span class="media-added-label">追加資料</span><div class="media-classifications">${classificationBadges(x.tags||[])||"分類未設定"}</div><h3>${esc(x.title)}</h3><p>${esc(x.description)}</p>${visualStatusMarkup(x)}${rel}<div class="media-card-actions"><a href="${esc(url)}" target="_blank" rel="noopener">資料を開く ↗</a>${active?`<button type="button" data-media-edit="${esc(x.id)}">編集</button><button type="button" data-media-delete="${esc(x.id)}">削除</button>`:""}</div></div></article>`;
     }).join("")||`<p class="media-empty">まだ資料が登録されていません。</p>`;
     $("#mediaGrid").querySelectorAll("[data-media-edit]").forEach(b=>b.addEventListener("click",()=>startEditItem(b.dataset.mediaEdit)));
     $("#mediaGrid").querySelectorAll("[data-media-delete]").forEach(b=>b.addEventListener("click",()=>removeItem(b.dataset.mediaDelete)));
@@ -228,7 +232,7 @@
         });
         filePayload={name:file.name,type:file.type,size:file.size,base64};
       }
-      const metadata={title:$("#mediaTitle").value.trim(),description:$("#mediaDescription").value.trim(),tags:selectedTags()};
+      const metadata={title:$("#mediaTitle").value.trim(),description:$("#mediaDescription").value.trim(),physical_description:$("#mediaPhysicalDescription").value.trim()||"不明瞭。",age:$("#mediaAge").value.trim()||"不明瞭。",gender:$("#mediaGender").value.trim()||"不明瞭。",tags:selectedTags()};
       if(editingId) await invoke("update",{id:editingId,file:filePayload,metadata});
       else await invoke("upload",{file:filePayload,metadata});
       $("#mediaUploadStatus").textContent=editingId?"変更を保存しました。":"アップロードしました。";
