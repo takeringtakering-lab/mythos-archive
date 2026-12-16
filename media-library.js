@@ -132,14 +132,18 @@
     editorToken=""; sessionStorage.removeItem("mythos-archive-editor-session");
     updateEditorUI(); $("#mediaAuthStatus").textContent="ログアウトしました。";
   }
-  function updateEditorUI() {
-    active=!!editorToken;
-    $("#mediaLoginFields").hidden=active;
-    $("#mediaLogout").hidden=!active;
-    $("#mediaUploadForm").hidden=!active;
-    $("#mediaEditorToggle").textContent=active?"編集モード：有効":"編集モード";
-    if(active) $("#mediaAuthStatus").textContent="編集権限が有効です。このタブを閉じると認証状態は解除されます。";
+ function updateEditorUI() {
+  active=!!editorToken;
+  $("#mediaLoginFields").hidden=active;
+  $("#mediaLogout").hidden=!active;
+  $("#mediaUploadForm").hidden=!active;
+  $("#mediaEditorToggle").textContent=active?"編集モード：有効":"編集モード";
+  if(active) {
+    $("#mediaAuthStatus").textContent="編集権限が有効です。このタブを閉じると認証状態は解除されます。";
   }
+  render();
+}
+  
   async function refresh() {
     $("#mediaCount").textContent="資料を読み込んでいます…";
     try {
