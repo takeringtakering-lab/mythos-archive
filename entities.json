@@ -27,7 +27,8 @@
     ],
     "canonicalName": "ダゴン",
     "origin": "既存神話・伝承の再構成",
-    "originNote": "既存神話・伝承の再構成"
+    "originNote": "既存神話・伝承の再構成",
+    "lore": {}
   },
   {
     "id": "cthulhu",
@@ -63,7 +64,13 @@
     ],
     "canonicalName": "クトゥルフ",
     "origin": "ラヴクラフト創案",
-    "originNote": "ラヴクラフト創案"
+    "originNote": "ラヴクラフト創案",
+    "lore": {
+      "physical": "触手のある頭部、鱗状の巨体、翼を備える。",
+      "role": "夢やカルトを通じて人間界に影響する太古の存在。",
+      "depiction": "航海記録でルルイエから姿を現し、船員たちと遭遇する。",
+      "source": "https://www.hplovecraft.com/writings/texts/fiction/cc.aspx"
+    }
   },
   {
     "id": "rlyeh",
@@ -106,7 +113,13 @@
     ],
     "canonicalName": "ルルイエ",
     "origin": "ラヴクラフト創案",
-    "originNote": "ラヴクラフト創案"
+    "originNote": "ラヴクラフト創案",
+    "lore": {
+      "physical": "人間の空間感覚を狂わせる幾何学的な建築。",
+      "role": "クトゥルフが眠る海底都市。",
+      "depiction": "ヨハンセンの航海記録で浮上し、船員が内部を目撃する。",
+      "source": "https://www.hplovecraft.com/writings/texts/fiction/cc.aspx"
+    }
   },
   {
     "id": "necronomicon",
@@ -130,7 +143,8 @@
     "aliasDetails": [],
     "canonicalName": "ネクロノミコン",
     "origin": "ラヴクラフト創案",
-    "originNote": "ラヴクラフト創案"
+    "originNote": "ラヴクラフト創案",
+    "lore": {}
   },
   {
     "id": "deep-ones",
@@ -152,7 +166,13 @@
     "aliasDetails": [],
     "canonicalName": "深きものども",
     "origin": "ラヴクラフト創案",
-    "originNote": "ラヴクラフト創案"
+    "originNote": "ラヴクラフト創案",
+    "lore": {
+      "physical": "魚や両生類を思わせる頭部と鱗、えら、膜のある手足。",
+      "role": "海中に住み、人間と取引や血縁を結ぶ種族。",
+      "depiction": "インスマスの住民の姿や伝承、語り手を追う一団として示される。",
+      "source": "https://www.hplovecraft.com/writings/texts/fiction/soi.aspx"
+    }
   },
   {
     "id": "mi-go",
@@ -173,7 +193,13 @@
     "aliasDetails": [],
     "canonicalName": "ミ＝ゴ",
     "origin": "ラヴクラフト創案",
-    "originNote": "ラヴクラフト創案"
+    "originNote": "ラヴクラフト創案",
+    "lore": {
+      "physical": "桃色で甲殻質の体、関節肢、背の膜状の翼、触角の多い頭部。",
+      "role": "地球外を往来し、人間の脳を運搬・保存する知性体。",
+      "depiction": "ヴァーモントの目撃談や手紙、録音を通して正体が明らかになる。",
+      "source": "https://www.hplovecraft.com/writings/texts/fiction/wid.aspx"
+    }
   },
   {
     "id": "shoggoth",
@@ -194,7 +220,13 @@
     "aliasDetails": [],
     "canonicalName": "ショゴス",
     "origin": "ラヴクラフト創案",
-    "originNote": "ラヴクラフト創案"
+    "originNote": "ラヴクラフト創案",
+    "lore": {
+      "physical": "不定形の巨大な塊。多数の目や器官を一時的に作る。",
+      "role": "古のものが労働用に作った生物。",
+      "depiction": "南極の遺跡で痕跡が見つかり、探検隊が地下で追われる。",
+      "source": "https://www.hplovecraft.com/writings/texts/fiction/mm.aspx"
+    }
   },
   {
     "id": "elder-things",
@@ -216,7 +248,13 @@
     "aliasDetails": [],
     "canonicalName": "古のもの",
     "origin": "ラヴクラフト創案",
-    "originNote": "ラヴクラフト創案"
+    "originNote": "ラヴクラフト創案",
+    "lore": {
+      "physical": "樽状の胴に五本の隆起、膜翼と複数の触手を持つ。",
+      "role": "南極に都市を築き、地球生命史に関わった古代種族。",
+      "depiction": "遺骸・壁画・都市の調査から歴史が語られる。",
+      "source": "https://www.hplovecraft.com/writings/texts/fiction/mm.aspx"
+    }
   },
   {
     "id": "nyarlathotep",
@@ -266,7 +304,13 @@
     ],
     "canonicalName": "ナイアーラトテップ",
     "origin": "ラヴクラフト創案",
-    "originNote": "ラヴクラフト創案"
+    "originNote": "ラヴクラフト創案",
+    "lore": {
+      "physical": "短編では浅黒く細身で、ファラオを思わせる人物。",
+      "role": "人々を魅了し、恐怖と社会の崩壊を広げる存在。",
+      "depiction": "エジプトから現れ、科学の見世物を行いながら各地を巡る。",
+      "source": "https://www.hplovecraft.com/writings/texts/fiction/n.aspx"
+    }
   },
   {
     "id": "azathoth",
@@ -302,7 +346,8 @@
     ],
     "canonicalName": "アザトース",
     "origin": "ラヴクラフト創案",
-    "originNote": "ラヴクラフト創案"
+    "originNote": "ラヴクラフト創案",
+    "lore": {}
   },
   {
     "id": "yog-sothoth",
@@ -345,7 +390,13 @@
     ],
     "canonicalName": "ヨグ＝ソトース",
     "origin": "ラヴクラフト創案",
-    "originNote": "ラヴクラフト創案"
+    "originNote": "ラヴクラフト創案",
+    "lore": {
+      "physical": "不明瞭。",
+      "role": "時間・空間を超える存在としてウェイトリー家の儀式に関わる。",
+      "depiction": "姿よりも儀式・血統・禁書の記述を通じて示される。",
+      "source": "https://www.hplovecraft.com/writings/texts/fiction/dh.aspx"
+    }
   },
   {
     "id": "wilbur",
@@ -366,7 +417,13 @@
     "aliasDetails": [],
     "canonicalName": "ウィルバー・ウェイトリー",
     "origin": "ラヴクラフト創案",
-    "originNote": "ラヴクラフト創案"
+    "originNote": "ラヴクラフト創案",
+    "lore": {
+      "physical": "急速に成長し、成人後は約八フィート。山羊を思わせる異形。",
+      "role": "禁書を求め、ウェイトリー家の儀式を進める青年。",
+      "depiction": "ミスカトニック大学を訪れてネクロノミコンを求める。",
+      "source": "https://www.hplovecraft.com/writings/texts/fiction/dh.aspx"
+    }
   },
   {
     "id": "armitage",
@@ -387,7 +444,13 @@
     "aliasDetails": [],
     "canonicalName": "ヘンリー・アーミテッジ",
     "origin": "ラヴクラフト創案",
-    "originNote": "ラヴクラフト創案"
+    "originNote": "ラヴクラフト創案",
+    "lore": {
+      "physical": "不明瞭。",
+      "role": "大学図書館長で、怪異を調査する学者。",
+      "depiction": "ウィルバーの訪問を受け、後にダンウィッチで対抗策を講じる。",
+      "source": "https://www.hplovecraft.com/writings/texts/fiction/dh.aspx"
+    }
   },
   {
     "id": "obediah",
@@ -422,7 +485,13 @@
     ],
     "canonicalName": "オベド・マーシュ",
     "origin": "ラヴクラフト創案",
-    "originNote": "ラヴクラフト創案"
+    "originNote": "ラヴクラフト創案",
+    "lore": {
+      "physical": "不明瞭。",
+      "role": "インスマスの船長・実業家。深きものどもとの取引を始める。",
+      "depiction": "語り手がザドックの証言を聞く中で、過去の人物として語られる。",
+      "source": "https://www.hplovecraft.com/writings/texts/fiction/soi.aspx"
+    }
   },
   {
     "id": "zadok",
@@ -443,7 +512,13 @@
     "aliasDetails": [],
     "canonicalName": "ザドック・アレン",
     "origin": "ラヴクラフト創案",
-    "originNote": "ラヴクラフト創案"
+    "originNote": "ラヴクラフト創案",
+    "lore": {
+      "physical": "高齢で、町の人々から酒に酔った老人と見られている。",
+      "role": "インスマスの過去を語る証人。",
+      "depiction": "語り手にマーシュ家と海との契約を長く語る。",
+      "source": "https://www.hplovecraft.com/writings/texts/fiction/soi.aspx"
+    }
   },
   {
     "id": "thurston",
@@ -464,7 +539,8 @@
     "aliasDetails": [],
     "canonicalName": "フランシス・ウェイランド・サーストン",
     "origin": "ラヴクラフト創案",
-    "originNote": "ラヴクラフト創案"
+    "originNote": "ラヴクラフト創案",
+    "lore": {}
   },
   {
     "id": "wilcox",
@@ -485,7 +561,13 @@
     "aliasDetails": [],
     "canonicalName": "ヘンリー・アンソニー・ウィルコックス",
     "origin": "ラヴクラフト創案",
-    "originNote": "ラヴクラフト創案"
+    "originNote": "ラヴクラフト創案",
+    "lore": {
+      "physical": "不明瞭。",
+      "role": "奇怪な夢を彫刻にする若い芸術家。",
+      "depiction": "粘土の浅浮彫を作った人物として調査記録に現れる。",
+      "source": "https://www.hplovecraft.com/writings/texts/fiction/cc.aspx"
+    }
   },
   {
     "id": "johansen",
@@ -506,7 +588,13 @@
     "aliasDetails": [],
     "canonicalName": "グスタフ・ヨハンセン",
     "origin": "ラヴクラフト創案",
-    "originNote": "ラヴクラフト創案"
+    "originNote": "ラヴクラフト創案",
+    "lore": {
+      "physical": "不明瞭。",
+      "role": "ルルイエでの遭遇を記録したノルウェー人船員。",
+      "depiction": "航海記録を残し、クトゥルフとの遭遇を伝える。",
+      "source": "https://www.hplovecraft.com/writings/texts/fiction/cc.aspx"
+    }
   },
   {
     "id": "carter",
@@ -530,7 +618,8 @@
     "aliasDetails": [],
     "canonicalName": "ランドルフ・カーター",
     "origin": "ラヴクラフト創案",
-    "originNote": "ラヴクラフト創案"
+    "originNote": "ラヴクラフト創案",
+    "lore": {}
   },
   {
     "id": "arkham",
@@ -554,7 +643,8 @@
     "aliasDetails": [],
     "canonicalName": "アーカム",
     "origin": "ラヴクラフト創案",
-    "originNote": "ラヴクラフト創案"
+    "originNote": "ラヴクラフト創案",
+    "lore": {}
   },
   {
     "id": "innsmouth",
@@ -575,7 +665,13 @@
     "aliasDetails": [],
     "canonicalName": "インスマス",
     "origin": "ラヴクラフト創案",
-    "originNote": "ラヴクラフト創案"
+    "originNote": "ラヴクラフト創案",
+    "lore": {
+      "physical": "港の悪臭、荒廃した建物、住民の異様な顔つきが目立つ。",
+      "role": "深きものどもとの取引で衰退した港町。",
+      "depiction": "旅行中の語り手が立ち寄り、夜に逃げる舞台となる。",
+      "source": "https://www.hplovecraft.com/writings/texts/fiction/soi.aspx"
+    }
   },
   {
     "id": "dunwich",
@@ -610,7 +706,13 @@
     ],
     "canonicalName": "ダンウィッチ",
     "origin": "ラヴクラフト創案",
-    "originNote": "ラヴクラフト創案"
+    "originNote": "ラヴクラフト創案",
+    "lore": {
+      "physical": "荒れた農家、丘陵、古い橋と教会がある村。",
+      "role": "ウェイトリー家と怪異の中心となる舞台。",
+      "depiction": "伝承や住民の証言から異変の全容が明らかになる。",
+      "source": "https://www.hplovecraft.com/writings/texts/fiction/dh.aspx"
+    }
   },
   {
     "id": "miskatonic",
@@ -633,7 +735,8 @@
     "aliasDetails": [],
     "canonicalName": "ミスカトニック大学",
     "origin": "ラヴクラフト創案",
-    "originNote": "ラヴクラフト創案"
+    "originNote": "ラヴクラフト創案",
+    "lore": {}
   },
   {
     "id": "exham",
@@ -655,7 +758,8 @@
     "aliasDetails": [],
     "canonicalName": "エクハム・プライア",
     "origin": "ラヴクラフト創案",
-    "originNote": "ラヴクラフト創案"
+    "originNote": "ラヴクラフト創案",
+    "lore": {}
   },
   {
     "id": "shunned-house",
@@ -676,7 +780,8 @@
     "aliasDetails": [],
     "canonicalName": "忌み嫌われる家",
     "origin": "ラヴクラフト創案",
-    "originNote": "ラヴクラフト創案"
+    "originNote": "ラヴクラフト創案",
+    "lore": {}
   },
   {
     "id": "trap",
@@ -697,7 +802,8 @@
     "aliasDetails": [],
     "canonicalName": "輝くトラペゾヘドロン",
     "origin": "ラヴクラフト創案",
-    "originNote": "ラヴクラフト創案"
+    "originNote": "ラヴクラフト創案",
+    "lore": {}
   },
   {
     "id": "silver-key",
@@ -719,7 +825,8 @@
     "aliasDetails": [],
     "canonicalName": "銀の鍵",
     "origin": "ラヴクラフト創案",
-    "originNote": "ラヴクラフト創案"
+    "originNote": "ラヴクラフト創案",
+    "lore": {}
   },
   {
     "id": "pnakotic",
@@ -763,7 +870,8 @@
     ],
     "canonicalName": "ナコト写本",
     "origin": "ラヴクラフト創案",
-    "originNote": "ラヴクラフト創案"
+    "originNote": "ラヴクラフト創案",
+    "lore": {}
   },
   {
     "id": "book-eibon",
@@ -798,7 +906,8 @@
     ],
     "canonicalName": "エイボンの書",
     "origin": "他作家から継承（クラーク・アシュトン・スミス）",
-    "originNote": "他作家から継承（クラーク・アシュトン・スミス）"
+    "originNote": "他作家から継承（クラーク・アシュトン・スミス）",
+    "lore": {}
   },
   {
     "id": "seven-books-hsan",
@@ -821,7 +930,8 @@
     "aliasDetails": [],
     "canonicalName": "フサンの七秘聖典",
     "origin": "ラヴクラフト創案",
-    "originNote": "ラヴクラフト創案"
+    "originNote": "ラヴクラフト創案",
+    "lore": {}
   },
   {
     "id": "eltdown-shards",
@@ -842,7 +952,8 @@
     "aliasDetails": [],
     "canonicalName": "エルトダウン陶片",
     "origin": "共同創作・改稿関係",
-    "originNote": "共同創作・改稿関係"
+    "originNote": "共同創作・改稿関係",
+    "lore": {}
   },
   {
     "id": "cultes-des-goules",
@@ -863,7 +974,8 @@
     "aliasDetails": [],
     "canonicalName": "屍食教典儀",
     "origin": "他作家から継承（ロバート・ブロック）",
-    "originNote": "他作家から継承（ロバート・ブロック）"
+    "originNote": "他作家から継承（ロバート・ブロック）",
+    "lore": {}
   },
   {
     "id": "unaussprechlichen",
@@ -884,7 +996,8 @@
     "aliasDetails": [],
     "canonicalName": "無名祭祀書",
     "origin": "他作家から継承（ロバート・E・ハワード）",
-    "originNote": "他作家から継承（ロバート・E・ハワード）"
+    "originNote": "他作家から継承（ロバート・E・ハワード）",
+    "lore": {}
   },
   {
     "id": "lovecraft",
@@ -906,7 +1019,8 @@
     "aliasDetails": [],
     "canonicalName": "H・P・ラヴクラフト",
     "origin": "実在人物",
-    "originNote": "実在人物"
+    "originNote": "実在人物",
+    "lore": {}
   },
   {
     "id": "shub-niggurath",
@@ -927,7 +1041,8 @@
     ],
     "canonicalName": "シュブ＝ニグラス",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "yig",
@@ -946,7 +1061,8 @@
     ],
     "canonicalName": "イグ",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "hastur",
@@ -965,7 +1081,8 @@
     ],
     "canonicalName": "ハスター",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "tsathoggua",
@@ -984,7 +1101,8 @@
     ],
     "canonicalName": "ツァトゥグァ",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "ghatanothoa",
@@ -1003,7 +1121,8 @@
     ],
     "canonicalName": "ガタノソア",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "elder-gods",
@@ -1022,7 +1141,8 @@
     ],
     "canonicalName": "旧神",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "night-gaunts",
@@ -1042,7 +1162,8 @@
     ],
     "canonicalName": "夜鬼",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "ghouls",
@@ -1062,7 +1183,8 @@
     ],
     "canonicalName": "食屍鬼",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "gug",
@@ -1081,7 +1203,8 @@
     ],
     "canonicalName": "ググ",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "zoog",
@@ -1100,7 +1223,8 @@
     ],
     "canonicalName": "ズーグ",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "moon-beasts",
@@ -1119,7 +1243,8 @@
     ],
     "canonicalName": "月棲獣",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "gnoph-keh",
@@ -1138,7 +1263,8 @@
     ],
     "canonicalName": "ノフ＝ケー",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "flying-polyps",
@@ -1157,7 +1283,8 @@
     ],
     "canonicalName": "盲目白痴のもの／盲目のポリプ",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "great-race-yith",
@@ -1177,7 +1304,8 @@
     ],
     "canonicalName": "イースの大いなる種族",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "mi-go-yuggoth",
@@ -1196,7 +1324,8 @@
     ],
     "canonicalName": "ユゴスのミ＝ゴ",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "deep-one-hybrid",
@@ -1215,7 +1344,8 @@
     ],
     "canonicalName": "深きものとの混血",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "dunwich-whateley",
@@ -1234,7 +1364,8 @@
     ],
     "canonicalName": "ウェイトリー家",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "lavinia-whateley",
@@ -1253,7 +1384,8 @@
     ],
     "canonicalName": "ラヴィニア・ウェイトリー",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "old-whateley",
@@ -1272,7 +1404,8 @@
     ],
     "canonicalName": "オールド・ウェイトリー",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "curwen",
@@ -1291,7 +1424,8 @@
     ],
     "canonicalName": "ジョセフ・カーウィン",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "charles-ward",
@@ -1310,7 +1444,8 @@
     ],
     "canonicalName": "チャールズ・デクスター・ウォード",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "willett",
@@ -1329,7 +1464,8 @@
     ],
     "canonicalName": "マリナス・ビックネル・ウィレット",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "danforth",
@@ -1348,7 +1484,13 @@
     ],
     "canonicalName": "ダンフォース",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {
+      "physical": "不明瞭。",
+      "role": "南極探検隊の大学院生。",
+      "depiction": "ダイアーと古代都市を調査し、帰還後に精神的打撃を受ける。",
+      "source": "https://www.hplovecraft.com/writings/texts/fiction/mm.aspx"
+    }
   },
   {
     "id": "lake",
@@ -1365,7 +1507,13 @@
     "aliases": [],
     "canonicalName": "レイク",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {
+      "physical": "不明瞭。",
+      "role": "南極探検隊の生物学者。",
+      "depiction": "山脈で未知の遺骸を見つけるが、調査中の野営地が襲われる。",
+      "source": "https://www.hplovecraft.com/writings/texts/fiction/mm.aspx"
+    }
   },
   {
     "id": "peabody",
@@ -1382,7 +1530,8 @@
     "aliases": [],
     "canonicalName": "ピー body",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "amesbury",
@@ -1401,7 +1550,8 @@
     ],
     "canonicalName": "エイムズベリー",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "pickman",
@@ -1421,7 +1571,8 @@
     ],
     "canonicalName": "リチャード・アプトン・ピックマン",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "erich-zann",
@@ -1440,7 +1591,13 @@
     ],
     "canonicalName": "エーリッヒ・ツァン",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {
+      "physical": "老いた、無口なヴィオラ奏者。",
+      "role": "異様な音楽を奏でる音楽家。",
+      "depiction": "屋根裏部屋で演奏し、窓の外の異常なものに抗う。",
+      "source": "https://www.hplovecraft.com/writings/texts/fiction/m.aspx"
+    }
   },
   {
     "id": "asaph-sawyer",
@@ -1459,7 +1616,8 @@
     ],
     "canonicalName": "アサフ・ソーヤー",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "innsmouth-dagon-temple",
@@ -1478,7 +1636,8 @@
     ],
     "canonicalName": "ダゴン秘密教団",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "starry-wisdom",
@@ -1497,7 +1656,8 @@
     ],
     "canonicalName": "星の智慧派",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "cult-of-cthulhu",
@@ -1516,7 +1676,8 @@
     ],
     "canonicalName": "クトゥルフ教団",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "miskatonic-river",
@@ -1536,7 +1697,8 @@
     ],
     "canonicalName": "ミスカトニック川",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "devils-reef",
@@ -1555,7 +1717,8 @@
     ],
     "canonicalName": "悪魔礁",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "miskatonic-valley",
@@ -1575,7 +1738,8 @@
     ],
     "canonicalName": "ミスカトニック渓谷",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "kingsport",
@@ -1595,7 +1759,8 @@
     ],
     "canonicalName": "キングスポート",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "dunwich-hills",
@@ -1614,7 +1779,8 @@
     ],
     "canonicalName": "ダンウィッチの丘陵",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "sentinel-hill",
@@ -1633,7 +1799,8 @@
     ],
     "canonicalName": "センティネル・ヒル",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "old-ones-city",
@@ -1652,7 +1819,8 @@
     ],
     "canonicalName": "古のものの都市",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "witch-house",
@@ -1671,7 +1839,8 @@
     ],
     "canonicalName": "魔女の家",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "pickman-tunnel",
@@ -1690,7 +1859,8 @@
     ],
     "canonicalName": "ピックマンの地下通路",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "black-stone",
@@ -1709,7 +1879,8 @@
     ],
     "canonicalName": "黒い石",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "yellow-sign",
@@ -1728,7 +1899,8 @@
     ],
     "canonicalName": "黄の印",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "king-in-yellow",
@@ -1747,7 +1919,8 @@
     ],
     "canonicalName": "黄衣の王",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "book-of-azathoth",
@@ -1766,7 +1939,8 @@
     ],
     "canonicalName": "アザトースの書",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "sussex-manuscript",
@@ -1785,7 +1959,8 @@
     ],
     "canonicalName": "サセックス写本",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "de-vermis-mysteriis",
@@ -1804,7 +1979,8 @@
     ],
     "canonicalName": "妖蛆の秘密",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "rlyehian",
@@ -1823,7 +1999,8 @@
     ],
     "canonicalName": "ルルイエ語",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "great-old-ones",
@@ -1843,7 +2020,8 @@
     ],
     "canonicalName": "旧支配者",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "dreamlands",
@@ -1864,7 +2042,8 @@
     ],
     "canonicalName": "ドリームランド",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "plateau-leng",
@@ -1884,7 +2063,8 @@
     ],
     "canonicalName": "レン高原",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "kadath",
@@ -1903,7 +2083,8 @@
     ],
     "canonicalName": "カダス",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "ulthar",
@@ -1923,7 +2104,8 @@
     ],
     "canonicalName": "ウルタール",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "celephais-city",
@@ -1943,7 +2125,8 @@
     ],
     "canonicalName": "セレファイス",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "sarnath",
@@ -1962,7 +2145,8 @@
     ],
     "canonicalName": "サーナス",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "ib",
@@ -1981,7 +2165,8 @@
     ],
     "canonicalName": "イブ",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "leng-monastery",
@@ -2000,7 +2185,8 @@
     ],
     "canonicalName": "レン高原の修道院",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "strange-high-house",
@@ -2019,7 +2205,8 @@
     ],
     "canonicalName": "霧の高みの家",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "great-library-pnakotus",
@@ -2038,7 +2225,8 @@
     ],
     "canonicalName": "大図書館パナコタス",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "black-goat-woods",
@@ -2057,7 +2245,8 @@
     ],
     "canonicalName": "森の黒山羊",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "azathoth-court",
@@ -2076,7 +2265,8 @@
     ],
     "canonicalName": "アザトースの宮廷",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "yuggoth",
@@ -2096,7 +2286,8 @@
     ],
     "canonicalName": "ユゴス",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "antarctic-city",
@@ -2115,7 +2306,8 @@
     ],
     "canonicalName": "南極の古代都市",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "witch-cult",
@@ -2134,7 +2326,8 @@
     ],
     "canonicalName": "魔女の集会",
     "source": "https://www.hplovecraft.com/writings/",
-    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions"
+    "sourceLabel": "H. P. Lovecraft Archive — Writings / Creations; provenance notes cross-checked against author bibliography and relevant story attributions",
+    "lore": {}
   },
   {
     "id": "tempest-mountain",
@@ -2152,7 +2345,8 @@
     ],
     "canonicalName": "テンペスト山",
     "origin": "ラヴクラフト創作",
-    "originNote": "作品内の架空地名"
+    "originNote": "作品内の架空地名",
+    "lore": {}
   },
   {
     "id": "catskill-mountains",
@@ -2170,7 +2364,8 @@
     ],
     "canonicalName": "キャッツキル山地",
     "origin": "実在の地名",
-    "originNote": "ニューヨーク州の山地"
+    "originNote": "ニューヨーク州の山地",
+    "lore": {}
   },
   {
     "id": "martense-family",
@@ -2190,7 +2385,8 @@
     ],
     "canonicalName": "マーテンス家",
     "origin": "ラヴクラフト創作",
-    "originNote": "作品内の架空の一族"
+    "originNote": "作品内の架空の一族",
+    "lore": {}
   },
   {
     "id": "martense-mansion",
@@ -2208,7 +2404,8 @@
     ],
     "canonicalName": "マーテンス邸",
     "origin": "ラヴクラフト創作",
-    "originNote": "作品内の架空の建造物"
+    "originNote": "作品内の架空の建造物",
+    "lore": {}
   },
   {
     "id": "jan-martense",
@@ -2225,7 +2422,8 @@
     ],
     "canonicalName": "ジャン・マーテンス",
     "origin": "ラヴクラフト創作",
-    "originNote": "作品内の架空人物"
+    "originNote": "作品内の架空人物",
+    "lore": {}
   },
   {
     "id": "lefferts-corners",
@@ -2242,7 +2440,8 @@
     ],
     "canonicalName": "レファーツ・コーナーズ",
     "origin": "ラヴクラフト創作",
-    "originNote": "作品内の架空地名"
+    "originNote": "作品内の架空地名",
+    "lore": {}
   },
   {
     "id": "nathaniel-wingate-peaslee",
@@ -2263,7 +2462,13 @@
     "aliasDetails": [],
     "canonicalName": "ネイサニエル・ウィンゲート・ピースリー",
     "origin": "ラヴクラフト創案・作中言及",
-    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく"
+    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく",
+    "lore": {
+      "physical": "不明瞭。",
+      "role": "大学教授で、記憶の空白を調べる語り手。",
+      "depiction": "人格を失った期間と回復後の記録を一人称で語る。",
+      "source": "https://www.hplovecraft.com/writings/texts/fiction/sot.aspx"
+    }
   },
   {
     "id": "wingate-peaslee",
@@ -2283,7 +2488,8 @@
     "aliasDetails": [],
     "canonicalName": "ウィンゲート・ピースリー",
     "origin": "ラヴクラフト創案・作中言及",
-    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく"
+    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく",
+    "lore": {}
   },
   {
     "id": "alice-keezar-peaslee",
@@ -2303,7 +2509,8 @@
     "aliasDetails": [],
     "canonicalName": "アリス・キーズァー・ピースリー",
     "origin": "ラヴクラフト創案・作中言及",
-    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく"
+    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく",
+    "lore": {}
   },
   {
     "id": "robert-peaslee",
@@ -2320,7 +2527,8 @@
     "aliasDetails": [],
     "canonicalName": "ロバート・ピースリー",
     "origin": "ラヴクラフト創案・作中言及",
-    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく"
+    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく",
+    "lore": {}
   },
   {
     "id": "hannah-peaslee",
@@ -2337,7 +2545,8 @@
     "aliasDetails": [],
     "canonicalName": "ハンナ・ピースリー",
     "origin": "ラヴクラフト創案・作中言及",
-    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく"
+    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく",
+    "lore": {}
   },
   {
     "id": "jonathan-peaslee",
@@ -2354,7 +2563,8 @@
     "aliasDetails": [],
     "canonicalName": "ジョナサン・ピースリー",
     "origin": "ラヴクラフト創案・作中言及",
-    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく"
+    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく",
+    "lore": {}
   },
   {
     "id": "hannah-wingate-peaslee",
@@ -2373,7 +2583,8 @@
     "aliasDetails": [],
     "canonicalName": "ハンナ・ウィンゲート・ピースリー",
     "origin": "ラヴクラフト創案・作中言及",
-    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく"
+    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく",
+    "lore": {}
   },
   {
     "id": "william-dyer",
@@ -2393,7 +2604,13 @@
     "aliasDetails": [],
     "canonicalName": "ウィリアム・ダイアー",
     "origin": "ラヴクラフト創案・作中言及",
-    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく"
+    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく",
+    "lore": {
+      "physical": "不明瞭。",
+      "role": "ミスカトニック大学の地質学者・探検隊員。",
+      "depiction": "南極探検の記録者として、遺跡と発見を報告する。",
+      "source": "https://www.hplovecraft.com/writings/texts/fiction/mm.aspx"
+    }
   },
   {
     "id": "titus-sempronius-blaesus",
@@ -2412,7 +2629,8 @@
     "aliasDetails": [],
     "canonicalName": "ティトゥス・センプロニウス・ブラエスス",
     "origin": "ラヴクラフト創案・作中言及",
-    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく"
+    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく",
+    "lore": {}
   },
   {
     "id": "bartolomeo-corsi",
@@ -2431,7 +2649,8 @@
     "aliasDetails": [],
     "canonicalName": "バルトロメオ・コルシ",
     "origin": "ラヴクラフト創案・作中言及",
-    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく"
+    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく",
+    "lore": {}
   },
   {
     "id": "crom-ya",
@@ -2450,7 +2669,8 @@
     "aliasDetails": [],
     "canonicalName": "クロム＝ヤ",
     "origin": "ラヴクラフト創案・作中言及",
-    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく"
+    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく",
+    "lore": {}
   },
   {
     "id": "khephnes",
@@ -2469,7 +2689,8 @@
     "aliasDetails": [],
     "canonicalName": "ケフネス",
     "origin": "ラヴクラフト創案・作中言及",
-    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく"
+    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく",
+    "lore": {}
   },
   {
     "id": "nevil-kingston-brown",
@@ -2489,7 +2710,8 @@
     "aliasDetails": [],
     "canonicalName": "ネヴィル・キングストン＝ブラウン",
     "origin": "ラヴクラフト創案・作中言及",
-    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく"
+    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく",
+    "lore": {}
   },
   {
     "id": "pierre-louis-montagny",
@@ -2510,7 +2732,8 @@
     "canonicalName": "ピエール＝ルイ・モンマニー",
     "origin": "ラヴクラフト創案・作中言及",
     "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/sot.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/sot.aspx",
+    "lore": {}
   },
   {
     "id": "nug-soth",
@@ -2529,7 +2752,8 @@
     "aliasDetails": [],
     "canonicalName": "ヌグ＝ソス",
     "origin": "ラヴクラフト創案・作中言及",
-    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく"
+    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく",
+    "lore": {}
   },
   {
     "id": "sggha",
@@ -2549,7 +2773,8 @@
     "aliasDetails": [],
     "canonicalName": "スグ＝ハ",
     "origin": "ラヴクラフト創案・作中言及",
-    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく"
+    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく",
+    "lore": {}
   },
   {
     "id": "theodotides",
@@ -2568,7 +2793,8 @@
     "aliasDetails": [],
     "canonicalName": "テオドティデス",
     "origin": "ラヴクラフト創案・作中言及",
-    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく"
+    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく",
+    "lore": {}
   },
   {
     "id": "james-woodville",
@@ -2587,7 +2813,8 @@
     "aliasDetails": [],
     "canonicalName": "ジェームズ・ウッドヴィル",
     "origin": "ラヴクラフト創案・作中言及",
-    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく"
+    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく",
+    "lore": {}
   },
   {
     "id": "yiang-li",
@@ -2607,7 +2834,8 @@
     "aliasDetails": [],
     "canonicalName": "イアン＝リー",
     "origin": "ラヴクラフト創案・作中言及",
-    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく"
+    "originNote": "原作本文に登場・言及。詳細な表記は底本に基づく",
+    "lore": {}
   },
   {
     "id": "joe-slater",
@@ -2626,7 +2854,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/bws.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/bws.aspx",
+    "lore": {}
   },
   {
     "id": "george-gammell-angell",
@@ -2646,7 +2875,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cc.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cc.aspx",
+    "lore": {}
   },
   {
     "id": "john-raymond-legrasse",
@@ -2665,7 +2895,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cc.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cc.aspx",
+    "lore": {}
   },
   {
     "id": "william-channing-webb",
@@ -2684,7 +2915,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cc.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cc.aspx",
+    "lore": {}
   },
   {
     "id": "castro-cult-witness",
@@ -2701,7 +2933,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cc.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cc.aspx",
+    "lore": {}
   },
   {
     "id": "robert-blake",
@@ -2720,7 +2953,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/hd.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/hd.aspx",
+    "lore": {}
   },
   {
     "id": "edwin-m-lillibridge",
@@ -2739,7 +2973,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/hd.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/hd.aspx",
+    "lore": {}
   },
   {
     "id": "arthur-munroe",
@@ -2758,7 +2993,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/lf.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/lf.aspx",
+    "lore": {}
   },
   {
     "id": "gerrit-martense",
@@ -2778,7 +3014,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/lf.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/lf.aspx",
+    "lore": {}
   },
   {
     "id": "george-bennett",
@@ -2797,7 +3034,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/lf.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/lf.aspx",
+    "lore": {}
   },
   {
     "id": "william-tobey",
@@ -2816,7 +3054,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/lf.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/lf.aspx",
+    "lore": {}
   },
   {
     "id": "ammi-pierce",
@@ -2836,7 +3075,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cs.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cs.aspx",
+    "lore": {}
   },
   {
     "id": "nahum-gardner",
@@ -2856,7 +3096,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cs.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cs.aspx",
+    "lore": {}
   },
   {
     "id": "albert-n-wilmarth",
@@ -2876,7 +3117,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/wid.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/wid.aspx",
+    "lore": {}
   },
   {
     "id": "henry-w-akeley",
@@ -2895,7 +3137,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/wid.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/wid.aspx",
+    "lore": {}
   },
   {
     "id": "eli-davenport",
@@ -2914,7 +3157,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/wid.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/wid.aspx",
+    "lore": {}
   },
   {
     "id": "walter-brown",
@@ -2933,7 +3177,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/wid.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/wid.aspx",
+    "lore": {}
   },
   {
     "id": "walter-gilman",
@@ -2953,7 +3198,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dwh.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dwh.aspx",
+    "lore": {}
   },
   {
     "id": "keziah-mason",
@@ -2973,7 +3219,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dwh.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dwh.aspx",
+    "lore": {}
   },
   {
     "id": "brown-jenkin",
@@ -2992,7 +3239,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dwh.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dwh.aspx",
+    "lore": {}
   },
   {
     "id": "frank-elwood",
@@ -3011,7 +3259,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dwh.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dwh.aspx",
+    "lore": {}
   },
   {
     "id": "joe-mazurewicz",
@@ -3031,7 +3280,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dwh.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dwh.aspx",
+    "lore": {}
   },
   {
     "id": "father-iwanicki",
@@ -3051,7 +3301,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dwh.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dwh.aspx",
+    "lore": {}
   },
   {
     "id": "professor-upham",
@@ -3071,7 +3322,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dwh.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dwh.aspx",
+    "lore": {}
   },
   {
     "id": "dombrowski",
@@ -3090,7 +3342,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dwh.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dwh.aspx",
+    "lore": {}
   },
   {
     "id": "paul-choynski",
@@ -3110,7 +3363,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dwh.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dwh.aspx",
+    "lore": {}
   },
   {
     "id": "desrochers",
@@ -3129,7 +3383,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dwh.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dwh.aspx",
+    "lore": {}
   },
   {
     "id": "anastasia-wolejko",
@@ -3149,7 +3404,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dwh.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dwh.aspx",
+    "lore": {}
   },
   {
     "id": "edward-derby",
@@ -3169,7 +3425,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/td.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/td.aspx",
+    "lore": {}
   },
   {
     "id": "asenath-waite",
@@ -3189,7 +3446,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/td.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/td.aspx",
+    "lore": {}
   },
   {
     "id": "ephraim-waite",
@@ -3209,7 +3467,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/td.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/td.aspx",
+    "lore": {}
   },
   {
     "id": "daniel-upton",
@@ -3228,7 +3487,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/td.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/td.aspx",
+    "lore": {}
   },
   {
     "id": "warren-rice",
@@ -3247,7 +3507,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dh.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dh.aspx",
+    "lore": {}
   },
   {
     "id": "francis-morgan",
@@ -3266,7 +3527,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dh.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dh.aspx",
+    "lore": {}
   },
   {
     "id": "earl-sawyer",
@@ -3286,7 +3548,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dh.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dh.aspx",
+    "lore": {}
   },
   {
     "id": "joe-osborn",
@@ -3306,7 +3569,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dh.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dh.aspx",
+    "lore": {}
   },
   {
     "id": "curtis-whateley",
@@ -3325,7 +3589,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dh.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dh.aspx",
+    "lore": {}
   },
   {
     "id": "nasht",
@@ -3344,7 +3609,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dq.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dq.aspx",
+    "lore": {}
   },
   {
     "id": "kaman-thah",
@@ -3364,7 +3630,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dq.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dq.aspx",
+    "lore": {}
   },
   {
     "id": "king-kuranes",
@@ -3384,7 +3651,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dq.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dq.aspx",
+    "lore": {}
   },
   {
     "id": "atal",
@@ -3402,7 +3670,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dq.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dq.aspx",
+    "lore": {}
   },
   {
     "id": "barzai-the-wise",
@@ -3422,7 +3691,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dq.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/dq.aspx",
+    "lore": {}
   },
   {
     "id": "michel-mauvais",
@@ -3441,7 +3711,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/al.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/al.aspx",
+    "lore": {}
   },
   {
     "id": "antoine",
@@ -3460,7 +3731,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/al.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/al.aspx",
+    "lore": {}
   },
   {
     "id": "samuel-johnson",
@@ -3480,7 +3752,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/rdsj.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/rdsj.aspx",
+    "lore": {}
   },
   {
     "id": "james-boswell",
@@ -3499,7 +3772,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/rdsj.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/rdsj.aspx",
+    "lore": {}
   },
   {
     "id": "joe-birch",
@@ -3519,7 +3793,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/iv.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/iv.aspx",
+    "lore": {}
   },
   {
     "id": "joel-manton",
@@ -3539,7 +3814,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/u.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/u.aspx",
+    "lore": {}
   },
   {
     "id": "karl-heinrich",
@@ -3559,7 +3835,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/t.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/t.aspx",
+    "lore": {}
   },
   {
     "id": "thomas-malone",
@@ -3579,7 +3856,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/rh.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/rh.aspx",
+    "lore": {}
   },
   {
     "id": "robert-suydam",
@@ -3599,7 +3877,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/rh.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/rh.aspx",
+    "lore": {}
   },
   {
     "id": "basil-elton",
@@ -3619,7 +3898,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/ws.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/ws.aspx",
+    "lore": {}
   },
   {
     "id": "harley-warren",
@@ -3638,7 +3918,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文の登場箇所を確認。人物・存在としての位置づけは作品内の記述に基づく。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/src.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/src.aspx",
+    "lore": {}
   },
   {
     "id": "charles-le-sorcier",
@@ -3658,7 +3939,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/a.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/a.aspx",
+    "lore": {}
   },
   {
     "id": "pierre-guardian",
@@ -3677,7 +3959,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/a.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/a.aspx",
+    "lore": {}
   },
   {
     "id": "godfrey-comte",
@@ -3696,7 +3979,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/a.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/a.aspx",
+    "lore": {}
   },
   {
     "id": "henri-comte",
@@ -3715,7 +3999,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/a.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/a.aspx",
+    "lore": {}
   },
   {
     "id": "elihu-whipple",
@@ -3736,7 +4021,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/sh.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/sh.aspx",
+    "lore": {}
   },
   {
     "id": "ann-white",
@@ -3755,7 +4041,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/sh.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/sh.aspx",
+    "lore": {}
   },
   {
     "id": "preserved-smith",
@@ -3774,7 +4061,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/sh.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/sh.aspx",
+    "lore": {}
   },
   {
     "id": "chad-hopkins",
@@ -3794,7 +4082,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/sh.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/sh.aspx",
+    "lore": {}
   },
   {
     "id": "eleazar-durfee",
@@ -3813,7 +4102,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/sh.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/sh.aspx",
+    "lore": {}
   },
   {
     "id": "paul-roulet",
@@ -3832,7 +4122,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/sh.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/sh.aspx",
+    "lore": {}
   },
   {
     "id": "etienne-roulet",
@@ -3851,7 +4142,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/sh.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/sh.aspx",
+    "lore": {}
   },
   {
     "id": "rhoby-harris",
@@ -3870,7 +4162,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/sh.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/sh.aspx",
+    "lore": {}
   },
   {
     "id": "carrington-harris",
@@ -3889,7 +4182,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/sh.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/sh.aspx",
+    "lore": {}
   },
   {
     "id": "mercy-dexter",
@@ -3908,7 +4202,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/sh.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/sh.aspx",
+    "lore": {}
   },
   {
     "id": "robert-olmstead",
@@ -3928,7 +4223,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/soi.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/soi.aspx",
+    "lore": {}
   },
   {
     "id": "atwood",
@@ -3945,7 +4241,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/mm.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/mm.aspx",
+    "lore": {}
   },
   {
     "id": "pabodie",
@@ -3962,7 +4259,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/mm.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/mm.aspx",
+    "lore": {}
   },
   {
     "id": "gedney",
@@ -3979,7 +4277,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/mm.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/mm.aspx",
+    "lore": {}
   },
   {
     "id": "carroll",
@@ -3996,7 +4295,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/mm.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/mm.aspx",
+    "lore": {}
   },
   {
     "id": "mctighe",
@@ -4013,7 +4313,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/mm.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/mm.aspx",
+    "lore": {}
   },
   {
     "id": "moulton",
@@ -4030,7 +4331,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/mm.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/mm.aspx",
+    "lore": {}
   },
   {
     "id": "sherman",
@@ -4047,7 +4349,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/mm.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/mm.aspx",
+    "lore": {}
   },
   {
     "id": "captain-douglas",
@@ -4066,7 +4369,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/mm.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/mm.aspx",
+    "lore": {}
   },
   {
     "id": "ropes",
@@ -4083,7 +4387,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/mm.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/mm.aspx",
+    "lore": {}
   },
   {
     "id": "williamson",
@@ -4100,7 +4405,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/mm.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/mm.aspx",
+    "lore": {}
   },
   {
     "id": "noyes",
@@ -4119,7 +4425,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/wid.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/wid.aspx",
+    "lore": {}
   },
   {
     "id": "dr-dexter",
@@ -4139,7 +4446,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/wid.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/wid.aspx",
+    "lore": {}
   },
   {
     "id": "dr-lyman",
@@ -4159,7 +4467,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx",
+    "lore": {}
   },
   {
     "id": "dr-waite",
@@ -4178,7 +4487,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx",
+    "lore": {}
   },
   {
     "id": "ezra-weeden",
@@ -4198,7 +4508,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx",
+    "lore": {}
   },
   {
     "id": "eleazar-smith",
@@ -4217,7 +4528,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx",
+    "lore": {}
   },
   {
     "id": "simon-orne",
@@ -4236,7 +4548,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx",
+    "lore": {}
   },
   {
     "id": "jedediah-orne",
@@ -4255,7 +4568,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx",
+    "lore": {}
   },
   {
     "id": "edward-hutchinson",
@@ -4274,7 +4588,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx",
+    "lore": {}
   },
   {
     "id": "daniel-green",
@@ -4293,7 +4608,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx",
+    "lore": {}
   },
   {
     "id": "aaron-hoppin",
@@ -4312,7 +4628,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx",
+    "lore": {}
   },
   {
     "id": "captain-whipple",
@@ -4331,7 +4648,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx",
+    "lore": {}
   },
   {
     "id": "esek-hopkins",
@@ -4350,7 +4668,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx",
+    "lore": {}
   },
   {
     "id": "john-carter-ward",
@@ -4369,7 +4688,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx",
+    "lore": {}
   },
   {
     "id": "president-manning",
@@ -4388,7 +4708,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx",
+    "lore": {}
   },
   {
     "id": "captain-mathewson",
@@ -4407,7 +4728,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx",
+    "lore": {}
   },
   {
     "id": "dr-bowen",
@@ -4426,7 +4748,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx",
+    "lore": {}
   },
   {
     "id": "luke-fenner",
@@ -4445,7 +4768,8 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx",
+    "lore": {}
   },
   {
     "id": "dorieb",
@@ -4464,6 +4788,7 @@
     "origin": "ラヴクラフト作品",
     "originNote": "原文で名前と登場箇所を確認。作品内での役割を要約。",
     "source": "H. P. Lovecraft Archive — 原文",
-    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/ws.aspx"
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/ws.aspx",
+    "lore": {}
   }
 ]
