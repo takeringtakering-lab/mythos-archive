@@ -27,7 +27,7 @@ body[data-density="0"] .record-list{gap:14px}
 
 /* v0.4 catalogue display modes */
 .settings-panel select{background:var(--panel2);color:var(--ink);border:1px solid var(--line);padding:8px}
-.record-list.card-layout{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px};align-items:start;align-content:start;grid-auto-rows:max-content
+.record-list.card-layout{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start;align-content:start;grid-auto-rows:max-content}
 .record-list.card-layout .catalog-card{min-height:0;display:flex;flex-direction:column;align-items:flex-start}
 .catalog-card.size-small{padding:11px}
 .catalog-card.size-small h3{font-size:14px;margin:3px 0}
