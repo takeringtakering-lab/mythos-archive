@@ -33,7 +33,7 @@
     if (!sidebar || !main) return;
     const nav = document.createElement("button");
     nav.type = "button"; nav.className = "nav"; nav.dataset.view = "mediaLibrary";
-    nav.innerHTML = "▧ <span>資料の追加</span>";
+    nav.innerHTML = "▧ <span>資料管理</span>";
     const note = $(".side-note", sidebar);
     sidebar.insertBefore(nav, note || null);
 
@@ -41,7 +41,7 @@
     view.id = "mediaLibraryView"; view.className = "view media-library-view"; view.hidden = true;
     view.innerHTML = `
       <div class="section-head"><div><div class="eyebrow">ARCHIVE MEDIA LIBRARY</div>
-      <h2>資料の追加</h2><p class="intro">固有名詞辞典に関連する画像・文書資料を登録・管理します。</p></div></div>
+      <h2>資料管理</h2><p class="intro">固有名詞辞典に関連する画像・文書資料を登録・管理します。</p></div></div>
       <div class="media-toolbar">
         <input id="mediaSearch" type="search" placeholder="資料名・説明・分類タグで検索…" aria-label="資料を検索">
         <button type="button" class="media-outline" id="mediaAddToggle">資料を追加</button>
