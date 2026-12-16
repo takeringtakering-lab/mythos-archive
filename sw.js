@@ -1,4 +1,4 @@
-const CACHE="mythos-archive-v2.61";
+const CACHE="mythos-archive-v2.62";
 const CORE=["./","./index.html","./style.css","./media-library.css","./app.js","./media-library.js","./works.json","./readings.json","./original-texts.json","./entities.json","./timeline.json","./books.json","./maps.json","./manifest.webmanifest","./icon.svg","./icon-192.png","./icon-512.png","./icon-maskable-512.png"];
 self.addEventListener("install",event=>{
  event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(CORE)).then(()=>self.skipWaiting()));
