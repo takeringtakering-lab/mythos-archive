@@ -97,6 +97,7 @@ function renderHomeSearchResults(q){
  root.querySelectorAll("[data-home-map]").forEach(b=>b.addEventListener("click",()=>{const m=maps.find(v=>String(v.id)===b.dataset.homeMap);if(m?.entityId){const x=entities.find(v=>v.id===m.entityId);if(x){detailRoot.innerHTML=homeEntityDetailMarkup(x);detailRoot.hidden=false;}openMapGallery(m.entityId);openMap(m.id);}}));
 }
 function entityVisualStatusMarkup(x){
+ if(!/人物|種族|生物|神格|存在/.test(x.type||""))return "";
  const physical=x.build||x.physicalDescription||x.appearance||x.profile?.build||x.profile?.physicalDescription||x.profile?.appearance||x.lore?.physical||"不明瞭。";
  const age=x.age||x.profile?.age||"不明瞭。";
  const gender=x.gender||x.profile?.gender||"不明瞭。";
