@@ -1258,7 +1258,6 @@
       "Dunwich",
       "Miskatonic University",
       "Necronomicon",
-      "Shoggoth",
       "ネクロノミコン",
       "ヨグ＝ソトース",
       "Yog-Sothoth",
@@ -1309,7 +1308,6 @@
       "Dunwich",
       "Miskatonic University",
       "Necronomicon",
-      "Shoggoth",
       "ネクロノミコン",
       "ヨグ＝ソトース",
       "Yog-Sothoth",
@@ -2055,7 +2053,9 @@
       "リチャード・アプトン・ピックマン",
       "Richard Upton Pickman",
       "ピックマンの地下通路",
-      "Pickman’s Tunnel"
+      "Pickman’s Tunnel",
+      "食屍鬼",
+      "Ghouls"
     ],
     "freeReading": {
       "title": "全文を読む",
@@ -2069,7 +2069,9 @@
       "リチャード・アプトン・ピックマン",
       "Richard Upton Pickman",
       "ピックマンの地下通路",
-      "Pickman’s Tunnel"
+      "Pickman’s Tunnel",
+      "食屍鬼",
+      "Ghouls"
     ],
     "titleAliases": []
   },
