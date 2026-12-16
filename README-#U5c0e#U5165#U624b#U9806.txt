@@ -28,7 +28,7 @@ ZIP内の以下のファイルを、GitHubリポジトリの同じ階層に配�
 ## 3. Supabaseのデータベース
 
 Supabase Dashboard → SQL Editor で
-`supabase/migrations/202612160001_archive_media.sql` の内容を実行してください。
+`supabase/migrations/202612160001_archive_media.sql` を未実行なら実行してください。今回のメイン画像差し替え機能を使うには、続けて `supabase/migrations/202612160003_entity_primary_image.sql` の内容も SQL Editor で実行してください。既存の固有名詞画像のうち最初に登録された画像は、初回移行時にメイン画像として引き継がれます。
 
 すでに同じテーブル・バケットを作成済みの場合も、基本的に再実行可能な内容です。
 
@@ -40,6 +40,12 @@ Supabase CLIを利用できる環境で、リポジトリのルートから実�
 supabase login
 supabase link --project-ref hnrfqpvkyqebgkjikxym
 supabase secrets set ARCHIVE_EDITOR_PIN='（編集用パスワード）' ARCHIVE_SESSION_SECRET='（十分に長いランダムな秘密文字列）'
+supabase functions deploy archive-media --no-verify-jwt
+```
+
+今回の更新では Edge Function に「replace-entity-image」処理を追加しています。必ず更新後の `supabase/functions/archive-media/index.ts` を含む状態で再デプロイしてください。
+
+```bash
 supabase functions deploy archive-media --no-verify-jwt
 ```
 

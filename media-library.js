@@ -192,7 +192,7 @@
     try {
       const {data,error}=await supabaseClient.from("archive_media").select("*").order("created_at",{ascending:false});
       if(error) throw error;
-      items=data||[]; render(); window.dispatchEvent(new CustomEvent("mythos-media-index-updated",{detail:items.map(({id,title,description,file_name,file_path,mime_type,category,tags,related_type,related_id,created_at})=>({id,title,description,file_name,file_path,mime_type,category,tags,related_type,related_id,created_at}))}));
+      items=data||[]; render(); window.dispatchEvent(new CustomEvent("mythos-media-index-updated",{detail:items.map(({id,title,description,file_name,file_path,mime_type,category,tags,related_type,related_id,is_primary,created_at})=>({id,title,description,file_name,file_path,mime_type,category,tags,related_type,related_id,is_primary,created_at}))}));
     } catch(e) { $("#mediaCount").textContent="資料を読み込めませんでした。"; }
   }
   function publicUrl(path) {
@@ -201,7 +201,7 @@
   function render() {
     const q=($("#mediaSearch")?.value||"").toLocaleLowerCase();
     const cat=$("#mediaCategory")?.value||"";
-    const filtered=items.filter(x=>(!cat||x.category===cat)&&(!q||`${x.title} ${x.description} ${x.file_name} ${(x.tags||[]).join(" ")}`.toLocaleLowerCase().includes(q)));
+    const filtered=items.filter(x=>!x.is_primary&&(!cat||x.category===cat)&&(!q||`${x.title} ${x.description} ${x.file_name} ${(x.tags||[]).join(" ")}`.toLocaleLowerCase().includes(q)));
     $("#mediaCount").textContent=`${filtered.length} 件の資料`;
     $("#mediaGrid").innerHTML=filtered.map(x=>{
       const url=publicUrl(x.file_path), image=x.mime_type.startsWith("image/");
