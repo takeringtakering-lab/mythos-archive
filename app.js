@@ -81,14 +81,21 @@ function renderGlobalSupplementalResults(q){
  section("収録巻・出版情報",bookHits,b=>`<button class="global-result-row" data-global-target="books"><b>${esc(b.volume||"収録巻")}</b><span>${esc([b.translator,b.isbn,...(b.contents||[])].filter(Boolean).join(" ／ "))}</span></button>`),
  section("年表",timelineHits,e=>`<button class="global-result-row" data-global-target="timeline"><b>${esc(e.year||e.date||"年代不詳")}　${esc(e.title||e.event||e.name||"年表項目")}</b><span>${esc(e.description||e.note||e.detail||"")}</span></button>`),
  section("地図資料",mapHits,m=>`<button class="global-result-row" data-global-map="${esc(m.id)}"><b>${esc(m.title||"地図資料")}</b><span>${esc([m.kind,m.year,m.note].filter(Boolean).join(" ／ "))}</span></button>`),
- section("画像・資料庫",mediaHits,m=>`<button class="global-result-row" data-global-media="${esc(m.id)}"><b>${esc(m.title||m.file_name||"資料")}</b><span>${esc([m.category,m.description].filter(Boolean).join(" ／ "))}</span></button>`)
+ section("追加資料",mediaHits,m=>{const url=mediaPublicUrl(m.file_path);const isImage=String(m.mime_type||"").startsWith("image/");const preview=isImage?`<img class="global-media-preview" src="${esc(url)}" alt="${esc(m.title||m.file_name||"追加資料")}" loading="lazy">`:`<span class="global-media-file">${String(m.mime_type||"").includes("pdf")?"PDF":"資料"}</span>`;return `<button class="global-result-row global-media-result" data-global-media="${esc(m.id)}"><span class="media-added-label">追加資料</span>${preview}<b>${esc(m.title||m.file_name||"資料")}</b><span>${esc([...(m.tags||[]),m.description].filter(Boolean).join(" ／ "))}</span></button>`;})
  ].join("");
  root.innerHTML=html;root.hidden=!html;
  root.querySelectorAll("[data-global-target]").forEach(b=>b.addEventListener("click",()=>{const target=b.dataset.globalTarget;show(target);if(target==="books"&&$("#bookSearch")){$("#bookSearch").value=query;renderBooks();}if(target==="timeline")$("#timelineList")?.scrollIntoView({block:"start",behavior:"smooth"});}));
  root.querySelectorAll("[data-global-map]").forEach(b=>b.addEventListener("click",()=>{const m=maps.find(x=>String(x.id)===b.dataset.globalMap);if(m?.entityId){show("entities");openMapGallery(m.entityId);openMap(m.id);} }));
- root.querySelectorAll("[data-global-media]").forEach(b=>b.addEventListener("click",()=>{const item=globalMediaItems.find(x=>String(x.id)===b.dataset.globalMedia);show("mediaLibrary");const input=$("#mediaSearch");if(input){input.value=item?.title||query;input.dispatchEvent(new Event("input"));}}));
+ root.querySelectorAll("[data-global-media]").forEach(b=>b.addEventListener("click",()=>{const item=globalMediaItems.find(x=>String(x.id)===b.dataset.globalMedia);if(!item)return;show("entities");entityGroup="all";if($("#entityCategory"))$("#entityCategory").value="all";if($("#entitySearch"))$("#entitySearch").value=item.title||item.file_name||"";renderEntities();requestAnimationFrame(()=>$("#entityMediaList")?.scrollIntoView({block:"start",behavior:"smooth"}));}));
 }
-window.addEventListener("mythos-media-index-updated",e=>{globalMediaItems=Array.isArray(e.detail)?e.detail:[];if(query)renderGlobalSupplementalResults(normalizeName(query));});
+function mediaPublicUrl(path){if(!path)return "";return `https://hnrfqpvkyqebgkjikxym.supabase.co/storage/v1/object/public/archive-media/${String(path).split("/").map(encodeURIComponent).join("/")}`;}
+function renderEntityMedia(){
+ const root=$("#entityMediaList");if(!root)return;
+ const q=normalizeName($("#entitySearch")?.value||"");const cat=$("#entityCategory")?.value||"all";
+ const list=globalMediaItems.filter(m=>(cat==="all"||!(m.tags||[]).length||(m.tags||[]).includes(cat))&&(!q||globalTextMatch({title:m.title,description:m.description,file_name:m.file_name,tags:m.tags},q)));
+ root.innerHTML=list.length?`<h3 class="entity-media-heading">追加資料 <span>${list.length}件</span></h3><div class="entity-media-grid">${list.map(m=>{const url=mediaPublicUrl(m.file_path);const isImage=String(m.mime_type||"").startsWith("image/");const preview=isImage?`<a class="entity-media-image-link" href="${esc(url)}" target="_blank" rel="noopener" aria-label="${esc(m.title||"追加資料")}の画像全体を開く"><img src="${esc(url)}" alt="${esc(m.title||m.file_name||"追加資料")}" loading="lazy"></a>`:`<a class="entity-media-file" href="${esc(url)}" target="_blank" rel="noopener">${String(m.mime_type||"").includes("pdf")?"PDFを開く":"資料を開く"} ↗</a>`;return `<article class="entity-media-card"><span class="media-added-label">追加資料</span>${preview}<div class="entity-media-body"><h4>${esc(m.title||m.file_name||"資料")}</h4><div class="entity-media-tags">${(m.tags||[]).map(t=>`<span class="tag archive-category ${categoryClass(t)}">${esc(t)}</span>`).join("")}</div>${m.description?`<p>${esc(m.description)}</p>`:""}</div></article>`;}).join("")}</div>`:"";
+}
+window.addEventListener("mythos-media-index-updated",e=>{globalMediaItems=Array.isArray(e.detail)?e.detail:[];renderEntityMedia();if(query)renderGlobalSupplementalResults(normalizeName(query));});
 function filter(){
  const q=normalizeName(query);
  const matchedEntities=query?entities.filter(x=>entityMatchScore(x,q)>0).sort((a,b)=>entityMatchScore(b,q)-entityMatchScore(a,q)||String(a.name).localeCompare(String(b.name),"ja")):[];
@@ -255,6 +262,7 @@ function renderEntities(){
  if(q)list.sort((a,b)=>entityMatchScore(b,q)-entityMatchScore(a,q)||String(a.name).localeCompare(String(b.name),"ja"));
  $("#entityCount").textContent=`${list.length} 件${entityGroup!=="all"?"（カテゴリー絞り込み）":" / "+entities.length+" 件"}`;
  $("#entityList").innerHTML=list.map(x=>isCompact("entities")?`<button class="entity-card compact-entity" data-entity="${esc(x.id)}"><h3>${esc(x.name)}</h3></button>`:`<button class="entity-card" data-entity="${esc(x.id)}"><span class="tag archive-category ${categoryClass(x.category)}">${esc(x.category)}</span><span class="tag provenance-tag">${esc(x.origin||"由来要確認")}</span><h3>${esc(x.name)}</h3><div class="original">${esc(x.original)}</div><p>${esc(x.desc.slice(0,92))}…</p><span class="meta">関連作品 ${(x.works||[]).length}件</span></button>`).join("")||"<p class='empty-state'>該当する項目はありません。検索語や分類を変えてください。</p>";
+ renderEntityMedia();
 }
 
 function openWorkFromEntity(id){

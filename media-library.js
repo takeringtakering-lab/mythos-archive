@@ -192,7 +192,7 @@
     try {
       const {data,error}=await supabaseClient.from("archive_media").select("*").order("created_at",{ascending:false});
       if(error) throw error;
-      items=data||[]; render(); window.dispatchEvent(new CustomEvent("mythos-media-index-updated",{detail:items.map(({id,title,description,file_name,category,tags,related_type,related_id,created_at})=>({id,title,description,file_name,category,tags,related_type,related_id,created_at}))}));
+      items=data||[]; render(); window.dispatchEvent(new CustomEvent("mythos-media-index-updated",{detail:items.map(({id,title,description,file_name,file_path,mime_type,category,tags,related_type,related_id,created_at})=>({id,title,description,file_name,file_path,mime_type,category,tags,related_type,related_id,created_at}))}));
     } catch(e) { $("#mediaCount").textContent="資料を読み込めませんでした。"; }
   }
   function publicUrl(path) {
@@ -207,7 +207,7 @@
       const url=publicUrl(x.file_path), image=x.mime_type.startsWith("image/");
       const preview=image?`<img src="${esc(url)}" alt="${esc(x.title)}" loading="lazy">`:`<div class="media-pdf">PDF</div>`;
       const rel=x.related_type?`<span class="media-related">${x.related_type==="work"?"作品":"固有名詞"}と関連付け</span>`:"";
-      return `<article class="media-card">${preview}<div class="media-card-body"><span class="media-category">${esc((x.tags||[]).join(" ・ ")||"分類未設定")}</span><h3>${esc(x.title)}</h3><p>${esc(x.description)}</p>${rel}<div class="media-card-actions"><a href="${esc(url)}" target="_blank" rel="noopener">資料を開く ↗</a>${active?`<button type="button" data-media-edit="${esc(x.id)}">編集</button><button type="button" data-media-delete="${esc(x.id)}">削除</button>`:""}</div></div></article>`;
+      return `<article class="media-card">${preview}<div class="media-card-body"><span class="media-added-label">追加資料</span><span class="media-category">${esc((x.tags||[]).join(" ・ ")||"分類未設定")}</span><h3>${esc(x.title)}</h3><p>${esc(x.description)}</p>${rel}<div class="media-card-actions"><a href="${esc(url)}" target="_blank" rel="noopener">資料を開く ↗</a>${active?`<button type="button" data-media-edit="${esc(x.id)}">編集</button><button type="button" data-media-delete="${esc(x.id)}">削除</button>`:""}</div></div></article>`;
     }).join("")||`<p class="media-empty">まだ資料が登録されていません。</p>`;
     $("#mediaGrid").querySelectorAll("[data-media-edit]").forEach(b=>b.addEventListener("click",()=>startEditItem(b.dataset.mediaEdit)));
     $("#mediaGrid").querySelectorAll("[data-media-delete]").forEach(b=>b.addEventListener("click",()=>removeItem(b.dataset.mediaDelete)));
