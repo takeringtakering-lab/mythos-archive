@@ -19,7 +19,7 @@ function captureView(){return {view,scrollY:window.scrollY,query,formFilter,open
 function updateGlobalBack(){
  const b=$("#globalBack");if(!b)return;
  const sub=["entityDetail","reader","detail"].includes(view);
- const hasSearch=Boolean(String(query||"").trim());
+ const hasSearch=Boolean(String(query||"").trim())&&view!=="home";
  const fromBookContents=view==="works" && viewHistory.length>0 && viewHistory[viewHistory.length-1].view==="books" && Boolean(openWorkId);
  b.hidden=!(hasSearch||(sub&&viewHistory.length)||fromBookContents);
  document.body.classList.toggle("has-global-back",!b.hidden);
@@ -69,24 +69,34 @@ function row(w){
 function sortData(a){let mode=$("#sort").value;return [...a].sort((x,y)=>mode==="title"?x.originalTitle.localeCompare(y.originalTitle):mode==="composition"?x.composition.localeCompare(y.composition):mode==="inUniverse"?((x.inUniverseSort||99999999)-(y.inUniverseSort||99999999))||x.originalTitle.localeCompare(y.originalTitle):x.firstPublication.localeCompare(y.firstPublication));}
 function render(){let featured=works.filter(w=>["The Call of Cthulhu","The Dunwich Horror","At the Mountains of Madness","The Shadow over Innsmouth"].includes(w.originalTitle));$("#featured").innerHTML=featured.map(card).join("");filter();}
 function globalTextMatch(obj,q){return normalizeName(JSON.stringify(obj)).includes(q);}
-function renderGlobalSupplementalResults(q){
- const root=$("#globalSupplementalResults");if(!root)return;
- if(!q){root.hidden=true;root.innerHTML="";return;}
+function renderHomeSearchResults(q){
+ const root=$("#homeSearchResults"),detailRoot=$("#homeSearchDetail");if(!root)return;
+ if(!q){root.hidden=true;root.innerHTML="";detailRoot.hidden=true;detailRoot.innerHTML="";return;}
+ const entityHits=entities.filter(x=>entityMatchScore(x,q)>0).sort((a,b)=>entityMatchScore(b,q)-entityMatchScore(a,q));
+ const workHits=works.filter(w=>workMatchScore(w,q)>0).sort((a,b)=>workMatchScore(b,q)-workMatchScore(a,q));
  const bookHits=books.filter(b=>globalTextMatch(b,q));
  const timelineHits=timelineEvents.filter(e=>globalTextMatch(e,q));
  const mapHits=maps.filter(m=>globalTextMatch(m,q));
  const mediaHits=globalMediaItems.filter(m=>globalTextMatch({title:m.title,description:m.description,file_name:m.file_name,category:m.category,related_type:m.related_type,related_id:m.related_id,tags:m.tags},q));
- const section=(title,items,render)=>items.length?`<section class="global-result-section"><div class="global-result-heading">${title}<span>${items.length}件</span></div>${items.map(render).join("")}</section>`:"";
- const html=[
- section("収録巻・出版情報",bookHits,b=>`<button class="global-result-row" data-global-target="books"><b>${esc(b.volume||"収録巻")}</b><span>${esc([b.translator,b.isbn,...(b.contents||[])].filter(Boolean).join(" ／ "))}</span></button>`),
- section("年表",timelineHits,e=>`<button class="global-result-row" data-global-target="timeline"><b>${esc(e.year||e.date||"年代不詳")}　${esc(e.title||e.event||e.name||"年表項目")}</b><span>${esc(e.description||e.note||e.detail||"")}</span></button>`),
- section("地図資料",mapHits,m=>`<button class="global-result-row" data-global-map="${esc(m.id)}"><b>${esc(m.title||"地図資料")}</b><span>${esc([m.kind,m.year,m.note].filter(Boolean).join(" ／ "))}</span></button>`),
- section("追加資料",mediaHits,m=>{const url=mediaPublicUrl(m.file_path);const isImage=String(m.mime_type||"").startsWith("image/");const preview=isImage?`<img class="global-media-preview" src="${esc(url)}" alt="${esc(m.title||m.file_name||"追加資料")}" loading="lazy">`:`<span class="global-media-file">${String(m.mime_type||"").includes("pdf")?"PDF":"資料"}</span>`;return `<button class="global-result-row global-media-result" data-global-media="${esc(m.id)}"><span class="media-added-label">追加資料</span>${preview}<b>${esc(m.title||m.file_name||"資料")}</b><span>${esc([...(m.tags||[]),m.description].filter(Boolean).join(" ／ "))}</span></button>`;})
+ const section=(title,items,render)=>items.length?`<section class="home-search-section"><div class="home-search-heading">${title}<span>${items.length}件</span></div><div class="home-search-list">${items.map(render).join("")}</div></section>`:"";
+ root.innerHTML=[
+ section("固有名詞",entityHits,x=>`<button class="home-search-item" type="button" data-home-entity="${esc(x.id)}"><span class="tag archive-category ${categoryClass(x.category)}">${esc(x.category||"固有名詞")}</span><b>${esc(x.canonicalName||x.name)}</b><small>${esc(x.original||x.desc||"")}</small></button>`),
+ section("作品",workHits,w=>`<button class="home-search-item" type="button" data-home-work="${esc(w.id)}"><span class="tag archive-category category-literary">${esc(w.form)}</span><b>${esc(w.title)}</b><small>${esc(w.originalTitle||"")}</small></button>`),
+ section("追加資料",mediaHits,m=>`<button class="home-search-item home-media-search-item" type="button" data-home-media="${esc(m.id)}"><span class="media-added-label">追加資料</span><b>${esc(m.title||m.file_name||"資料")}</b><small>${esc([...(m.tags||[]),m.description].filter(Boolean).join(" ／ "))}</small></button>`),
+ section("収録巻・出版情報",bookHits,b=>`<button class="home-search-item" type="button" data-home-books><b>${esc(b.volume||"収録巻")}</b><small>${esc([b.translator,b.isbn,...(b.contents||[])].filter(Boolean).join(" ／ "))}</small></button>`),
+ section("年表",timelineHits,e=>`<button class="home-search-item" type="button" data-home-timeline><b>${esc(e.year||e.date||"年代不詳")}　${esc(e.title||e.event||e.name||"年表項目")}</b><small>${esc(e.description||e.note||e.detail||"")}</small></button>`),
+ section("地図資料",mapHits,m=>`<button class="home-search-item" type="button" data-home-map="${esc(m.id)}"><b>${esc(m.title||"地図資料")}</b><small>${esc([m.kind,m.year,m.note].filter(Boolean).join(" ／ "))}</small></button>`)
  ].join("");
- root.innerHTML=html;root.hidden=!html;
- root.querySelectorAll("[data-global-target]").forEach(b=>b.addEventListener("click",()=>{const target=b.dataset.globalTarget;show(target);if(target==="books"&&$("#bookSearch")){$("#bookSearch").value=query;renderBooks();}if(target==="timeline")$("#timelineList")?.scrollIntoView({block:"start",behavior:"smooth"});}));
- root.querySelectorAll("[data-global-map]").forEach(b=>b.addEventListener("click",()=>{const m=maps.find(x=>String(x.id)===b.dataset.globalMap);if(m?.entityId){show("entities");openMapGallery(m.entityId);openMap(m.id);} }));
- root.querySelectorAll("[data-global-media]").forEach(b=>b.addEventListener("click",()=>{const item=globalMediaItems.find(x=>String(x.id)===b.dataset.globalMedia);if(!item)return;show("entities");entityGroup="all";if($("#entityCategory"))$("#entityCategory").value="all";if($("#entitySearch"))$("#entitySearch").value=item.title||item.file_name||"";renderEntities();requestAnimationFrame(()=>$("#entityMediaList")?.scrollIntoView({block:"start",behavior:"smooth"}));}));
+ root.hidden=!root.innerHTML;
+ root.querySelectorAll("[data-home-entity]").forEach(b=>b.addEventListener("click",()=>{const x=entities.find(v=>String(v.id)===b.dataset.homeEntity);if(!x)return;detailRoot.innerHTML=homeEntityDetailMarkup(x);detailRoot.hidden=false;detailRoot.scrollIntoView({block:"nearest",behavior:"smooth"});}));
+ root.querySelectorAll("[data-home-work]").forEach(b=>b.addEventListener("click",()=>{const w=works.find(v=>String(v.id)===b.dataset.homeWork);if(!w)return;detailRoot.innerHTML=`<article class="detail-card">${workDetailMarkup(w)}</article>`;detailRoot.hidden=false;detailRoot.scrollIntoView({block:"nearest",behavior:"smooth"});}));
+ root.querySelectorAll("[data-home-media]").forEach(b=>b.addEventListener("click",()=>{const m=globalMediaItems.find(v=>String(v.id)===b.dataset.homeMedia);if(!m)return;const url=mediaPublicUrl(m.file_path),isImage=String(m.mime_type||"").startsWith("image/");detailRoot.innerHTML=`<article class="detail-card home-media-detail"><span class="media-added-label">追加資料</span><h2>${esc(m.title||m.file_name||"資料")}</h2><div class="entity-media-tags">${(m.tags||[]).map(t=>`<span class="tag archive-category ${categoryClass(t)}">${esc(t)}</span>`).join("")}</div>${isImage?`<a href="${esc(url)}" target="_blank" rel="noopener"><img class="home-media-full-image" src="${esc(url)}" alt="${esc(m.title||"追加資料")}"></a>`:`<a class="read-button" href="${esc(url)}" target="_blank" rel="noopener">資料を開く ↗</a>`}${m.description?`<p>${esc(m.description)}</p>`:""}</article>`;detailRoot.hidden=false;detailRoot.scrollIntoView({block:"nearest",behavior:"smooth"});}));
+ root.querySelectorAll("[data-home-books]").forEach(b=>b.addEventListener("click",()=>{show("books");if($("#bookSearch")){$("#bookSearch").value=query;renderBooks();}}));
+ root.querySelectorAll("[data-home-timeline]").forEach(b=>b.addEventListener("click",()=>show("timeline")));
+ root.querySelectorAll("[data-home-map]").forEach(b=>b.addEventListener("click",()=>{const m=maps.find(v=>String(v.id)===b.dataset.homeMap);if(m?.entityId){const x=entities.find(v=>v.id===m.entityId);if(x){detailRoot.innerHTML=homeEntityDetailMarkup(x);detailRoot.hidden=false;}openMapGallery(m.entityId);openMap(m.id);}}));
+}
+function homeEntityDetailMarkup(x){
+ return `<article class="detail-card"><span class="tag archive-category ${categoryClass(x.category)}">${esc(x.category)} / ${esc(x.type)}</span><span class="tag provenance-tag">由来：${esc(x.origin||"要確認")}</span><h2>${esc(x.name)}</h2>${x.originNote?`<p class="entity-note">創案・継承の区分：${esc(x.originNote)}</p>`:""}<div class="original large">${esc(x.original||"")}</div><section class="alias-section"><h3>表記・読み方</h3><div class="alias-primary"><b>標準表記</b><span>${esc(x.canonicalName||x.name)}</span></div>${(x.aliasDetails||[]).map(a=>`<div class="alias-item"><b>${esc(a.value)}</b><span>${esc(a.kind||"別表記")}</span><small>${esc(a.source||"出典未登録")} — ${esc(a.note||"")}</small></div>`).join("")}</section>${x.image?`<figure class="entity-visual"><img src="${esc(x.image)}" alt="${esc(x.name)}" loading="lazy"></figure>`:""}<section class="synopsis"><h3>概要</h3><p>${linkifyText(x.desc)}</p></section><h3>登場する作品</h3><div class="entity-work-list">${(x.works||[]).map(t=>{const w=resolveBookWork(t);return w?`<button class="entity-work-link" type="button" data-home-work="${esc(w.id)}"><span class="entity-work-title">${esc(w.title)}</span><span class="entity-work-original">${esc(w.originalTitle)}</span></button>`:`<span class="keyword">${esc(t)}</span>`}).join("")}</div></article>`;
 }
 function mediaPublicUrl(path){if(!path)return "";return `https://hnrfqpvkyqebgkjikxym.supabase.co/storage/v1/object/public/archive-media/${String(path).split("/").map(encodeURIComponent).join("/")}`;}
 function renderEntityMedia(){
@@ -95,21 +105,14 @@ function renderEntityMedia(){
  const list=globalMediaItems.filter(m=>(cat==="all"||!(m.tags||[]).length||(m.tags||[]).includes(cat))&&(!q||globalTextMatch({title:m.title,description:m.description,file_name:m.file_name,tags:m.tags},q)));
  root.innerHTML=list.length?`<h3 class="entity-media-heading">追加資料 <span>${list.length}件</span></h3><div class="entity-media-grid">${list.map(m=>{const url=mediaPublicUrl(m.file_path);const isImage=String(m.mime_type||"").startsWith("image/");const preview=isImage?`<a class="entity-media-image-link" href="${esc(url)}" target="_blank" rel="noopener" aria-label="${esc(m.title||"追加資料")}の画像全体を開く"><img src="${esc(url)}" alt="${esc(m.title||m.file_name||"追加資料")}" loading="lazy"></a>`:`<a class="entity-media-file" href="${esc(url)}" target="_blank" rel="noopener">${String(m.mime_type||"").includes("pdf")?"PDFを開く":"資料を開く"} ↗</a>`;return `<article class="entity-media-card"><span class="media-added-label">追加資料</span>${preview}<div class="entity-media-body"><h4>${esc(m.title||m.file_name||"資料")}</h4><div class="entity-media-tags">${(m.tags||[]).map(t=>`<span class="tag archive-category ${categoryClass(t)}">${esc(t)}</span>`).join("")}</div>${m.description?`<p>${esc(m.description)}</p>`:""}</div></article>`;}).join("")}</div>`:"";
 }
-window.addEventListener("mythos-media-index-updated",e=>{globalMediaItems=Array.isArray(e.detail)?e.detail:[];renderEntityMedia();if(query)renderGlobalSupplementalResults(normalizeName(query));});
+window.addEventListener("mythos-media-index-updated",e=>{globalMediaItems=Array.isArray(e.detail)?e.detail:[];renderEntityMedia();if(query)renderHomeSearchResults(normalizeName(query));});
 function filter(){
  const q=normalizeName(query);
- const matchedEntities=query?entities.filter(x=>entityMatchScore(x,q)>0).sort((a,b)=>entityMatchScore(b,q)-entityMatchScore(a,q)||String(a.name).localeCompare(String(b.name),"ja")):[];
- const directWorks=works.filter(w=>(formFilter==="all"||w.form===formFilter)&&(!q||workMatchScore(w,q)>0));
- const relatedWorks=matchedEntities.flatMap(x=>(x.works||[]).map(t=>resolveBookWork(t)).filter(Boolean));
- const byId=new Map();
- for(const w of [...directWorks,...relatedWorks]){if(formFilter!=="all"&&w.form!==formFilter)continue;const prev=byId.get(w.id);const score=workMatchScore(w,q);if(!prev||score>prev.score)byId.set(w.id,{w,score});}
- const list=q?[...byId.values()].sort((a,b)=>b.score-a.score||String(a.w.firstPublication).localeCompare(String(b.w.firstPublication))).map(x=>x.w):sortData([...byId.values()].map(x=>x.w));
+ // 作品書誌は作品データだけを表示し、ホーム検索の結果を混在させない。
+ const list=sortData(works.filter(w=>formFilter==="all"||w.form===formFilter));
  $("#count").textContent=`${list.length} / ${works.length} 件`;
- const er=$("#globalEntityResults");
- er.hidden=!matchedEntities.length;
- er.innerHTML=matchedEntities.length?`<div class="global-entity-heading">固有名詞の検索結果 <span>${matchedEntities.length}件</span></div>`+matchedEntities.map(x=>`<button class="entity-card" data-entity="${esc(x.id)}"><span class="tag archive-category ${categoryClass(x.category)}">${esc(x.category)}</span><h3>${esc(x.canonicalName||x.name)}</h3><div class="original">${esc(x.original)}</div><p>${entityMatchLabel(x,q)}</p><span class="meta">固有名詞の詳細を開く ↗</span></button>`).join(""):"";
- $("#catalogue").innerHTML=list.map(row).join("")||"<p class='empty-state'>該当する作品はありません。形式や検索語を変えてください。</p>";
- renderGlobalSupplementalResults(q);
+ $("#catalogue").innerHTML=list.map(row).join("")||"<p class='empty-state'>作品がありません。</p>";
+ renderHomeSearchResults(q);
 }
 function matchScore(names,q){
  if(!q)return 0;
@@ -320,6 +323,7 @@ $("#entitySearch").addEventListener("input",renderEntities);
 $("#entityCategory").addEventListener("change",renderEntities);
 
 document.addEventListener("click",e=>{const n=e.target.closest("[data-entity]");if(n)entityDetail(n.dataset.entity);});
+document.addEventListener("click",e=>{const n=e.target.closest("#homeSearchDetail [data-home-work]");if(n){const w=works.find(v=>String(v.id)===n.dataset.homeWork);if(w){const panel=$("#homeSearchDetail");panel.innerHTML=`<article class="detail-card">${workDetailMarkup(w)}</article>`;panel.hidden=false;panel.scrollIntoView({block:"nearest",behavior:"smooth"});}}});
 document.addEventListener("click",e=>{const n=e.target.closest("[data-work-id]");if(n){e.preventDefault();openWorkFromEntity(n.dataset.workId);}});
 document.addEventListener("click",e=>{const n=e.target.closest("[data-read-id]");if(n){e.preventDefault();e.stopPropagation();openReading(n.dataset.readId);}});
 document.addEventListener("click",e=>{const n=e.target.closest("[data-original-read-id]");if(n){e.preventDefault();e.stopPropagation();openOriginalReading(n.dataset.originalReadId);}});
@@ -327,7 +331,7 @@ document.addEventListener("click",e=>{if(e.target.closest("[data-reader-back]"))
 
 let lastNavTap={view:null,time:0};
 document.addEventListener("click",e=>{let n=e.target.closest(".nav[data-view]");if(n){const v=n.dataset.view,now=Date.now(),same=lastNavTap.view===v&&now-lastNavTap.time<850;lastNavTap={view:v,time:now};if(same){viewHistory=[];restoringView=true;show(v,{skipHistory:true});requestAnimationFrame(()=>window.scrollTo({top:0,left:0,behavior:"smooth"}));restoringView=false;updateGlobalBack();n.classList.add("nav-reset-pulse");setTimeout(()=>n.classList.remove("nav-reset-pulse"),450);}else{show(v);if(view!==v)window.scrollTo(0,0);}return;}let anyView=e.target.closest("[data-view]");if(anyView){show(anyView.dataset.view);return;}let eg=e.target.closest("[data-entity-group]");if(eg)openEntityGroup(eg.dataset.entityGroup);let g=e.target.closest("[data-go]");if(g)show(g.dataset.go);let r=e.target.closest("[data-id]");if(r)detail(r.dataset.id);});
-$("#sort").onchange=filter;$("#form").onchange=e=>{formFilter=e.target.value;filter();};$("#archiveSearchForm").addEventListener("submit",e=>{e.preventDefault();query=$("#search").value.trim();filter();show("works");window.scrollTo(0,0);});document.addEventListener("keydown",e=>{if(e.key==="/"&&document.activeElement.tagName!=="INPUT"){e.preventDefault();$("#search").focus();}});
+$("#sort").onchange=filter;$("#form").onchange=e=>{formFilter=e.target.value;filter();};$("#archiveSearchForm").addEventListener("submit",e=>{e.preventDefault();query=$("#search").value.trim();$("#homeSearchDetail").hidden=true;$("#homeSearchDetail").innerHTML="";filter();show("home");window.scrollTo(0,0);});document.addEventListener("keydown",e=>{if(e.key==="/"&&document.activeElement.tagName!=="INPUT"){e.preventDefault();$("#search").focus();}});
 // 表示設定：端末内に保存
 function applySiteTextScale(){
  const choice=localStorage.getItem("ma-text-size")||"small";
