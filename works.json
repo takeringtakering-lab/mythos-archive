@@ -3277,5 +3277,111 @@
     "summaryType": "概要紹介",
     "keywordType": "人物・地名・存在・物品・主題の索引語",
     "titleAliases": []
+  },
+  {
+    "id": "added-090",
+    "category": "小説・物語",
+    "title": "墳丘",
+    "originalTitle": "The Mound",
+    "composition": "1929年12月〜1930年初頭",
+    "firstPublication": "1940年11月",
+    "venue": "Weird Tales, vol. 35, no. 6",
+    "form": "中編",
+    "summary": "オクラホマの古墳を調査する人類学者が、スペイン人探検家の手記を通して地下世界クン＝ヤンの文明と歴史をたどる。ツァトゥグァやイグをめぐる古代の信仰、地底の種族と都市を描く。ゼリア・ビショップの着想を基にラヴクラフトが執筆した作品。",
+    "verification": "執筆年代・初出・作品内容をH. P. Lovecraft Archiveの作品目録と原文で照合。",
+    "source": "H. P. Lovecraft Archive — The Mound",
+    "sourceUrl": "https://www.hplovecraft.com/writings/fiction/mo.aspx",
+    "synopsis": "オクラホマの古墳を調査する人類学者が、スペイン人探検家の手記を通して地下世界クン＝ヤンの文明と歴史をたどる。ツァトゥグァやイグをめぐる古代の信仰、地底の種族と都市を描く。",
+    "keywords": [
+      "ツァトゥグァ",
+      "Tsathoggua",
+      "イグ",
+      "Yig"
+    ],
+    "namedEntities": [
+      "ツァトゥグァ",
+      "Tsathoggua",
+      "イグ",
+      "Yig"
+    ],
+    "summaryType": "原作内容に基づく詳細紹介",
+    "keywordType": "作中で言及される神格・存在・固有名詞の索引語",
+    "titleAliases": []
+  },
+  {
+    "id": "added-091",
+    "category": "評論・エッセイ",
+    "title": "ネクロノミコンの歴史",
+    "originalTitle": "History of the Necronomicon",
+    "composition": "1927年",
+    "firstPublication": "1938年",
+    "venue": "The Rebel Press（A History of the Necronomicon）",
+    "form": "エッセイ",
+    "summary": "架空の禁書『ネクロノミコン』の由来、翻訳の経緯、禁書指定、各地に残る写本を年代記形式で記した擬似書誌。作品世界内の創作資料であり、実在の書物の歴史ではない。",
+    "verification": "執筆年・初出・内容をH. P. Lovecraft Archiveの作品目録と原文で照合。",
+    "source": "H. P. Lovecraft Archive — History of the Necronomicon",
+    "sourceUrl": "https://www.hplovecraft.com/writings/texts/fiction/hn.aspx",
+    "synopsis": "架空の禁書『ネクロノミコン』の由来、翻訳の経緯、禁書指定、各地に残る写本を年代記形式で記した擬似書誌。作品世界内の創作資料であり、実在の書物の歴史ではない。",
+    "keywords": [
+      "ネクロノミコン",
+      "Necronomicon",
+      "クトゥルフ",
+      "Cthulhu",
+      "ヨグ＝ソトース",
+      "Yog-Sothoth",
+      "リチャード・アプトン・ピックマン",
+      "Richard Upton Pickman"
+    ],
+    "namedEntities": [
+      "ネクロノミコン",
+      "Necronomicon",
+      "クトゥルフ",
+      "Cthulhu",
+      "ヨグ＝ソトース",
+      "Yog-Sothoth",
+      "リチャード・アプトン・ピックマン",
+      "Richard Upton Pickman"
+    ],
+    "summaryType": "原文に基づく作品紹介",
+    "keywordType": "作中で言及される書物・存在・人物の索引語",
+    "titleAliases": []
+  },
+  {
+    "id": "added-092",
+    "category": "詩歌",
+    "title": "ユゴスよりの菌類",
+    "originalTitle": "Fungi from Yuggoth",
+    "composition": "1929年12月27日〜1930年1月4日",
+    "firstPublication": "1943年",
+    "venue": "Beyond the Wall of Sleep（Arkham House）",
+    "form": "連作詩",
+    "summary": "36篇のソネットからなる連作詩。書物を手にした語り手の夢を軸に、ユゴス、夜鬼、ナイアーラトテップ、アザトースなどの幻想的・宇宙的イメージを連ねる。",
+    "verification": "連作の詩数・執筆時期・刊行情報をH. P. Lovecraft Archiveの詩作品ページと同サイト掲載資料で照合。",
+    "source": "H. P. Lovecraft Archive — Fungi from Yuggoth",
+    "sourceUrl": "https://www.hplovecraft.com/writings/poetry/p289.aspx",
+    "synopsis": "36篇のソネットからなる連作詩。書物を手にした語り手の夢を軸に、ユゴス、夜鬼、ナイアーラトテップ、アザトースなどの幻想的・宇宙的イメージを連ねる。",
+    "keywords": [
+      "ユゴス",
+      "Yuggoth",
+      "夜鬼",
+      "Night-gaunts",
+      "ナイアーラトテップ",
+      "Nyarlathotep",
+      "アザトース",
+      "Azathoth"
+    ],
+    "namedEntities": [
+      "ユゴス",
+      "Yuggoth",
+      "夜鬼",
+      "Night-gaunts",
+      "ナイアーラトテップ",
+      "Nyarlathotep",
+      "アザトース",
+      "Azathoth"
+    ],
+    "summaryType": "連作詩の構成と題材の紹介",
+    "keywordType": "詩中で扱われる存在・固有名詞の索引語",
+    "titleAliases": []
   }
 ]
