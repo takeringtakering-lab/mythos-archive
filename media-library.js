@@ -12,7 +12,7 @@
   }[c]));
   let supabaseClient = null;
   let items = [];
-  let editorToken = sessionStorage.getItem("mythos-archive-editor-session") || "";
+  let editorToken = localStorage.getItem("mythos-archive-editor-session") || sessionStorage.getItem("mythos-archive-editor-session") || "";
   let active = false;
   let editMode = false;
   let editingId = null;
@@ -45,7 +45,6 @@
       <div class="media-toolbar">
         <input id="mediaSearch" type="search" placeholder="資料名・説明・分類タグで検索…" aria-label="資料を検索">
         <button type="button" class="media-outline" id="mediaAddToggle">資料を追加</button>
-        <button type="button" class="media-outline" id="mediaEditorToggle">編集モード</button>
       </div>
       <div id="mediaEditorPanel" class="media-editor-panel" hidden>
         <div class="media-editor-head"><b>編集者認証</b><button type="button" id="mediaLogout" class="media-text-button" hidden>ログアウト</button></div>
@@ -90,13 +89,6 @@
       $("#mediaAuthStatus").textContent="資料を追加するには編集用パスワードを入力してください。";
       $("#mediaPin").focus();
     });
-    $("#mediaEditorToggle").addEventListener("click", () => {
-      if(active){editMode=!editMode;$("#mediaEditorToggle").textContent=editMode?"編集モード：有効":"編集モード";render();return;}
-      $("#mediaAddToggle").dataset.pending="0";
-      $("#mediaEditorPanel").hidden=false;
-      $("#mediaAuthStatus").textContent="編集モードを有効にするには編集用パスワードを入力してください。";
-      $("#mediaPin").focus();
-    });
     $("#mediaCancelEdit").addEventListener("click",()=>{editingId=null;$("#mediaUploadForm").reset();$("#mediaUploadForm").hidden=true;$("#mediaCancelEdit").hidden=true;$("#mediaFormHeading").textContent="資料を追加";});
 
     $("#mediaLogin").addEventListener("click", login);
@@ -121,6 +113,13 @@
       body:JSON.stringify({action, token:editorToken, ...body})
     });
     const data=await response.json().catch(()=>({error:"サーバー応答を読み取れません。"}));
+    if(response.status===401 && action!=="login"){
+      editorToken="";
+      localStorage.removeItem("mythos-archive-editor-session");
+      sessionStorage.removeItem("mythos-archive-editor-session");
+      updateEditorUI();
+      throw new Error("編集認証の有効期限が切れたか、認証情報が一致しません。もう一度パスワードを入力してください。");
+    }
     if(!response.ok) throw new Error(data.error||"処理に失敗しました。");
     return data;
   }
@@ -131,17 +130,20 @@
     try {
       const result=await invoke("login",{pin});
       editorToken=result.token;
+      localStorage.setItem("mythos-archive-editor-session",editorToken);
       sessionStorage.setItem("mythos-archive-editor-session",editorToken);
       $("#mediaPin").value="";
       $("#mediaAuthStatus").textContent="認証されました。";
       $("#mediaEditorPanel").hidden=false;
       updateEditorUI();
       if($("#mediaAddToggle").dataset.pending==="1"){delete $("#mediaAddToggle").dataset.pending;startNewItem();}
-      else {editMode=true;$("#mediaEditorToggle").textContent="編集モード：有効";render();}
+      else {editMode=true;render();}
     } catch(e) { $("#mediaAuthStatus").textContent=e.message; }
   }
   function logout() {
-    editorToken=""; sessionStorage.removeItem("mythos-archive-editor-session");
+    editorToken="";
+    localStorage.removeItem("mythos-archive-editor-session");
+    sessionStorage.removeItem("mythos-archive-editor-session");
     editMode=false;editingId=null;
     $("#mediaUploadForm").hidden=true;
     $("#mediaEditorPanel").hidden=true;
@@ -149,10 +151,10 @@
   }
   function updateEditorUI() {
     active=!!editorToken;
+    editMode=active;
     $("#mediaLoginFields").hidden=active;
     $("#mediaLogout").hidden=!active;
     $("#mediaAddToggle").textContent=active?"資料を追加":"資料を追加";
-    $("#mediaEditorToggle").textContent=active?(editMode?"編集モード：有効":"編集モード"):"編集モード";
     if(active) $("#mediaAuthStatus").textContent="編集権限が有効です。";
     render();
   }
@@ -205,7 +207,7 @@
       const url=publicUrl(x.file_path), image=x.mime_type.startsWith("image/");
       const preview=image?`<img src="${esc(url)}" alt="${esc(x.title)}" loading="lazy">`:`<div class="media-pdf">PDF</div>`;
       const rel=x.related_type?`<span class="media-related">${x.related_type==="work"?"作品":"固有名詞"}と関連付け</span>`:"";
-      return `<article class="media-card">${preview}<div class="media-card-body"><span class="media-category">${esc((x.tags||[]).join(" ・ ")||"分類未設定")}</span><h3>${esc(x.title)}</h3><p>${esc(x.description)}</p>${rel}<div class="media-card-actions"><a href="${esc(url)}" target="_blank" rel="noopener">資料を開く ↗</a>${active&&editMode?`<button type="button" data-media-edit="${esc(x.id)}">編集</button><button type="button" data-media-delete="${esc(x.id)}">削除</button>`:""}</div></div></article>`;
+      return `<article class="media-card">${preview}<div class="media-card-body"><span class="media-category">${esc((x.tags||[]).join(" ・ ")||"分類未設定")}</span><h3>${esc(x.title)}</h3><p>${esc(x.description)}</p>${rel}<div class="media-card-actions"><a href="${esc(url)}" target="_blank" rel="noopener">資料を開く ↗</a>${active?`<button type="button" data-media-edit="${esc(x.id)}">編集</button><button type="button" data-media-delete="${esc(x.id)}">削除</button>`:""}</div></div></article>`;
     }).join("")||`<p class="media-empty">まだ資料が登録されていません。</p>`;
     $("#mediaGrid").querySelectorAll("[data-media-edit]").forEach(b=>b.addEventListener("click",()=>startEditItem(b.dataset.mediaEdit)));
     $("#mediaGrid").querySelectorAll("[data-media-delete]").forEach(b=>b.addEventListener("click",()=>removeItem(b.dataset.mediaDelete)));
@@ -242,5 +244,14 @@
     try { await invoke("delete",{id}); await refresh(); }
     catch(e) { alert(e.message); }
   }
-  init().catch(e=>console.error("Media library init:",e));
+  init().catch(e=>{
+    console.error("Media library init:",e);
+    const main=document.querySelector("main");
+    if(main){
+      const notice=document.createElement("p");
+      notice.className="media-status media-init-error";
+      notice.textContent="資料機能を初期化できませんでした。ページを再読み込みしてください。";
+      main.appendChild(notice);
+    }
+  });
 })();
