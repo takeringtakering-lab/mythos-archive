@@ -72,6 +72,7 @@
 
 
 /* 資料追加・固有名詞辞典分類 */
+.media-classifications{display:flex;flex-wrap:wrap;gap:5px;margin:3px 0 7px}.media-visual-status{margin-top:12px!important}.media-form-grid label{min-width:0}.media-form-grid input{width:100%;min-width:0}
 .media-toolbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 .media-toolbar input[type=search]{flex:1;min-width:180px}
 .media-taxonomy{border:1px solid var(--line);padding:12px;margin:12px 0 16px;min-width:0}
