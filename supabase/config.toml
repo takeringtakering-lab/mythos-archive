@@ -1,0 +1,2 @@
+[functions.archive-media]
+verify_jwt = false
