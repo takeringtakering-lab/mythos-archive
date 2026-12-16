@@ -281,12 +281,22 @@ function categoryClass(category){
  const map={"人物":"category-person","神格・存在":"category-being","種族・生物":"category-species","地名":"category-place","建造物":"category-building","書物・文献":"category-book","遺物・象徴":"category-artifact","組織・信仰":"category-organization","短編":"category-literary","掌編":"category-literary","中編":"category-literary","長編":"category-literary","散文詩":"category-literary","連作短編":"category-literary"};
  return map[String(category||"")]||"category-neutral";
 }
+function entityCardMarkup(x,compact){
+ const name=x.canonicalName||x.name;
+ const category=`<span class="tag archive-category ${categoryClass(x.category)}">${esc(x.category||"固有名詞")}</span>`;
+ const original=`<div class="original">${esc(x.original||"")}</div>`;
+ const description=String(x.desc||"");
+ const excerpt=`<p>${esc(description.slice(0,92))}${description.length>92?"…":""}</p>`;
+ const meta=`<span class="meta">関連作品 ${(x.works||[]).length}件</span>`;
+ if(compact)return `<article class="entity-card-wrap"><details class="entity-accordion"><summary><h3>${esc(name)}</h3><span class="entity-accordion-mark" aria-hidden="true"></span></summary><div class="entity-accordion-body">${category}${original}${excerpt}${meta}<button type="button" class="entity-expand-detail" data-entity="${esc(x.id)}">詳細を見る ↗</button></div></details></article>`;
+ return `<article class="entity-card-wrap"><button class="entity-card" data-entity="${esc(x.id)}">${category}<h3>${esc(name)}</h3>${original}${excerpt}${meta}</button></article>`;
+}
 function renderEntities(){
  const q=normalizeName($("#entitySearch")?.value||"");const cat=$("#entityCategory")?.value||"all";
  const list=entities.filter(x=>(cat==="all"||String(x.category||"")===cat)&&inEntityGroup(x,entityGroup)&&(!q||entityMatchScore(x,q)>0));
  if(q)list.sort((a,b)=>entityMatchScore(b,q)-entityMatchScore(a,q)||String(a.name).localeCompare(String(b.name),"ja"));
  $("#entityCount").textContent=`${list.length} 件${entityGroup!=="all"?"（カテゴリー絞り込み）":" / "+entities.length+" 件"}`;
- $("#entityList").innerHTML=list.map(x=>`<article class="entity-card-wrap"><button class="entity-card" data-entity="${esc(x.id)}"><span class="tag archive-category ${categoryClass(x.category)}">${esc(x.category||"固有名詞")}</span><h3>${esc(x.canonicalName||x.name)}</h3><div class="original">${esc(x.original||"")}</div><p>${esc(String(x.desc||"").slice(0,92))}${String(x.desc||"").length>92?"…":""}</p><span class="meta">関連作品 ${(x.works||[]).length}件</span></button></article>`).join("")||"<p class='empty-state'>該当する項目はありません。検索語や分類を変えてください。</p>";
+ $("#entityList").innerHTML=list.map(x=>entityCardMarkup(x,isCompact("entities"))).join("")||"<p class='empty-state'>該当する項目はありません。検索語や分類を変えてください。</p>";
  renderEntityMedia();
 }
 
