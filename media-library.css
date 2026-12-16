@@ -127,3 +127,5 @@
 .book-bibliography dt{color:var(--muted);flex:0 0 auto}
 .book-bibliography dd{margin:0;overflow-wrap:anywhere}
 .entity-image-action{font-size:11px}
+
+.media-visual-status{grid-template-columns:minmax(0,1fr)!important}.media-visual-status>div{width:100%;}
